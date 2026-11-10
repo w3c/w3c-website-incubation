@@ -53,7 +53,7 @@ Group's level of activity.
 <dd>A Community Group is currently working on the specification.</dd>
 <dt id="unmaintained">Unmaintained</dt>
 <dd>No Community Group is currently working on the specification and W3C is not aware that the specification is under development elsewhere. The status section of the document explains the context.</dd>
-<dt id="transferred>Transferred</dt>
+<dt id="transferred">Transferred</dt>
 <dd>No Community Group is currently working on the specification and it has been transferred elsewhere for more development or standardization. The status section of the document explains the context.</dd>
 </dl>
 
