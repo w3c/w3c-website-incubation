@@ -5,7 +5,7 @@ A Community Group Specification is either:
 * A living specification, which changes in place at its address on the Web, or
 * A snapshot, which does not change at that address after the publication date.
 
-Learn more about the [lifecycle of Community Group Specifications](../about/index#living-documents-and-snapshots).
+Learn more about the [lifecycle of Community Group Specifications](../about/index.md#living-documents-and-snapshots).
 
 ## Format requirements for Community Group specifications
 
