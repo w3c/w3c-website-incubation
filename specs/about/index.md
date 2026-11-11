@@ -79,6 +79,12 @@ Living specification drafts include the following states in a progress bar:
 <dd>This means that some or all of this specification is now undergoing standardization (e.g., in a W3C Working Group). Experimentation is encouraged and interoperability will increase as standardization proceeds. </dd>
 </dl>
 
+### Editors drafts
+
+Groups handle proposals to change specifications in different ways. For example, merge proposals (e.g., via GitHub pull requests) directly into a specification after group approval.
+
+In other cases, the Editor works on a publicly available “Editor’s Draft.” Editor’s Drafts have no formal standing in any W3C process. From time to time the group may approve the Editor’s Draft and the content is published as a group draft.
+
 ### Additional status signals
 
 Community Group specifications include additional [metadata](https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md) in "usage guidance" tables to help inform decisions to implement, adopt, or refer to specifications.
