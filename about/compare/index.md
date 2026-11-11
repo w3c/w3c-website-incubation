@@ -2,8 +2,8 @@
 
 The tables below compare:
 
-* The W3C standardization program (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public [reviews](https://www.w3.org/policies/process/#wide-review) conducted during the Recommendation Track process include reviews to help ensure that future Web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and Web architecture.
-* The W3C incubation program (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for Web Technology (and possibly fail quickly).
+* The **W3C standardization program** (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public [reviews](https://www.w3.org/policies/process/#wide-review) conducted during the Recommendation Track process include reviews to help ensure that future Web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and Web architecture.
+* The **W3C incubation program** (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for Web Technology (and possibly fail quickly).
 
 This document does not describe other types of W3C deliverables, including W3C Statements, Registries, Group Notes, Test Suites, etc.
 
