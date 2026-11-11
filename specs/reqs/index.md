@@ -25,18 +25,17 @@ satisfy these requirements, we strongly recommend the use of
 authoring tools commonly used by the W3C community:
 
 * [Respec](https://respec.org/docs/)
-* [Bikeshed](https://speced.github.io/bikeshed/
+* [Bikeshed](https://speced.github.io/bikeshed/)
 
 Each tool supports "living" and "snapshot" profiles for Community
-Group specifications, making it straightforward to satisfy format
-requirements for Community Group specifications.
+Group specifications. These profiles are designed to make it
+straightforward to satisfy the format requirements. Beyond that, the
+authoring tools include features generally helpful to specification
+editors (e.g., related to definitions, references, examples, and other
+common elements of a specification).
 
-In addition, both tools include features generally helpful to
-specification editors (e.g., related to definitions, references,
-examples, and other common elements of a specification).
-
-Editors use other means to create HTML Specifications that pass the
-validator, but respec and bikeshed will make this easier to do.
+Editors may use other means to create HTML Specifications that pass the
+validator.
 
 ## Additional requirements for Community Group specifications
 
@@ -48,8 +47,8 @@ validator, but respec and bikeshed will make this easier to do.
 
 ### Copyright statement
 
-* Living specifications must use the boilerplate text (required by the validator) that refers to the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
-* Snapshots must use the boilerplate text (required by the validator) that refers to the [Final Specification Agreement (FSA)](https://www.w3.org/community/about/process/fsa/).
+* Living specifications must use the boilerplate text (as required by the validator) that refers to the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
+* Snapshots must use the boilerplate text (as required by the validator) that refers to the [Final Specification Agreement (FSA)](https://www.w3.org/community/about/process/fsa/).
 
 The reason is that Community Groups publish snapshots (formerly known
 as Final Reports) almost exclusively in order to expand intellectual
@@ -62,6 +61,6 @@ property coverage for a Specification.
 ### Requirements specific to snapshots
 
 * A version of the Specification must be available in English.
-* Snapshots must be published on the W3C Web site. This can be achieved through [mechanisms available on GitHub](https://github.com/w3c/cg-reports).
+* Snapshots must be published on the W3C Web site (which is achieved via W3C tooling).
 * The content of the snapshot at that URL must not change other than for minor editorial changes.
 
