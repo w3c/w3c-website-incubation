@@ -6,9 +6,19 @@ W3C supports the community working together on Web technology specifications thr
 
 * **Standardization (the Recommendation Track)**. <a id="standardization"></a> The W3C Recommendation Track is designed to solidify support for a technology and increase its quality through requirements for consensus decisions, public reviews, implementation, and demonstrated interoperability. Only W3C Working Groups publish W3C Recommendations.
 
-* **Incubation (Community Groups)**. <a id="incubation"></a> In order to make it easy for people to introduce new ideas for the Web, W3C hosts the “Community Groups” program. This program uses a lightweight process by design so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
+* **Incubation (Community Groups)**. <a id="incubation"></a> In order to make it easy for people to introduce new ideas for the Web, W3C hosts Community Groups. This program uses a lightweight process by design so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
 <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
 
 When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
+## Summary of Community Group Features
+
+* **Open to all**. Anyone may participate without fee. W3C Membership is not required. Communications are public.
+* **Quick to start**. No charter is required; just a short scope statement and a minimum number of supporters.
+* **Self-organized** Community Groups organize their own governance, atop a smll number of lightweight CG policies (e.g., for IPR) and shared W3C policies (e.g., Code of Conduct). 
+* **Without time limit** Communities may continue to work as long as they are functioning well; there is no chartered end date.
+* ** IPR balanced** Community Groups may develop Specifications but are not required to do so. For those that do, the Community Group IPR policies — intellectual property related to patents and copyrights — are designed to make it easy for IPR holders to join a group, to provide implementers with some IPR protection during development of a report, to create a final report that benefits from Royalty-Free licensing commitments, and to license contributions under a permissive copyright.
+* ** Tuned for transition to standardization** Community Group policies and culture are designed to facilitate transition to standardization when Community Group Specifications gain traction.
+
+See also the [comparison of standardization and incubation programs](compare/index.md).
