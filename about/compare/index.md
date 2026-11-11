@@ -5,6 +5,8 @@ The tables below compare:
 * The W3C standardization program (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public [reviews](https://www.w3.org/policies/process/#wide-review) conducted during the Recommendation Track process include reviews to help ensure that future Web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and Web architecture.
 * The W3C incubation program (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for Web Technology (and possibly fail quickly).
 
+This document does not describe other types of W3C deliverables, including W3C Statements, Registries, Group Notes, Test Suites, etc.
+
 ## High-level requirements
 
 | Requirements | Working Group specifications (Recommendation Track) |  Community Group specifications |
@@ -94,10 +96,6 @@ All Working Groups follow the same decision processes defined in the W3C Process
 | **Formal objection handling** | [Defined in W3C Process](https://www.w3.org/policies/process/#addressing-fo); all Formal Objections must be given due consideration. | Determined by CG; not required. |
 | **Decision appeal path** | [Defined in W3C Process](https://www.w3.org/policies/process/#ACAppeal) | None (The W3C staff is working on a [revision to the CG Process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md#decisions-and-appeals) to include an appeal path for non-technical decisions.) |
 | **Requirement to address all feedback of non-participants** | Yes | No |
-
-# Other W3C deliverables
-
-Beyond incubation and standardization, W3C groups may publish a variety of other deliverables. 
 
 ## Recommendation Track deprecation labels
 
