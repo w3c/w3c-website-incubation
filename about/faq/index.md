@@ -59,16 +59,17 @@ The [W3C Community Group Process](process/) includes a number of participation p
 ### How do I join a Community Group?
 <a id="how-do-i-join-a-group"></a>
 
-- [Get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
-- Familiarize yourself with the policies you will commit to by joining a Community group:
-  - 
-2. For Community Groups, there is no fee for **anyone**.
-3. Be aware of the [copyright and patent policies](../about/process/summary/) that govern contributions to any Specifications.
-4. [Push the “Join” button for any](../about/process/summary/) [current group](../groups/). If you are not logged in, you will be prompted to log in. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
+First, [get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
+
+Then, familiarize yourself with the policies you will commit to by joining a Community group:
+
+- For Community Groups, there is no fee for **anyone**.
+- Be aware of the [copyright and patent policies](../about/process/summary/) that govern contributions to any Specifications.
+- [Push the “Join” button for any](../about/process/summary/) [current group](../groups/). If you are not logged in, you will be prompted to log in. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
 
 What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../about/process/cla/). Below we describe the join process for different affiliations.
 
-####If you work for a W3C Member
+#### If you work for a W3C Member
 
 If you work for a [W3C Member
 
