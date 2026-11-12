@@ -1,7 +1,6 @@
 # W3C Community Group Frequently Asked Questions
-
-### [What is a W3C Community Group?](#what-is-a-w3c-community-group)
 <a id="what-is-a-w3c-community-group"></a>
+<a id="how-do-i-report-a-bug-or-request-a-feature"></a>
 
 The W3C Incubation Program is designed to make it easy for people to introduce new ideas for Web and Web-adjacent technology to the W3C community. This happens via Community Groups, which use a lightweight process so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
@@ -9,11 +8,8 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 
 When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
-### [How do I contact the W3C staff?](#contact-staff)
 <a id="contact-staff"></a>
-<a id="how-do-i-report-a-bug-or-request-a-feature"></a>
-
-Please send questions, feedback, feature requests, and bug reports to team-community-process@w3.org. That list is only visible to W3C staff.
+**Questions?** Please send questions, feedback, feature requests, and bug reports to team-community-process@w3.org. That list is only visible to W3C staff.
 
 For larger suggestions about the program as a whole or new infrastructure features, you may also wish to join the [Community Group Program Community Group](https://www.w3.org/groups/cg/council) and consult its [issue tracker](https://github.com/w3c/cg-council/issues).
 
