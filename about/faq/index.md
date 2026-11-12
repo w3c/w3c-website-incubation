@@ -500,8 +500,7 @@ Business Groups differ from Community Groups as follows:
 ### Under what licenses is the W3C Community Group logo available?
 <a id="under-what-licenses-is-the-w3c-community-group-logo-available"></a>
 
-[![Creative Commons License](https://i.creativecommons.org/l/by/3.0/88x31.png)](https://creativecommons.org/licenses/by/3.0/)
-W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](http://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](../wp-content/themes/ttfv/img/community-group-logo.png).
+The W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](http://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](../wp-content/themes/ttfv/img/community-group-logo.png).
 The logo is available as [PNG](../src/img/community-group-logo.png) and [SVG](../src/img/community-group-logo-v.svg).
 
 ### Where is the history of agreements?
