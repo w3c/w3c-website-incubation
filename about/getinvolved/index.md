@@ -60,4 +60,17 @@ If you work for a [W3C Member](https://www.w3.org/membership/list/):
 - If you are affiliated with the W3C Staff, you may join immediately as an individual.
 - If you have no affiliation with any organization, you may join immediately as an individual.
 
+## Participate
+
+Each Community Group is required to have one or more Chairs. They are responsible for the group's activities and decisions.
+
+Groups often combine these work modes as needed:
+
+* Asynchronous discussion and specification development, typically on GitHub.
+* Remote meetings
+* Participation in W3C's big annual in-person meeting, called TPAC (typically held in the last quarter each year).
+
+## Questions?
+
+[Contact the W3C staff](../faq/index.md#contact-staff).
 
