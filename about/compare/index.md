@@ -34,7 +34,10 @@ For Community Groups, W3C does not make these commitments. In some cases, Commun
 | **Has adequate implementation experience** | Unknown | Unknown | Yes | Unknown |  Unknown |  
 | **Benefits from royalty-free patent commitments** | No | Yes (for Snapshots published since 2020) | Yes | From contributors for their contributions | For the full text of the specification from anyone who has opted in to make a full specification commitment  |  
 
-**Note**: A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. See below for information on Recommendation Track deprecation labels.
+**Notes**:
+
+* A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. See below for information on Recommendation Track deprecation labels.
+* W3C is an [ISO/JTC1 PAS Submitter](http://www.w3.org/2010/04/pasfaq.html) and only submits W3C Recommendations (not Community Group Specifications) to ISO.
 
 ## Intellectual property and specifications
 
