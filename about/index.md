@@ -6,7 +6,7 @@ W3C supports the community working together on Web technology specifications thr
 
 * **Standardization (in W3C Working Groups)**. <a id="standardization"></a> Chartered W3C Working Groups use the [W3C Recommendation Track](https://www.w3.org/policies/process/#rec-track) to solidify broad support for a technology and increase its quality through requirements for consensus decisions, public reviews, implementation, and demonstrated interoperability.
 
-* **Incubation (in W3C Community Groups)**. <a id="incubation"></a> W3C hosts Community Groups to make it easy for people to introduce new ideas for Web technology to the W3C community. Community Groups use a [lightweight process](process/index.md) so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
+* **Incubation (in W3C Community Groups)**. <a id="incubation"></a> W3C hosts Community Groups to make it easy for people to introduce new ideas for Web and Web-adjacent technology to the W3C community. Community Groups use a [lightweight process](process/index.md) so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
 <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
 
