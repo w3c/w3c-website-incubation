@@ -40,10 +40,14 @@ Please do not suggest this work is related to standardization or is endorsed by 
 
 ## Participate in a Community Group
 
-### How do I get a W3C account?
+### How do I get involved in W3C Community Groups?
 <a id="get-an-account"></a>
+<a id="get-involved"></a>
+<a id="how-do-i-join-a-group"></a>
+<a id="groups-i-am-in"></a>
 
-Most actions related to Community Groups (such as joining, proposing, or supporting group) require you to [request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one).
+See [how to get involved in Community Groups](../getinvolved/index.md).
+
 
 ### What policies govern participation in a Community Group?
 <a id="participation-policies"></a>
@@ -55,41 +59,6 @@ The [W3C Community Group Process](process/) includes a number of participation p
 - [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 - [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/)
 - [W3C IPR policies](process/iprsummary/)
-
-### How do I join a Community Group?
-<a id="how-do-i-join-a-group"></a>
-
-First, [get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
-
-Then, familiarize yourself with the policies you will commit to by joining a Community group:
-
-- For Community Groups, there is no fee for **anyone**.
-- Be aware of the [copyright and patent policies](../about/process/summary/) that govern contributions to any Specifications.
-- [Push the “Join” button for any](../about/process/summary/) [current group](../groups/). If you are not logged in, you will be prompted to log in. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
-
-What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../about/process/cla/). Below we describe the join process for different affiliations.
-
-#### If you work for a W3C Member
-
-If you work for a [W3C Member
-
-- If you are a Member Advisory Committee Representative, you may join a [current group](../groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
-- If you are otherwise an employee of a W3C Member, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](../groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
-
-#### If you work for a non-Member organization
-
-- If you are affiliated with a non-Member organization, you may join a [current group](../groups/) immediately on behalf of the organization, which we recommend in most cases.
-- Or, you may request to participate without representing your affiliated organization, but those requests are subject to approval at the discretion of the W3C Staff. We attempt to address requests within one business day. W3C publishes [guidelines for evaluating individual requests to participate in a group](../about/process/guidelines-for-evaluating-individual-requests-to-participate-in-a-group/).
-
-#### Other Affiliations
-
-- If you are affiliated with the W3C Staff, you may join immediately as an individual.
-- If you have no affiliation with any organization, you may join immediately as an individual.
-
-### How do I know which groups I am in?
-<a id="groups-i-am-in"></a>
-
-Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating.
 
 ### Can an individual who works for a W3C Member join a Community Group?
 <a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
