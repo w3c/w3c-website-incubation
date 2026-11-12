@@ -4,9 +4,7 @@
 
 The W3C Incubation Program is designed to make it easy for people to introduce new ideas for Web and Web-adjacent technology to the W3C community. This happens via Community Groups, which use a lightweight process so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
-**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.**
-
-When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
+**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
 <a id="contact-staff"></a>
 **Questions?** Please send questions, feedback, feature requests, and bug reports to team-community-process@w3.org. That list is only visible to W3C staff.
@@ -15,7 +13,7 @@ For larger suggestions about the program as a whole or new infrastructure featur
 
 ## Community Group Specifications
 
-### [Are Community Group Specifications W3C standards?](#are-community-group-specifications-w3c-standards)
+### Are Community Group Specifications W3C standards?
 <a id="are-community-group-specifications-w3c-standards"></a>
 <a id="does-the-community-group-process-replace-the-recommendation-track"></a>
 
@@ -23,7 +21,7 @@ No. Community Groups are for incubation. When Community Group specifications gai
 
 See the [comparison of W3C standardization and incubation programs](../compare/index.md).
 
-### [How can I talk about W3C endorsement of Community Group Specifications?](#how-can-i-talk-about-w3c-endorsement-of-cg-specifications)
+### How can I talk about W3C endorsement of Community Group Specifications?
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
 
 W3C encourages you to spread the word about the work that you are doing in Community and Business groups, and to encourage participation.
@@ -42,12 +40,12 @@ Please do not suggest this work is related to standardization or is endorsed by 
 
 ## Participate in a Community Group
 
-### [How do I get a W3C account?](#get-an-account)
+### How do I get a W3C account?
 <a id="get-an-account"></a>
 
 Most actions related to Community Groups (such as joining, proposing, or supporting group) require you to [request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one).
 
-### [What policies govern participation in a Community Group?](#participation-policies)
+### What policies govern participation in a Community Group?
 <a id="participation-policies"></a>
 <a id="code-of-conduct"></a>
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
@@ -58,7 +56,7 @@ The [W3C Community Group Process](process/) includes a number of participation p
 - [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/)
 - [W3C IPR policies](process/iprsummary/)
 
-### [How do I join a Community Group?](#how-do-i-join-a-group)
+### How do I join a Community Group?
 <a id="how-do-i-join-a-group"></a>
 
 - [Get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
@@ -70,9 +68,9 @@ The [W3C Community Group Process](process/) includes a number of participation p
 
 What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../about/process/cla/). Below we describe the join process for different affiliations.
 
-#### If you work for a W3C Member
+####If you work for a W3C Member
 
-If you work for a [W3C Member](/membership/list/):
+If you work for a [W3C Member
 
 - If you are a Member Advisory Committee Representative, you may join a [current group](../groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
 - If you are otherwise an employee of a W3C Member, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](../groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
@@ -87,25 +85,25 @@ If you work for a [W3C Member](/membership/list/):
 - If you are affiliated with the W3C Staff, you may join immediately as an individual.
 - If you have no affiliation with any organization, you may join immediately as an individual.
 
-### [How do I know which groups I am in?](#groups-i-am-in)
+### How do I know which groups I am in?
 <a id="groups-i-am-in"></a>
 
 Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating.
 
-### [Can an individual who works for a W3C Member join a Community Group?](#can-an-individual-who-works-for-a-w3c-member-join-a-community-group)
+### Can an individual who works for a W3C Member join a Community Group?
 <a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
 
 Only the Advisory Committee Representative of a Member organization may join a group (or approve requests to join), and does so on behalf of the organization. W3C infrastructure includes tools so that employees of a Member organization can send requests to their Advisory Committee Representative to ask them to join a group.
 See also the [Guidelines for Evaluating Individual Requests to Participate in a Group](../about/process/guidelines-for-evaluating-individual-requests-to-participate-in-a-group/).
 
-### [Is W3C Membership required to participate in a Community Group?](#is-w3c-membership-required-to-participate-in-a-community-or-business-group)
+### Is W3C Membership required to participate in a Community Group?
 <a id="is-w3c-membership-required-to-participate-in-a-community-or-business-group"></a>
 
 No. Anyone may participate in a Community Group without payment of fee, and W3C Membership is not required.
 
 If your organization wishes to become a Member, please see [information about W3C Membership](/membership/).
 
-### [I am in a Community Group. The organization I work for becomes a W3C Member. What happens?](#i-am-in-a-community-group-the-organization-i-work-for-becomes-a-w3c-member-what-happens)
+### I am in a Community Group. The organization I work for becomes a W3C Member. What happens?
 <a id="i-am-in-a-community-group-the-organization-i-work-for-becomes-a-w3c-member-what-happens"></a>
 
 If you are participating in a group and are affiliated with an organization that becomes a W3C Member:
@@ -116,49 +114,49 @@ If you are participating in a group and are affiliated with an organization that
 
 **Note:** Some of these actions happen automatically, others manually. W3C expects to streamline the process of organization transitions and their impact on participants.
 
-### [Can I participate pseudonymously?](#pseudonymous-participation)
+### Can I participate pseudonymously?
 <a id="pseudonymous-participation"></a>
 
 W3C does not currently have a formal policy for pseudonymous participation, but is interested in understanding how best to serve the community in this situation. When a person's legal identity is unknown to the community, W3C must nonetheless ensure sufficient IPR confidence within the community for related contributions and take into account existing participation policies. The Chairs of a group and the individual who wishes to participate pseudonymously should [contact the staff](#contact-staff).
 
-### [Are there Invited Experts in Community Groups?](#are-there-invited-experts-in-community-groups)
+### Are there Invited Experts in Community Groups?
 <a id="are-there-invited-experts-in-community-groups"></a>
 
 W3C Working Groups and Interest Groups can have Invited Experts. Community Groups do not have Invited Experts because anyone may participate.
 
-### [Can someone participating in a multi-partner research project join a Community or Business Group?](#can-someone-participating-in-a-multi-partner-research-project-join-a-community-or-business-group)
+### Can someone participating in a multi-partner research project join a Community or Business Group?
 <a id="can-someone-participating-in-a-multi-partner-research-project-join-a-community-or-business-group"></a>
 
 Yes. The primary question from W3C’s perspective is: who controls the patent and copyrights to contributed materials? If the project controls the rights, W3C will ask that a representative who has the authority to sign the CLA on behalf of the project join the group.
 
-### [Do Community Groups have staff contacts?](#staff-contact)
+### Do Community Groups have staff contacts?
 <a id="staff-contact"></a>
 
 W3C Working Groups and Interest Groups have Staff Contacts (whose roles are defined in the W3C Process Document). Community Groups do not have Staff Contacts, although staff may participate in Community Groups,
 especially in support of W3C strategic priorities. The nature of the participation varies by group.
 
-### [Can the Chair force a participant to leave the group?](#can-the-chair-force-a-participant-to-leave-the-group)
+### Can the Chair force a participant to leave the group?
 <a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
 
 No. However the Community Development Lead is empowered to do so, and there may be other mechanisms defined in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Guidelines to suspend or remove participants from groups](https://www.w3.org/guide/process/suspension.html).
 
-### [Can I interact with a group without joining?](#do-i-have-to-join-to-follow-a-groups-work)
+### Can I interact with a group without joining?
 <a id="do-i-have-to-join-to-follow-a-groups-work"></a>
 
 Yes. You do not need to join the group if you only intend to follow the group’s work or engage in discussions without making material contributions; you may use the public mailing lists for those purposes. However, if you plan to contribute materially to the development of a Specification, W3C requires that you participate under the CLA.
 
-### [How do I add a photo to my profile?](#how-to-i-upload-a-photo-to-my-profile)
+### How do I add a photo to my profile?
 <a id="how-to-i-upload-a-photo-to-my-profile"></a>
 
 [Update your photo](https://www.w3.org/users/myprofile/); you will be prompted to log in if you have not done so already.
 
-### [How do I log in and log out?](#how-do-i-log-in-and-log-out)
+### How do I log in and log out?
 <a id="how-do-i-log-in-and-log-out"></a>
 
 W3C uses a mix of HTTP Basic Authentication and a web form based login system for resources that are restricted or personalized. This means that when you attempt to access a resource that requires a user name and password, you are prompted. Thereafter you are logged in. But there is no log out procedure for HTTP-based authentication.
 We also use some tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have log in and log out procedures. The username and passwords are the same as for other pages.
 
-### [Help, I can’t log in!](#help-i-cant-log-in)
+### Help, I can’t log in!
 <a id="help-i-cant-log-in"></a>
 
 Please log in to our Community Group site with your W3C username, not your email address.
@@ -166,14 +164,14 @@ People have a “W3C account” which is then used to create a “WordPress acco
 
 - You cannot log in to WordPress and an error message indicates that there is already an account with your email address. Solution: W3C has to update your email address in your WordPress account.
 
-### [Help, I can’t unsubscribe from a group’s list!](#i-cant-unsubscribe-from-a-groups-list)
+### Help, I can’t unsubscribe from a group’s list!
 <a id="i-cant-unsubscribe-from-a-groups-list"></a>
 
 When you join a group, you are automatically subscribed to the group’s list(s). The way our lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side.
 
 ## Propose a New Community Group
 
-### [How do I propose a group?](#how-do-i-propose-a-group)
+### How do I propose a group?
 <a id="how-do-i-propose-a-group"></a>
 
 Before you propose a group you should be confident that you will be able to build a community around your topic of interest. Community Groups are not meant merely to draw attention to one's own work. They are intended for community discussion around ideas for the Web. For those ideas to gain traction and have a global impact, group Chairs must be committed to driving discussion and participation from diverse stakeholders.
@@ -193,7 +191,7 @@ Once five people push the button to show their support for the group, W3C will c
 
 **Note**: After support from the fifth person, please expect one business day before the W3C launches the group.
 
-### [When I propose a Community or Business Group, what should I say in the description?](#proposal-good-practice)
+### When I propose a Community or Business Group, what should I say in the description?
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
 
@@ -213,7 +211,7 @@ Please also note that the Community Group process describes grounds for rejectio
 
 To change a group's description at any time (even after the launch of the group) [contact W3C staff](#contact-staff).
 
-### [How do I support creation of a group?](#how-do-i-support-creation-of-a-group)
+### How do I support creation of a group?
 <a id="how-do-i-support-creation-of-a-group"></a>
 
 1. [Get a W3C account](/account/request/) (if you don’t have one).
@@ -223,7 +221,7 @@ Whenever you are logged in, you can see which groups you have already supported 
 
 ## Run a Community Group
 
-### [How do we get started in a new Community Group?](#how-do-we-get-started-in-a-new-group)
+### How do we get started in a new Community Group?
 <a id="how-do-we-get-started-in-a-new-group"></a>
 
 Once you have [proposed a group](#how-do-i-propose-a-group) and it has been launched, here are ways to get your group up and running:
@@ -238,13 +236,13 @@ Once you have [proposed a group](#how-do-i-propose-a-group) and it has been laun
 
 Once you are up and running, see [good practice for running a group](../about/good-practice-for-running-a-group/).
 
-### [How do we choose a Chair?](#how-do-we-choose-a-chair)
+### How do we choose a Chair?
 <a id="how-do-we-choose-a-chair"></a>
 
 Participants choose their own chairs. Please see the [approach in the charter template](https://github.com/w3c/cg-charter/blob/gh-pages/CGCharter.md#chair-selection) as an example.
 Once chairs have been chosen anyone in the group (or the W3C staff) can log in and record that information for the group; for details see [the tool to identify group chairs](../about/tool/#choose-chair).
 
-### [Are there training materials for Chairs?](#training-materials)
+### Are there training materials for Chairs?
 <a id="training-materials"></a>
 
 - [General W3C Chair Training](https://www.w3.org/2026/Talks/w3c-chairtraining.pdf) (February 2026)
@@ -253,12 +251,12 @@ Once chairs have been chosen anyone in the group (or the W3C staff) can log in a
 
 [Contact the W3C staff](#content-staff) if you would like to schedule a discussion about chairing a Community Group.
 
-### [Can Community and Business Groups hold meetings?](#can-community-and-business-groups-hold-meetings)
+### Can Community and Business Groups hold meetings?
 <a id="can-community-and-business-groups-hold-meetings"></a>
 
 Yes, both face-to-face and teleconferences. W3C does not provide teleconference services to CGs.
 
-### [Can a Community Group conduct work in a language other than English?](#can-cgs-and-bgs-conduct-work-in-a-language-other-than-english)
+### Can a Community Group conduct work in a language other than English?
 <a id="can-cgs-and-bgs-conduct-work-in-a-language-other-than-english"></a>
 
 Yes. However:
@@ -266,25 +264,25 @@ Yes. However:
 * Any Specifications must be available in English.
 * Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.
 
-### [What tools / infrastructure is available to a Community Group?](#what-tools-infrastructure-is-available-to-groups)
+### What tools / infrastructure is available to a Community Group?
 <a id="what-tools-infrastructure-is-available-to-groups"></a>
 
 Please see our [documentation of tools and infrastructure](../about/tool).
 
-### [Can a Community Group use its own infrastructure not hosted by W3C?](#can-a-community-group-use-its-own-infrastructure-not-hosted-by-w3c)
+### Can a Community Group use its own infrastructure not hosted by W3C?
 <a id="can-a-community-group-use-its-own-infrastructure-not-hosted-by-w3c"></a>
 
 For some actions, yes. W3C infrastructure is used to record who joins or leaves a group. A Community Group may use its own infrastructure to host communications, as long as those communications are public and archived permanently. The recommended way to accomplish this is to use a W3C archived mailing list in conjunction with the offsite system.
 Draft Specifications may be published anywhere, although snapshot Specifications are published on W3C’s site.
 
-### [What can I modify on the group's home page?](#modify-home-page)
+### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
 
 Although it is not possible to change or restyle the overall structure of a Community or Business Group home page, you may request that links be added to the page by [contacting W3C staff](#contact-staff) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
 
 ## Publish a Community Group Specification
 
-### [How do we publish a living Specification?](#how-do-we-publish-a-living-spec)
+### How do we publish a living Specification?
 <a id="how-do-we-publish-a-living-spec"></a>
 <a id="migrate-from-github"></a>
 <a id="is-there-a-style-for-community-and-business-group-reports"></a>
@@ -298,7 +296,7 @@ Although it is not possible to change or restyle the overall structure of a Comm
 
 To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](#contact-staff.
 
-### [How do we publish a snapshot Specification?](#how-do-we-publish-a-snapshot-spec)
+### How do we publish a snapshot Specification?
 <a id="how-do-we-publish-a-snapshot-spec"></a>
 
 **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
@@ -307,13 +305,13 @@ Community Groups typically publish a snapshot of a Specification to solidify and
 
 For each snapshot Specification there is a page that lists commitments as well as group participants that have not yet made a commitment. On that commitments page there is a button for people to make a commitment under the FSA.
 
-### [Can a Community Group Specification use W3C namespaces?](#cg-w3c-namespaces)
+### Can a Community Group Specification use W3C namespaces?
 <a id="can-i-use-w3c-namespaces-in-our-specification"></a>
 <a id="cg-w3c-namespaces"></a>
 
 Yes, see [Requesting approval for a W3C namespace for a Community Group](https://www.w3.org/guide/editor/namespaces#cg-approval).
 
-### [Can a Community Group Specification define a media type for the IANA registry?](#media-type-registration)
+### Can a Community Group Specification define a media type for the IANA registry?
 <a id="media-type-registration"></a>
 
 Yes. W3C Community Groups may request to register a **provisional media type** through W3C per the [W3C Policy to Register an Internet Media Type for a W3C Specification](https://www.w3.org/guide/editor/mediatypes.html). All requests for W3C media types submitted to IANA are validated by W3C.
@@ -321,13 +319,13 @@ Please [contact W3C staff](#contact-staff) with questions.
 
 ## Community Group Specifications and Intellectual Property (IPR)
 
-### [What are the IPR policies for Community Group Specifications?](#summarize-agreements)
+### What are the IPR policies for Community Group Specifications?
 <a id="summarize-agreements"></a>
 <a id="sign-cla"></a>
 
 See the [Patent and Copyright Policy Summary](../about/process/summary/). Participants agree to these policies (on behalf of their employers or themselves) by joining a Community Group.
 
-### [What are main similarities and differences between IPR policies of Working Groups and Community/Business Groups?](#what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups)
+### What are main similarities and differences between IPR policies of Working Groups and Community/Business Groups?
 <a id="what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups"></a>
 <a id="why-did-w3c-create-new-agreements-for-community-groups"></a>
 
@@ -358,12 +356,12 @@ For more information about the W3C Patent Policy, see:
 - [W3C Patent Policy FAQ](https://www.w3.org/2003/12/22-pp-faq.html)
 - [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html)
 
-### [What is the document license under which Community Group Specifications are published?](#what-is-the-document-license-under-which-community-group-specifications-are-published)
+### What is the document license under which Community Group Specifications are published?
 <a id="what-is-the-document-license-under-which-community-group-specifications-are-published"></a>
 
 The W3C Community Contributor License Agreement (CLA) includes a copyright grant (section 2) as does the Final Specification Agreement. In either case, the grant is directly from the person who signs the Agreement to “any person or entity who exercises copyright or patent rights granted under this CLA…”
 
-### [How do I make a contribution to a Specification?](#how-to-make-a-contribution)
+### How do I make a contribution to a Specification?
 <a id="i-am-a-participant-how-do-i-make-a-contribution"></a>
 <a id="how-to-make-a-contribution"></a>
 
@@ -371,14 +369,14 @@ Most groups rely on GitHub pull requests. W3C can configure GitHub repos managed
 Another mechanism available to all Community and Business Groups (but infrequently used) is a publicly readable “contrib” mailing list where participants can clearly record their Contributions. Read more about [group mailing lists](../about/tool/#lists).
 In some groups, there may be an Editor whose job it is to record Contributions from other participants. When participants entrust the Editor with the job of recording contributed material, the group must be diligent about recording the true source and date of the Contribution when the Editor is merely transcribing the Contribution. This is particularly important when a Contribution is initially spoken (e.g., during a teleconference) and transcribed by the Editor or some other party. The date of an oral Contribution is the date on which it was spoken.
 
-### [Do all Participants have to sign the Final Specification Agreement?](#do-all-participants-have-to-sign-the-final-specification-agreement)
+### Do all Participants have to sign the Final Specification Agreement?
 <a id="do-all-participants-have-to-sign-the-final-specification-agreement"></a>
 
 No. The two-Agreement system was designed to make it easier and faster to start groups: in general, it is possible to start a group with little understanding of the direction of a Specification. However, in exchange, Participants may choose not to sign the Final Agreement, if, for example, they are not satisfied with the emerging specification.
 Of course, walking away from a specification can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.
 Please also note the Non-Circumvention provision of the CLA.
 
-### [Some people want to participate but not sign the Contributor Agreement. How do we manage that?](#some-people-want-to-participate-but-not-sign-the-contributor-agreement-how-do-we-manage-that)
+### Some people want to participate but not sign the Contributor Agreement. How do we manage that?
 <a id="some-people-want-to-participate-but-not-sign-the-contributor-agreement-how-do-we-manage-that"></a>
 
 Each group has a public communications channel that anyone may read and write to, without having those people sign the Contributor Agreement (CLA). While this arrangement makes it easier for people to be part of a conversation, accepting text contributions from non-participants (via any channel, electronic or otherwise) raises significant IPR concerns for both participants and implementers. Each group, therefore, also has a contribution list that is only writable by group participants.
@@ -391,54 +389,54 @@ The Contributor Agreement is intended to be lightweight to encourage organizatio
 - Even after a contribution, if the contribution is modified during the evolution of the Specification, the licensing obligations under the CLA dissolve.
 - The final specification commitment is voluntary.
 
-### [If my organization joins no Community Groups, does this proposal change existing agreements or commitments within W3C Working Groups?](#if-my-organization-joins-no-community-groups-does-this-proposal-change-existing-agreements-or-commitments-within-w3c-working-groups)
+### If my organization joins no Community Groups, does this proposal change existing agreements or commitments within W3C Working Groups?
 <a id="if-my-organization-joins-no-community-groups-does-this-proposal-change-existing-agreements-or-commitments-within-w3c-working-groups"></a>
 
 No.
 
-### [How does a Participant make a commitment under the Final Specification Agreement?](#fsa-mechanics)
+### How does a Participant make a commitment under the Final Specification Agreement?
 <a id="fsa-mechanics"></a>
 
 As described in the FAQ question [How do we publish a specification?](#how-do-we-publish-a-specification), when a snapshot Specification is published, the group is informed of an opportunity to make a commitment under the Final Specification Agreement. The announcement includes a link to a page that lists commitments for that Specification as well as group participants that have not yet made a commitment. On that commitments page there is a button for participants to make a commitment.
 
-### [Can non-Participants sign the Final Specification Agreement?](#can-non-participants-sign-the-final-specification-agreement)
+### Can non-Participants sign the Final Specification Agreement?
 <a id="can-non-participants-sign-the-final-specification-agreement"></a>
 
 Yes.
 
-### [What are the mechanics of opting out a contribution?](#what-are-the-mechanics-of-opting-out-a-contribution)
+### What are the mechanics of opting out a contribution?
 <a id="what-are-the-mechanics-of-opting-out-a-contribution"></a>
 
 The [CLA](../about/agreements/cla) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
 
-### [Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?](#can-i-grant-claims-under-a-non-assert-instead-of-the-license-defined-in-the-cla-and-final-specification-agreements)
+### Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?
 <a id="can-i-grant-claims-under-a-non-assert-instead-of-the-license-defined-in-the-cla-and-final-specification-agreements"></a>
 
 No. However, you may, at your option, grant a non-assert in addition to the license provisions of the agreements (see “Optional, Additional Patent Grant.”). Some examples of non-assert agreements include OWF agreements, the Oasis non-Assert Covenant, or the Microsoft Open Specification Promise.
 
-### [Can I publish my contributions to a Community Group Specification under a different license?](#can-i-publish-a-community-group-specification-under-a-different-license)
+### Can I publish my contributions to a Community Group Specification under a different license?
 <a id="can-i-publish-a-community-group-specification-under-a-different-license"></a>
 
 W3C does not restrict authors’ reuse of their contributions to Community Group Specifications.
 
-### [Can I publish code snippets that are part of a Specification under a different license?](#can-i-publish-code-snippets-under-a-different-license)
+### Can I publish code snippets that are part of a Specification under a different license?
 <a id="can-i-publish-code-snippets-under-a-different-license"></a>
 
 Yes, outside the Specification.
 
-### [Can I publish other people’s contributions to a Community Group Specification under a different license?](#can-i-publish-other-peoples-contributions-to-a-community-specification-under-a-different-license)
+### Can I publish other people’s contributions to a Community Group Specification under a different license?
 <a id="can-i-publish-other-peoples-contributions-to-a-community-or-business-group-specification-under-a-different-license"></a>
 
 Yes, under the copyright terms of the CLA. Note, however, that patent commitments extend only to implementations of the Community Group Specification or any W3C Recommendation including that work; please see the Community Group policies for more detail.
 
-### [Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?](#can-i-make-it-a-condition-of-participation-or-publishing-that-people-must-agree-to-licensing-terms-beyond-the-clafsa)
+### Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?
 <a id="can-i-make-it-a-condition-of-participation-or-publishing-that-people-must-agree-to-licensing-terms-beyond-the-clafsa"></a>
 
 No.
 
 ## Transition from incubation to standardization
 
-### [How do Community Groups make it easier to move to the standards track?](#how-do-community-groups-make-it-easier-to-move-to-the-standards-track)
+### How do Community Groups make it easier to move to the standards track?
 <a id="how-do-community-groups-make-it-easier-to-move-to-the-standards-track"></a>
 <a id="can-community-or-business-group-work-accelerate-standardization"></a>
 
@@ -452,7 +450,7 @@ See [How to transition work from a Community Group to a Working Group](https://w
 
 ## Archive a Community Group
 
-### [How do we archive a group and what happens?](#archive-a-group)
+### How do we archive a group and what happens?
 <a id="close-a-group"></a>
 <a id="archive-a-group"></a>
 
@@ -469,7 +467,7 @@ By default, we do nothing to the group's home page (blog), mailing lists, and wi
 - Updating the group's home page description to let people know where to turn (e.g., that work has moved to a W3C Working Group, etc.). The group can augment this communication with a blog post as well.
 - Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list.
 
-### [What are reasons to close an inactive group?](#close-inactive)
+### What are reasons that may lead the W3C staff to archive an inactive group?
 <a id="close-inactive"></a>
 
 From time to time W3C closes inactive groups, in part to make it easier for the community to find active groups. Per the [Community Group process](../about/process/), a group is deemed inactive if there are fewer than 3 participants, if there are no chairs, or if there does not appear to be any activity in the group (e.g., email or activity in known GitHub repositories) within the past six months, or if the only activity is among 3 or fewer people.
@@ -498,14 +496,14 @@ Business Groups differ from Community Groups as follows:
 <a id="do-community-and-business-groups-replace-other-group-types"></a>
 - Community and Business Groups replaced [Incubator Groups (XGs)](/2005/Incubator/).
 
-### [Under what licenses is the W3C Community Group logo available?](#under-what-licenses-is-the-w3c-community-group-logo-available)
+### Under what licenses is the W3C Community Group logo available?
 <a id="under-what-licenses-is-the-w3c-community-group-logo-available"></a>
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/3.0/88x31.png)](https://creativecommons.org/licenses/by/3.0/)
 W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](http://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](../wp-content/themes/ttfv/img/community-group-logo.png).
 The logo is available as [PNG](../src/img/community-group-logo.png) and [SVG](../src/img/community-group-logo-v.svg).
 
-### [Where is the history of agreements?](#where-is-the-history-of-agreements)
+### Where is the history of agreements?
 <a id="where-is-the-history-of-agreements"></a>
 
 Early versions of Community Group processes and policies:
