@@ -24,7 +24,7 @@ See the [comparison of W3C standardization and incubation programs](../compare/i
 ### How can I talk about W3C endorsement of Community Group Specifications?
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
 
-W3C encourages you to spread the word about the work that you are doing in Community and Business groups, and to encourage participation.
+W3C encourages you to spread the word about the work that you are doing in Community Groups, and to encourage participation.
 
 Please do say:
 
@@ -67,7 +67,7 @@ Only the Advisory Committee Representative of a Member organization may join a g
 See also the [Guidelines for Evaluating Individual Requests to Participate in a Group](../about/process/guidelines-for-evaluating-individual-requests-to-participate-in-a-group/).
 
 ### Is W3C Membership required to participate in a Community Group?
-<a id="is-w3c-membership-required-to-participate-in-a-community-or-business-group"></a>
+<a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
 
 No. Anyone may participate in a Community Group without payment of fee, and W3C Membership is not required.
 
@@ -94,8 +94,8 @@ W3C does not currently have a formal policy for pseudonymous participation, but 
 
 W3C Working Groups and Interest Groups can have Invited Experts. Community Groups do not have Invited Experts because anyone may participate.
 
-### Can someone participating in a multi-partner research project join a Community or Business Group?
-<a id="can-someone-participating-in-a-multi-partner-research-project-join-a-community-or-business-group"></a>
+### Can someone participating in a multi-partner research project join a Community Group?
+<a id="can-someone-participating-in-a-multi-partner-research-project-join-a-community-group"></a>
 
 Yes. The primary question from W3C’s perspective is: who controls the patent and copyrights to contributed materials? If the project controls the rights, W3C will ask that a representative who has the authority to sign the CLA on behalf of the project join the group.
 
@@ -152,7 +152,7 @@ Once confident that you can build a community, here are the steps to proposing a
 
 1. [Get a W3C account](/account/request/) (if you don’t have one).
 2. Push the [Create a Community Group](../groups/propose_cg/) button. If you are not logged in, you will be prompted to log in.
-3. Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names. For information on the group description, see [When I propose a Community or Business Group, what should I say in the description?](#proposal-good-practice)
+3. Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names. For information on the group description, see [When I propose a Community Group, what should I say in the description?](#proposal-good-practice)
 
 If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
 Proposals from existing W3C Community members are announced as "Proposed" without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
@@ -161,11 +161,11 @@ Once five people push the button to show their support for the group, W3C will c
 
 **Note**: After support from the fifth person, please expect one business day before the W3C launches the group.
 
-### When I propose a Community or Business Group, what should I say in the description?
+### When I propose a Community Group, what should I say in the description?
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
 
-To encourage participation, a Community or Business Group description should be short, but include enough information to enable people to understand the purpose of the group and what they will do. We recommend including the following information in the group description:
+To encourage participation, a Community Group description should be short, but include enough information to enable people to understand the purpose of the group and what they will do. We recommend including the following information in the group description:
 
 - The group's mission. For example, the first sentence might begin: "The mission of this group is to ...."
 - Whether the group will publish one or more Specifications. If the group plans to publish Specifications, please include the sentence "This group may publish Specifications." If the group does not plan to publish Specifications (e.g., because it will just be a discussion group), this will make it easier for people to join the group (as there will be no patent licensing commitments). In this case, please include the following sentence in the description: "This group will not publish Specifications."
@@ -189,40 +189,17 @@ To change a group's description at any time (even after the launch of the group)
 
 Whenever you are logged in, you can see which groups you have already supported in the [list of proposed groups](../groups/proposed/).
 
-## Run a Community Group
+## Set up and run a Community Group
 
 ### How do we get started in a new Community Group?
 <a id="how-do-we-get-started-in-a-new-group"></a>
-
-Once you have [proposed a group](#how-do-i-propose-a-group) and it has been launched, here are ways to get your group up and running:
-
-- Every group must have one or more Chairs. Read [how to choose your Chair(s)](../about/tool/#choose-chair).
-- Review the [Community Group process](../process/) and [contributor agreements](../about/process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
-- Invite people to join the group; read more about [how to join a group](#how-do-i-join-a-group). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
-- Review your group's home page and the [infrastructure available to your group](../about/tool/) to get work done.
-- @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
-- We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please contact team-community-process@w3.org to have a link added to the group's home page.
-- The Group Chair(s) are authorized to publish Specifications of the group; see [how to publish a specification](#how-do-we-publish-a-specification).
-
-Once you are up and running, see [good practice for running a group](../about/good-practice-for-running-a-group/).
-
-### How do we choose a Chair?
 <a id="how-do-we-choose-a-chair"></a>
-
-Participants choose their own chairs. Please see the [approach in the charter template](https://github.com/w3c/cg-charter/blob/gh-pages/CGCharter.md#chair-selection) as an example.
-Once chairs have been chosen anyone in the group (or the W3C staff) can log in and record that information for the group; for details see [the tool to identify group chairs](../about/tool/#choose-chair).
-
-### Are there training materials for Chairs?
 <a id="training-materials"></a>
 
-- [General W3C Chair Training](https://www.w3.org/2026/Talks/w3c-chairtraining.pdf) (February 2026)
-- [Recording of a Chair training session](https://customer-0kix77mxh2zzzae0.cloudflarestream.com/ae958ca6b17cdefb84545d7b79b3a2ba/watch) (February 2026) 
-- [CG specific intro deck for Chairs](https://www.w3.org/2026/Talks/cg-chairtraining.pdf)
+See [Good Practice for Setting and Running a Community Group](../good-practice-for-running-a-group).
 
-[Contact the W3C staff](#content-staff) if you would like to schedule a discussion about chairing a Community Group.
-
-### Can Community and Business Groups hold meetings?
-<a id="can-community-and-business-groups-hold-meetings"></a>
+### Can Community Groups hold meetings?
+<a id="can-community-groups-hold-meetings"></a>
 
 Yes, both face-to-face and teleconferences. W3C does not provide teleconference services to CGs.
 
@@ -248,7 +225,7 @@ Draft Specifications may be published anywhere, although snapshot Specifications
 ### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
 
-Although it is not possible to change or restyle the overall structure of a Community or Business Group home page, you may request that links be added to the page by [contacting W3C staff](#contact-staff) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
+Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](#contact-staff) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
 
 ## Publish a Community Group Specification
 
@@ -295,7 +272,7 @@ Please [contact W3C staff](#contact-staff) with questions.
 
 See the [Patent and Copyright Policy Summary](../about/process/summary/). Participants agree to these policies (on behalf of their employers or themselves) by joining a Community Group.
 
-### What are main similarities and differences between IPR policies of Working Groups and Community/Business Groups?
+### What are main similarities and differences between IPR policies of Working Groups and Community Groups?
 <a id="what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups"></a>
 <a id="why-did-w3c-create-new-agreements-for-community-groups"></a>
 
@@ -313,7 +290,7 @@ Similarities:
 However, the policies take different approaches in order to meet different needs (e.g., favoring lower risk or quicker startup):
 
 - The W3C Patent Policy is “opt-out”: Participants make commitments based on charter scope, then have exclusion opportunities for each Recommendation.
-- The Community/Business Group policy is “opt-in”: Participants first make commitments over their own contributions (with a limited opt-out period in case of mistakes). Then, when a Specification is stable, participants make a voluntary “final text commitment” over the Specification as well as a royalty-free commitment for material that advances to the Recommendation Track. (There are additional details regarding exclusion in such cases.)
+- The Community Group policy is “opt-in”: Participants first make commitments over their own contributions (with a limited opt-out period in case of mistakes). Then, when a Specification is stable, participants make a voluntary “final text commitment” over the Specification as well as a royalty-free commitment for material that advances to the Recommendation Track. (There are additional details regarding exclusion in such cases.)
 
 #### Copyright
 
@@ -336,7 +313,7 @@ The W3C Community Contributor License Agreement (CLA) includes a copyright grant
 <a id="how-to-make-a-contribution"></a>
 
 Most groups rely on GitHub pull requests. W3C can configure GitHub repos managed by a Community Group so that contributions from non-participants must be reviewed by the W3C staff before they are merged.
-Another mechanism available to all Community and Business Groups (but infrequently used) is a publicly readable “contrib” mailing list where participants can clearly record their Contributions. Read more about [group mailing lists](../about/tool/#lists).
+Another mechanism available to all Community Groups (but infrequently used) is a publicly readable “contrib” mailing list where participants can clearly record their Contributions. Read more about [group mailing lists](../about/tool/#lists).
 In some groups, there may be an Editor whose job it is to record Contributions from other participants. When participants entrust the Editor with the job of recording contributed material, the group must be diligent about recording the true source and date of the Contribution when the Editor is merely transcribing the Contribution. This is particularly important when a Contribution is initially spoken (e.g., during a teleconference) and transcribed by the Editor or some other party. The date of an oral Contribution is the date on which it was spoken.
 
 ### Do all Participants have to sign the Final Specification Agreement?

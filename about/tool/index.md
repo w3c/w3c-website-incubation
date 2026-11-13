@@ -53,8 +53,6 @@ Some of the plugins available by default via the blog include:
 
 To log in (and post to the blog), use the standard WordPress user interface at the top of the group's home page. This provides access to a user dashboard from one which can create new blog posts, pages, events, etc. **Note:** If you are already logged in to the Community Group site and then join a group, you may have to log out and log back in for the system to know you are a participant authorized to post to the blog.
 
-The search box at the top of the site for Community Groups and Business Groups searches within WordPress posts.
-
 ### Adding a page to your site
 
 Group chairs can add "WordPress pages" to the group's site:
@@ -70,14 +68,14 @@ By default, we have configured the system to show the entirety of each recent bl
 ## Mailing lists
 <a id="lists"></a>
 
-Each group has two mailing lists by default, one public and one non-public. Community Groups must use the public list for communications *except* for administrative matters such as exchanging personal information. Business Groups may use either public or non-public lists.
+Each group has two mailing lists by default, one public and one non-public. Community Groups must use the public list for communications *except* for administrative matters such as exchanging personal information. 
 
 Participants are automatically subscribed to these lists when they join the group, and unsubscribed when they leave the group.
 
 The lists are intended to be used as follows for a group with the shortname "mygroup":
 
 - **public-mygroup@w3.org**: Readable and writable by anyone. For group communications with the general public or other groups. Anyone may subscribe to this list, even without joining the group. Those who join the group are subscribed automatically.
-- **internal-mygroup@w3.org**: Readable by group participants, W3C Members, and W3C staff. Community Groups must only use this list for administrative matters. Business Groups may use it for work.
+- **internal-mygroup@w3.org**: Readable by group participants, W3C Members, and W3C staff. Community Groups must only use this list for administrative matters. 
 
 **Note**: In the past we created two additional lists for each group named public-mygroup-contrib and internal-mygroup-contrib, to record contributions to Reports governed by the [W3C Community Contributor License Agreement (CLA)](/community/about/agreements/cla/), but we have discontinued those lists.
 
@@ -131,6 +129,6 @@ In addition to the numerous IRC clients available, W3C offers a [Web-based clien
 
 We have some IRC bots that are useful for groups; follow links for documentation:
 
-- [RRSAgent](/guide/meetings/rrsagent.html), for saving an IRC session to w3.org. Note: you need to set the visibility ("ACLs") of the minutes. From IRC you may do so with "RRSagent, set logs shortname-public" where shortname is the group's shortname. This makes the minutes group-writable (for later editing) and publicly readable. Business Groups may use shortname-internal for minutes that are readable by participants, Members, and W3C staff.
+- [RRSAgent](/guide/meetings/rrsagent.html), for saving an IRC session to w3.org. Note: you need to set the visibility ("ACLs") of the minutes. From IRC you may do so with "RRSagent, set logs shortname-public" where shortname is the group's shortname. This makes the minutes group-writable (for later editing) and publicly readable. 
 - [Zakim](/guide/meetings/zakim.html) for agenda management
 
