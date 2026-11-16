@@ -5,7 +5,7 @@
 <div class="license">
 <ol>
  	<li><span class="u">1. The Purpose of this Agreement</span>.
-This Agreement sets forth the terms under which I make certain copyright and patent rights available to you for your implementation of the Specification. Any other capitalized terms not specifically defined herein have the same meaning as those terms have in the <a href="/policies/patent-policy/">W3C Patent Policy</a>, and if not defined there, in the <a href="/policies/process/">W3C Process Document</a>.</li>
+This Agreement sets forth the terms under which I make certain copyright and patent rights available to you for your implementation of the Specification. Any other capitalized terms not specifically defined herein have the same meaning as those terms have in the <a href="https://www.w3.org/policies/patent-policy/">W3C Patent Policy</a>, and if not defined there, in the <a href="https://www.w3.org/policies/process/">W3C Process Document</a>.</li>
  	<li><span class="u">2. Copyrights</span>.
 <ol>
  	<li><span class="u">2.1. Copyright Grant</span>. I grant to you a perpetual (for the duration of the applicable copyright), worldwide, non-exclusive, no-charge, royalty-free, copyright license, without any obligation for accounting to me, to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of my copyright interest in the Specification.</li>
