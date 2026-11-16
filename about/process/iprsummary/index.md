@@ -1,6 +1,6 @@
 # Patent and copyright summary
 
-This is a summary of the [W3C Community Contributor License Agreement (CLA)](../../about/process/cla/) and [W3C Community Final Specification Agreement](../../about/process/final/). The sole purpose of this document is to provide a helpful summary of the policies. It has no legal standing. For authoritative information, please refer to the policies themselves.
+This is a summary of the [W3C Community Contributor License Agreement (CLA)](../../process/cla/) and [W3C Community Final Specification Agreement](../../process/final/). The sole purpose of this document is to provide a helpful summary of the policies. It has no legal standing. For authoritative information, please refer to the policies themselves.
 
 ## Goals of the Policies
 <a id="goals"></a>
@@ -21,8 +21,8 @@ The two agreements include provisions for both copyright and patent rights; see 
 
 Together, the agreements form a two-step policy so that people make lightweight commitments when work starts and more comprehensive commitments once work is mature.
 
-1. Initially, a participant makes certain commitments regarding **their own Contribution** under the [W3C Community Contributor License Agreement (CLA)](../../about/process/cla/).
-2. Later, a participant can make a **voluntary** commitment regarding **the entire specification** under the [W3C Community Final Specification Agreement (FSA)](../../about/process/final/).
+1. Initially, a participant makes certain commitments regarding **their own Contribution** under the [W3C Community Contributor License Agreement (CLA)](../../process/cla/).
+2. Later, a participant can make a **voluntary** commitment regarding **the entire specification** under the [W3C Community Final Specification Agreement (FSA)](../../process/final/).
 
 Please note that signing the CLA is a requirement for joining a group, but signing the FSA is voluntary.
 
@@ -64,5 +64,5 @@ The CLA and FSA were designed in several ways to make it easy for work to transi
 ## Additional Resources
 <a id="seealso"></a>
 
-- [Community Group FAQ](../../about/faq/) which includes some patent policy questions and answers.
+- [Community Group FAQ](../../faq/) which includes some patent policy questions and answers.
 - [Business Benefits of the W3C Patent Policy](http://www.w3.org/2004/03/pp-points-20040210.html). Although this document was written for the W3C Patent Policy, much of it is relevant for the Community Group policies because they share the same definition of Essential Claims.
