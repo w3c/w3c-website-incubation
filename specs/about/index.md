@@ -10,15 +10,9 @@ Developers, implementers, and other direct users of a Community Group Specificat
 The following sections are designed to inform decisions about whether to
 implement, adopt, or refer to a Community Group Specification.
 
-## Incubation versus standardization
+We welcome review and experimentation with Community Group Specifications, but please remember: <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong> 
 
-We welcome review and experimentation with Community Group Specifications, but please remember: <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
-
-W3C Community Groups are lightweight by design to encourage innovation through rapid iteration. Community Group specifications can be appropriate for experimentation, but these technologies are not on W3C’s roadmap for the web and carry few guarantees. When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
-
-W3C Working Group specifications offer more protections for participants and additional steps to ensure specification quality and interoperability as they mature.
-
-When W3C Groups and other standards bodies want to refer to specifications, they should consider the stability, associated patent commitments, level of endorsement, and overall quality of the referenced specification. Note: The [W3C Normative References policy](https://www.w3.org/guide/process/tilt/normative-references.html) governs references from Recommendation Track Documents, including references to Community Group Specifications.
+See also the [comparison of standardization and incubation programs](../../about/compare/index.md).
 
 ## Communication of Community Group specification status
 
@@ -41,6 +35,8 @@ date.
 After it has been published, a snapshot does not communicate a group's
 ongoing activity related to that technology. Readers should refer to
 the living specification to understand current activity.
+
+When W3C Groups and other standards bodies want to refer to specifications, they should consider the stability, associated patent commitments, level of endorsement, and overall quality of the referenced specification. Note: The [W3C Normative References policy](https://www.w3.org/guide/process/tilt/normative-references.html) governs references from Recommendation Track Documents, including references to Community Group Specifications.
 
 ### Group activity signals
 
