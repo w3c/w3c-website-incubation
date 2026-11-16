@@ -1,4 +1,4 @@
-# Community Group Specification Requirements
+# Community Group specification requirements
 
 A Community Group Specification is either:
 

@@ -1,4 +1,4 @@
-# W3C Community Group Frequently Asked Questions
+# W3C Community Group frequently asked questions
 <a id="what-is-a-w3c-community-group"></a>
 <a id="how-do-i-report-a-bug-or-request-a-feature"></a>
 

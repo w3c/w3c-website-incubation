@@ -1,4 +1,4 @@
-# About Community Group Specifications
+# About Community Group specifications
 
 Developers, implementers, and other direct users of a Community Group Specification generally want to understand its status and find answers to questions such as:
 

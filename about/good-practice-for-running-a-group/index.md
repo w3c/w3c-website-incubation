@@ -1,4 +1,4 @@
-# Good Practice for Setting Up and Running a Community Group
+# Good practice for setting up and running a Community Group
 
 Although each group is different, there are generally accepted practices to help ensure the success of your group. Please send suggestions to team-community-process@w3.org.
 
