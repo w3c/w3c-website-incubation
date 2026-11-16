@@ -2,7 +2,8 @@
 
 *In order to participate in a Community Group, people agree to the following terms upon joining a group; a [summary](../iprsummary/) is available.*
 
-<ol class="agreement-list">
+<div class="license">
+<ol>
  	<li><span id="id1">1. The Purpose and General Terms of this Contributor License Agreement (CLA)</span>. This CLA sets forth the terms under which I will participate in and contribute to the development of the Specification, if any, created by the Project. Any other capitalized terms not specifically defined herein have the same meaning as those terms have in the <a href="https://www.w3.org/policies/patent-policy/">W3C Patent Policy</a>, and if not defined there, in the <a href="https://www.w3.org/policies/process/">W3C Process Document</a>. Any source code outside the Specification created by the Project is not subject to this CLA, but rather subject to separate licensing terms for that source code. The W3C <a href="../../process/">Community and Business Group Process</a> governs the operations of the Project. The Community and Business Group Process delegates some rights to the participants of the Project to establish operational agreements. Those operational agreements must not conflict with or modify this Community and Business Group Process, the <a href=".">Community Contributor License Agreement (CLA)</a>, or the <a href="../final">Final Specification Agreement</a>. Except for the limited definitions specifically referenced herein, this CLA and the Final Specification Agreement, if I sign it, set forth my entire licensing obligations for Specifications created by the Project and supersede all prior negotiations, agreements, understandings, and obligations with respect thereto.</li>
  	<li><span id="id2">2. Copyrights</span>.
 <ol>
@@ -72,3 +73,4 @@ I am encouraged to provide a contact from which licensing information can be obt
 </ol>
 </li>
 </ol>
+</div>
