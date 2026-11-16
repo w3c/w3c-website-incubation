@@ -46,7 +46,7 @@ Please do not suggest this work is related to standardization or is endorsed by 
 <a id="how-do-i-join-a-group"></a>
 <a id="groups-i-am-in"></a>
 
-See [how to get involved in Community Groups](../getinvolved/index.md).
+See [how to get involved in Community Groups](../get-involved/index.md).
 
 
 ### What policies govern participation in a Community Group?

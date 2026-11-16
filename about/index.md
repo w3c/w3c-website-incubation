@@ -18,8 +18,8 @@ When Community Group specifications gain traction, they may advance to standardi
 * **Quick to start**. No charter is required; just a short scope statement and a minimum number of supporters.
 * **Self-organized**. Community Groups organize their own governance, atop a smll number of lightweight CG policies (e.g., for IPR) and shared W3C policies (e.g., Code of Conduct). 
 * **Without time limit**. Communities may continue to work as long as they are functioning well; there is no chartered end date.
-* **IPR balanced**. Community Groups may develop Specifications but are not required to do so. For those that do, the Community Group IPR policies — intellectual property related to patents and copyrights — are designed to make it easy for IPR holders to join a group, to provide implementers with some IPR protection during development of a report, to create a final report that benefits from Royalty-Free licensing commitments, and to license contributions under a permissive copyright.
+* **IPR balanced**. Community Groups may develop Specifications but are not required to do so. For those that do, the Community Group IPR policies — intellectual property related to patents and copyrights — are designed to make it easy for IPR holders to join a group, to provide implementers with some IPR protection during development of a Specification, to create a snapshot Specification that benefits from Royalty-Free licensing commitments, and to license contributions under a permissive copyright.
 * **Tuned for transition to standardization**. Community Group policies and culture are designed to facilitate transition to standardization when Community Group Specifications gain traction.
 
-See also the [detailed comparison of standardization and incubation programs](compare/index.md).
+See also the [comparison of standardization and incubation programs](compare/index.md).
 

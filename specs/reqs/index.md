@@ -41,7 +41,7 @@ validator.
 
 ### Status clarity
 
-* A report must not cause confusion about its status, in particular with respect to deliverables published by Working Groups or Interest Groups. For example, reports must not suggest that they are standards or on the standards-track.
+* A Specification must not cause confusion about its status, in particular with respect to deliverables published by Working Groups or Interest Groups. For example, Specifications must not suggest that they are standards or on the standards-track.
 * To avoid confusion about standardization status, a Community Group Specification must not use a [W3C organization logo](https://www.w3.org/policies/logos/#org-logos) or any logo that could create confusion about the status of the work.
 * Specification title must not include the name W3C.
 
@@ -56,7 +56,7 @@ property coverage for a Specification.
 
 ### Privacy policy
 
-* Reports must not violate the [W3C Privacy Policy](https://www.w3.org/policies/privacy/). In practical terms, this means not tracking report users via a third party system.
+* Specifications must not violate the [W3C Privacy Policy](https://www.w3.org/policies/privacy/). In practical terms, this means not tracking users via a third party system.
 
 ### Requirements specific to snapshots
 

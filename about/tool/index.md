@@ -77,7 +77,7 @@ The lists are intended to be used as follows for a group with the shortname "myg
 - **public-mygroup@w3.org**: Readable and writable by anyone. For group communications with the general public or other groups. Anyone may subscribe to this list, even without joining the group. Those who join the group are subscribed automatically.
 - **internal-mygroup@w3.org**: Readable by group participants, W3C Members, and W3C staff. Community Groups must only use this list for administrative matters. 
 
-**Note**: In the past we created two additional lists for each group named public-mygroup-contrib and internal-mygroup-contrib, to record contributions to Reports governed by the [W3C Community Contributor License Agreement (CLA)](/community/about/agreements/cla/), but we have discontinued those lists.
+**Note**: In the past we created two additional lists for each group named public-mygroup-contrib and internal-mygroup-contrib, to record contributions to Specifications governed by the [W3C Community Contributor License Agreement (CLA)](/community/about/agreements/cla/), but we have discontinued those lists.
 
 ### Requests for additional mailing lists
 
@@ -116,7 +116,7 @@ Cons:
 
 Some of the cons may be mitigated by adding "w3cbot" as an owner of the organization.
 
-W3C uses the "w3c/cg-reports" repo to manage publication of Final Reports. For more detail, see [information about using GitHub to publish Final Reports](https://github.com/w3c/cg-reports?tab=readme-ov-file#cg-reports).
+W3C uses the "w3c/cg-reports" repo to manage publication of snapshot Specifications (formerly called "Final Reports"). For more detail, see [information about using GitHub to publish snapshots](https://github.com/w3c/cg-reports?tab=readme-ov-file#cg-reports).
 
 More general information about W3C's use of GitHub, including good practices for specification development can be found in the resource [W3C on GitHub](/guide/github/).
 
