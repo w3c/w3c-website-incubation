@@ -2,7 +2,7 @@
 
 A Community Group Specification is either:
 
-* A living specification, which changes in place at its address on the Web, or
+* A living specification, which changes in place at its address on the web, or
 * A snapshot, which does not change at that address after the publication date.
 
 Learn more about the [communication of Community Group specification status](../about/index.md#communication-of-community-group-specification-status).
@@ -61,6 +61,6 @@ property coverage for a Specification.
 ### Requirements specific to snapshots
 
 * A version of the Specification must be available in English.
-* Snapshots must be published on the W3C Web site (which is achieved via W3C tooling).
+* Snapshots must be published on the W3C web site (which is achieved via W3C tooling).
 * The content of the snapshot at that URL must not change other than for minor editorial changes.
 

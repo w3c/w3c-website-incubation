@@ -1,12 +1,12 @@
 # About the W3C Incubation Program (Community Groups)
 
-As stated in the [W3C Vision](https://www.w3.org/TR/w3c-vision/), “The fundamental function of W3C is to provide an open forum where diverse voices from around the world and from different organizations and industries work together to evolve the web by building consensus on voluntary global standards for Web technologies.” 
+As stated in the [W3C Vision](https://www.w3.org/TR/w3c-vision/), “The fundamental function of W3C is to provide an open forum where diverse voices from around the world and from different organizations and industries work together to evolve the web by building consensus on voluntary global standards for web technologies.” 
 
-W3C supports the community working together on Web technology specifications through two main programs:
+W3C supports the community working together on web technology specifications through two main programs:
 
 * **Standardization (in W3C Working Groups)**. <a id="standardization"></a> Chartered W3C Working Groups use the [W3C Recommendation Track](https://www.w3.org/policies/process/#rec-track) to solidify broad support for a technology and increase its quality through requirements for consensus decisions, public reviews, implementation, and demonstrated interoperability.
 
-* **Incubation (in W3C Community Groups)**. <a id="incubation"></a> W3C hosts Community Groups to make it easy for people to introduce new ideas for Web and Web-adjacent technology to the W3C community. Community Groups use a [lightweight process](process/index.md) so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
+* **Incubation (in W3C Community Groups)**. <a id="incubation"></a> W3C hosts Community Groups to make it easy for people to introduce new ideas for web and web-adjacent technology to the W3C community. Community Groups use a [lightweight process](process/index.md) so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
 <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
 

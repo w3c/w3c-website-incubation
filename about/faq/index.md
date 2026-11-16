@@ -2,7 +2,7 @@
 <a id="what-is-a-w3c-community-group"></a>
 <a id="how-do-i-report-a-bug-or-request-a-feature"></a>
 
-The W3C Incubation Program is designed to make it easy for people to introduce new ideas for Web and Web-adjacent technology to the W3C community. This happens via Community Groups, which use a lightweight process so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
+The W3C Incubation Program is designed to make it easy for people to introduce new ideas for web and web-adjacent technology to the W3C community. This happens via Community Groups, which use a lightweight process so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
 **Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
@@ -144,7 +144,7 @@ When you join a group, you are automatically subscribed to the group’s list(s)
 ### How do I propose a group?
 <a id="how-do-i-propose-a-group"></a>
 
-Before you propose a group you should be confident that you will be able to build a community around your topic of interest. Community Groups are not meant merely to draw attention to one's own work. They are intended for community discussion around ideas for the Web. For those ideas to gain traction and have a global impact, group Chairs must be committed to driving discussion and participation from diverse stakeholders.
+Before you propose a group you should be confident that you will be able to build a community around your topic of interest. Community Groups are not meant merely to draw attention to one's own work. They are intended for community discussion around ideas for the web. For those ideas to gain traction and have a global impact, group Chairs must be committed to driving discussion and participation from diverse stakeholders.
 
 You should also check to see whether there is already a Community Group working on your topic of interest. It may be easier to contribute to a thriving existing community than to build one from scratch.
 

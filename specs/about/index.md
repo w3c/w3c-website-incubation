@@ -14,7 +14,7 @@ implement, adopt, or refer to a Community Group Specification.
 
 We welcome review and experimentation with Community Group Specifications, but please remember: <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
 
-W3C Community Groups are lightweight by design to encourage innovation through rapid iteration. Community Group specifications can be appropriate for experimentation, but these technologies are not on W3C’s roadmap for the Web and carry few guarantees. When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
+W3C Community Groups are lightweight by design to encourage innovation through rapid iteration. Community Group specifications can be appropriate for experimentation, but these technologies are not on W3C’s roadmap for the web and carry few guarantees. When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
 W3C Working Group specifications offer more protections for participants and additional steps to ensure specification quality and interoperability as they mature.
 
@@ -26,7 +26,7 @@ When W3C Groups and other standards bodies want to refer to specifications, they
 
 A Community Group Specification is either:
 
-* A living specification, which changes in place at its address on the Web, or
+* A living specification, which changes in place at its address on the web, or
 * A snapshot, which does not change at that address after the publication date.
 
 Developers generally prefer living specifications so that implementers

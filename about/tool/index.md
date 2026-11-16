@@ -125,7 +125,7 @@ More general information about W3C's use of GitHub, including good practices for
 
 At their creation, a group may create a chat channel on irc.w3.org:6667. To include a link to that chat channel (or any other chat service available via a URI) in the group's tools menu, please send the URI as [described above](#toolaccess).
 
-In addition to the numerous IRC clients available, W3C offers a [Web-based client](https://webirc.w3.org/) for joining IRC discussion.
+In addition to the numerous IRC clients available, W3C offers a [web-based client](https://webirc.w3.org/) for joining IRC discussion.
 
 We have some IRC bots that are useful for groups; follow links for documentation:
 

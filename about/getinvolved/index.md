@@ -1,15 +1,15 @@
 # Get involved in Community Groups
 
-W3C Community Groups are designed to make it easy to discuss new ideas for Web technology and
+W3C Community Groups are designed to make it easy to discuss new ideas for web technology and
 to create Specifications for those technologies.
 
 People get involved in Community Groups in a variety of ways, some of which do not require formal
 participation:
 
 * Implementing a Community Group Specification (e.g., in a browser)
-* Adopting a Community Group Specification (e.g., in a Web site)
+* Adopting a Community Group Specification (e.g., in a web site)
 * Providing feedback to the group about a Specification
-* Proposing a group to develop new ideas for Web technology
+* Proposing a group to develop new ideas for web technology
 
 Other activities do require formally joining a Community Group:
 

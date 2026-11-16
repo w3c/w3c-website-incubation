@@ -2,8 +2,8 @@
 
 The tables below compare:
 
-* The **W3C standardization program** (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public [reviews](https://www.w3.org/policies/process/#wide-review) conducted during the Recommendation Track process include reviews to help ensure that future Web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and Web architecture.
-* The **W3C incubation program** (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for Web Technology (and possibly fail quickly).
+* The **W3C standardization program** (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public [reviews](https://www.w3.org/policies/process/#wide-review) conducted during the Recommendation Track process include reviews to help ensure that future web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and web architecture.
+* The **W3C incubation program** (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for web Technology (and possibly fail quickly).
 
 This document does not describe other types of W3C deliverables, including W3C Statements, Registries, Group Notes, Test Suites, etc.
 
@@ -26,7 +26,7 @@ For Community Groups, W3C does not make these commitments. In some cases, Commun
 
 |  | **WG Working Draft** | **WG Candidate Rec. Snapshot** | **WG Recommendation** | **CG Draft** | **CG Final** |  
 | ----- | ----- | ----- | ----- | ----- | ----- |
-| **On W3C’s roadmap for the Web** | Yes | Yes | Yes | No | No |  
+| **On W3C’s roadmap for the web** | Yes | Yes | Yes | No | No |  
 | **Represents W3C-wide endorsement** | No | No | Yes | No | No |  
 | **Stability** | Unstable / in development | Stable but not completed | Stable and completed (as a standard) | Unstable / in development | Stable and completed  (as incubation) |  
 | **Satisfies chartered requirements and dependencies** | Unknown | Yes | Yes | Unknown  | Unknown |  
@@ -41,7 +41,7 @@ For Community Groups, W3C does not make these commitments. In some cases, Commun
 
 ## Intellectual property and specifications
 
-One key to the success of the open Web and a core principle of the [W3C Vision](https://www.w3.org/TR/w3c-vision/) is that Web technology be broadly available to implementers on a royalty-free basis. For this reason, W3C asks participants to make intellectual property (IPR) commitments when they join groups. Community Groups have a lighter-weight IPR policy (to foster innovation) but Working Groups provide better patent protection (suitable for global standards).
+One key to the success of the open web and a core principle of the [W3C Vision](https://www.w3.org/TR/w3c-vision/) is that web technology be broadly available to implementers on a royalty-free basis. For this reason, W3C asks participants to make intellectual property (IPR) commitments when they join groups. Community Groups have a lighter-weight IPR policy (to foster innovation) but Working Groups provide better patent protection (suitable for global standards).
 
 |  | Working Group specifications (Recommendation Track) |  Community Group specifications |
 | :---- | ----- | ----- |
@@ -67,7 +67,7 @@ The criteria for participation vary by group type.
 
 ## Group creation and chairing
 
-For a technology to become part of W3C’s roadmap for the Web, W3C has a number of requirements for charter development, review and support by the Membership (in particular of the scope of work), and chair selection. For incubation, it is much easier to start a new group because the W3C community as a whole has not yet invested in the future of that group.
+For a technology to become part of W3C’s roadmap for the web, W3C has a number of requirements for charter development, review and support by the Membership (in particular of the scope of work), and chair selection. For incubation, it is much easier to start a new group because the W3C community as a whole has not yet invested in the future of that group.
 
 |  | Working Groups (Recommendation Track) |  Community Groups |
 | :---- | ----- | ----- |
