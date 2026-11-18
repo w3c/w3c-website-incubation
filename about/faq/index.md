@@ -7,9 +7,7 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 **Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
 
 <a id="contact-staff"></a>
-**Questions?** Please send questions, feedback, feature requests, and bug reports to team-community-process@w3.org. That list is only visible to W3C staff.
-
-For larger suggestions about the program as a whole or new infrastructure features, you may also wish to join the [Community Group Program Community Group](https://www.w3.org/groups/cg/council) and consult its [issue tracker](https://github.com/w3c/cg-council/issues).
+[Contact W3C about Community Groups](../index.md#contact).
 
 ## Community Group Specifications
 
@@ -87,7 +85,7 @@ If you are participating in a group and are affiliated with an organization that
 ### Can I participate pseudonymously?
 <a id="pseudonymous-participation"></a>
 
-W3C does not currently have a formal policy for pseudonymous participation, but is interested in understanding how best to serve the community in this situation. When a person's legal identity is unknown to the community, W3C must nonetheless ensure sufficient IPR confidence within the community for related contributions and take into account existing participation policies. The Chairs of a group and the individual who wishes to participate pseudonymously should [contact the staff](#contact-staff).
+W3C does not currently have a formal policy for pseudonymous participation, but is interested in understanding how best to serve the community in this situation. When a person's legal identity is unknown to the community, W3C must nonetheless ensure sufficient IPR confidence within the community for related contributions and take into account existing participation policies. The Chairs of a group and the individual who wishes to participate pseudonymously should [contact the staff](../index.md#contact).
 
 ### Are there Invited Experts in Community Groups?
 <a id="are-there-invited-experts-in-community-groups"></a>
@@ -179,7 +177,7 @@ In addition:
 
 Please also note that the Community Group process describes grounds for rejection of proposed groups, including "when the scope is likely to cause offense or confusion, appears primarily intended for commercial purposes, is frivolous, or is overly broad." One example of a source of confusion is when the description or materials that are intended as input to the proposed group use the word "standard." Please note that **Community Groups do not publish W3C standards**. Instead, a description should refer to "technology" or "specifications" but not standards.
 
-To change a group's description at any time (even after the launch of the group) [contact W3C staff](#contact-staff).
+To change a group's description at any time (even after the launch of the group) [contact W3C staff](../index.md#contact).
 
 ### How do I support creation of a group?
 <a id="how-do-i-support-creation-of-a-group"></a>
@@ -225,7 +223,7 @@ Draft Specifications may be published anywhere, although snapshot Specifications
 ### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
 
-Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](#contact-staff) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
+Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](../index.md#contact) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
 
 ## Publish a Community Group Specification
 
@@ -241,7 +239,7 @@ Although it is not possible to change or restyle the overall structure of a Comm
 - Once adopted, the draft Specification must satisfy [requirements for Community Group specifications](../../specs/reqs/index.md) including requirements for status information, style sheets, and naming.
 - The Chair publishes the draft Specification via tooling provided by W3C. **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
 
-To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](#contact-staff.
+To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact.
 
 ### How do we publish a snapshot Specification?
 <a id="how-do-we-publish-a-snapshot-spec"></a>
@@ -262,7 +260,7 @@ Yes, see [Requesting approval for a W3C namespace for a Community Group](https:/
 <a id="media-type-registration"></a>
 
 Yes. W3C Community Groups may request to register a **provisional media type** through W3C per the [W3C Policy to Register an Internet Media Type for a W3C Specification](https://www.w3.org/guide/editor/mediatypes.html). All requests for W3C media types submitted to IANA are validated by W3C.
-Please [contact W3C staff](#contact-staff) with questions.
+Please [contact W3C staff](../index.md#contact) with questions.
 
 ## Community Group Specifications and Intellectual Property (IPR)
 
@@ -401,7 +399,7 @@ See [How to transition work from a Community Group to a Working Group](https://w
 <a id="close-a-group"></a>
 <a id="archive-a-group"></a>
 
-To archive a group [contact W3C staff](#contact-staff).
+To archive a group [contact W3C staff](../index.md#contact).
 
 When a group is closed, the following happens automatically:
 

@@ -19,7 +19,7 @@ The W3C Community and Business Group policies seek a balance between individual 
 * The W3C Staff approves the request, which causes the individual to be registered as a participant in the group who has signed the CLA on their own behalf.
 * The W3C Staff rejects the request to join as an individual. The W3C Staff typically allows the individual several months to respond to requests for more information or clarification before rejecting a request.
 
-If you have any questions about participation as an individual, please [contact W3C staff](../../faq/index.md#contact-staff).
+If you have any questions about participation as an individual, please [contact W3C Staff](../../index.md#contact).
 
 ## Considerations
 <a id="considerations"></a>

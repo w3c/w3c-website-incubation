@@ -11,7 +11,7 @@ Once you have [proposed a group](../faq/index.md#how-do-i-propose-a-group) and i
 - Invite people to join the group; read more about [how to join a group](#how-do-i-join-a-group). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
 - Review your group's home page and the [infrastructure available to your group](../about/tool/) to get work done.
 - @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
-- We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please contact team-community-process@w3.org to have a link added to the group's home page.
+- We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
 - The Group Chair(s) are authorized to publish Specifications of the group; see [how to publish a specification](../faq/index.md#how-do-we-publish-a-specification).
 
 ## Run a Community Group
@@ -24,7 +24,7 @@ W3C provides some chair training materials:
 - [Recording of a Chair training session](https://customer-0kix77mxh2zzzae0.cloudflarestream.com/ae958ca6b17cdefb84545d7b79b3a2ba/watch) (February 2026) 
 - [CG specific intro deck for Chairs](https://www.w3.org/2026/Talks/cg-chairtraining.pdf)
 
-[Contact the W3C staff](#contact-staff) if you would like to schedule a discussion about chairing a Community Group.
+[Contact the W3C staff](../index.md#contact) if you would like to schedule a discussion about chairing a Community Group.
 
 
 ### GitHub and Specification development

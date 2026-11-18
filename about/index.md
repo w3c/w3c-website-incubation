@@ -23,3 +23,14 @@ When Community Group specifications gain traction, they may advance to standardi
 
 See also the [comparison of standardization and incubation programs](compare/index.md).
 
+## Incubation program management
+
+The W3C Incubation Program is managed by a <a id="cdl-lead">Community Development Lead</a>, named by W3C management. The roles of the Community Development Lead are described throughout the documentation for this program, especially the [Community Group Process](process/index.md). The Community Development Lead chairs the [Community Group Program CG](https://www.w3.org/groups/cg/council/), which discusses Community Groups and helps ensure that they function smoothly.
+
+[Ian Jacobs](https://www.w3.org/People/Jacobs/) is the Community Development Lead.
+
+### Contact
+
+Please send questions, feedback, feature requests, and bug reports to **team-community-process@w3.org**. That list is only visible to W3C staff.
+
+For larger suggestions about the program as a whole or new infrastructure features, you may also wish to join the [Community Group Program CG](https://www.w3.org/groups/cg/council) and consult its [issue tracker](https://github.com/w3c/cg-council/issues).

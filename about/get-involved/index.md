@@ -72,5 +72,5 @@ Groups often combine these work modes as needed:
 
 ## Questions?
 
-[Contact the W3C staff](../faq/index.md#contact-staff).
+[Contact the W3C staff](index.md#contact).
 
