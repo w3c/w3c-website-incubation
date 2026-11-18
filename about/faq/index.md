@@ -62,7 +62,7 @@ The [W3C Community Group Process](process/) includes a number of participation p
 <a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
 
 Only the Advisory Committee Representative of a Member organization may join a group (or approve requests to join), and does so on behalf of the organization. W3C infrastructure includes tools so that employees of a Member organization can send requests to their Advisory Committee Representative to ask them to join a group.
-See also the [Guidelines for Evaluating Individual Requests to Participate in a Group](../about/process/guidelines-for-evaluating-individual-requests-to-participate-in-a-group/).
+See also the [Guidelines for Evaluating Individual Requests to Participate in a Group](../about/process/ind-req-guidelines/).
 
 ### Is W3C Membership required to participate in a Community Group?
 <a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
