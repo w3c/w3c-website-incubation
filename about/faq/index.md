@@ -4,23 +4,13 @@
 
 The W3C Incubation Program is designed to make it easy for people to introduce new ideas for web and web-adjacent technology to the W3C community. This happens via Community Groups, which use a lightweight process so that contributors can iterate quickly with limited constraints early in the life of an unproven technology.
 
-**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
-
-<a id="contact-staff"></a>
-[Contact W3C about Community Groups](../index.md#contact).
-
-## Community Group Specifications
-
-### Are Community Group Specifications W3C standards?
 <a id="are-community-group-specifications-w3c-standards"></a>
 <a id="does-the-community-group-process-replace-the-recommendation-track"></a>
-
-No. For more information, see [comparison of W3C standardization and incubation programs](../compare/index.md).
-
-### How can I talk about W3C endorsement of Community Group Specifications?
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
+**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization. For more information, see the [comparison of W3C standardization and incubation programs](../compare/index.md) and  [guidance on communications about specifications](../good-practice/#communications-and-branding).
 
-See documentation on [communications and branding](../good-practice/#communications-and-branding).
+<a id="contact-staff"></a>
+Questions? [Contact W3C about Community Groups](../index.md#contact).
 
 ## Participate in a Community Group
 
@@ -87,22 +77,10 @@ When you join a group, you are automatically subscribed to the group’s list(s)
 
 ## About Groups
 
-### How do I propose a group?
+### How do I propose a new Community Group?
 <a id="how-do-i-propose-a-group"></a>
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
-
-### How do I support creation of a group?
-<a id="how-do-i-support-creation-of-a-group"></a>
-
-1. [Get a W3C account](/account/request/) (if you don’t have one).
-2. Push the “Support group” button for the group you wish to support. If you are not logged in, you will be prompted to log in.
-
-Whenever you are logged in, you can see which groups you have already supported in the [list of proposed groups](../groups/proposed/).
-
-## Set up and run a Community Group
-
-### How do we get started in a new Community Group?
 <a id="how-do-we-get-started-in-a-new-group"></a>
 <a id="how-do-we-choose-a-chair"></a>
 <a id="training-materials"></a>
@@ -111,6 +89,14 @@ Whenever you are logged in, you can see which groups you have already supported 
 <a id="what-tools-infrastructure-is-available-to-groups"></a>
 
 See [Community Group good practices](../good-practice/).
+
+### How do I support creation of a group?
+<a id="how-do-i-support-creation-of-a-group"></a>
+
+1. [Get a W3C account](/account/request/) (if you don’t have one).
+2. Push the “Support group” button for the group you wish to support. If you are not logged in, you will be prompted to log in.
+
+Whenever you are logged in, you can see which groups you have already supported in the [list of proposed groups](../groups/proposed/).
 
 ### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
@@ -162,38 +148,16 @@ Please [contact W3C staff](../index.md#contact) with questions.
 <a id="summarize-agreements"></a>
 <a id="sign-cla"></a>
 
-See the [Patent and Copyright Policy Summary](../about/process/summary/). Participants agree to these policies (on behalf of their employers or themselves) by joining a Community Group.
+See [Community Group IPR policies](../get-involved/index.md#intellectual-property-policies).
+
+
+See the [Patent and Copyright Policy Summary](../about/process/summary/). 
 
 ### What are main similarities and differences between IPR policies of Working Groups and Community Groups?
 <a id="what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups"></a>
 <a id="why-did-w3c-create-new-agreements-for-community-groups"></a>
 
-Community Groups have a lighter-weight IPR policy (to foster innovation) but Working Groups provide better patent protection (suitable for global standards).
-
-Here is a *rough* summary of primary similarities and differences between the [W3C Patent Policy](/policies/patent-policy/) and the Community Group IPR policies.
-
-#### Patents
-
-Similarities:
-
-- Participants make Royalty-Free Licensing Requirements as defined in the W3C Patent Policy. However, the scope of defensive suspension is broader in the W3C Patent Policy.
-- Participants have no disclosure obligations over the deliverables of the group.
-
-However, the policies take different approaches in order to meet different needs (e.g., favoring lower risk or quicker startup):
-
-- The W3C Patent Policy is “opt-out”: Participants make commitments based on charter scope, then have exclusion opportunities for each Recommendation.
-- The Community Group policy is “opt-in”: Participants first make commitments over their own contributions (with a limited opt-out period in case of mistakes). Then, when a Specification is stable, participants make a voluntary “final text commitment” over the Specification as well as a royalty-free commitment for material that advances to the Recommendation Track. (There are additional details regarding exclusion in such cases.)
-
-#### Copyright
-
-Differences:
-
-- The Community Group copyright is permissive for the creation of derivative works. The W3C Document License is not, but the W3C Document and Software License (used by most Working Groups) is.
-
-For more information about the W3C Patent Policy, see:
-
-- [W3C Patent Policy FAQ](https://www.w3.org/2003/12/22-pp-faq.html)
-- [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html)
+See the [W3C IPR policy comparison](../compare/index.md#intellectual-property-and-specifications).
 
 ### What is the document license under which Community Group Specifications are published?
 <a id="what-is-the-document-license-under-which-community-group-specifications-are-published"></a>

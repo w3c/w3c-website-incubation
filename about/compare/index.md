@@ -50,6 +50,12 @@ One key to the success of the open web and a core principle of the [W3C Vision](
 | **Organizational IPR commitments** | The Advisory Committee Representative of a W3C Member makes an organizational commitment for all deliverables of the group. | The Advisory Committee Representative of a W3C Member makes an organizational commitment. For non-Members, W3C seeks organizational commitments but evaluates each request to determine if an organizational commitment is unnecessary. |
 | **Individual IPR commitments** | Invited Experts make individual commitments. | Unaffiliated individuals make individual commitments. |
 | **Patent exclusion opportunities**  | Yes, for a limited window of time. W3C convenes a Patent Advisory Group to address such situations. | None, but there’s an opt-out period to withdraw a contribution. |
+| **Disclosure obligations**  | No for specifications in a Working Group where one participates, but Yes for specifications in other Working Groups | None. |
+
+For more information about the W3C Patent Policy, see:
+
+- [W3C Patent Policy FAQ](https://www.w3.org/2003/12/22-pp-faq.html)
+- [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html)
 
 # Group governance
 

@@ -49,7 +49,7 @@ Once five people push the button to show their support for the group, W3C will c
 
 ## Set up a Community Group
 
-Once you have proposed a group and it has been launched, here are ways to get your group up and running:
+Once a Community Group has been launched, here are good practices for the initial setup:
 
 - Every group must have one or more Chairs. Read [how to choose your Chair(s)](../about/tool/#choose-chair).
 - Review the [Community Group process](../process/) and [contributor agreements](../about/process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
