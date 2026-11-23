@@ -99,12 +99,3 @@ Yes. The primary question from W3C’s perspective is: who controls the patent a
 <a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
 
 No. However the Community Development Lead is empowered to do so, and there may be other mechanisms defined in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Guidelines to suspend or remove participants from groups](https://www.w3.org/guide/process/suspension.html).
-
-
-## Work modes
-
-Groups often combine these work modes as needed:
-
-* Asynchronous discussion and specification development, typically on GitHub.
-* Remote meetings
-* Participation in W3C's big annual in-person meeting, called TPAC (typically held in the last quarter each year).

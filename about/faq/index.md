@@ -147,22 +147,15 @@ Please [contact W3C staff](../index.md#contact) with questions.
 ### What are the IPR policies for Community Group Specifications?
 <a id="summarize-agreements"></a>
 <a id="sign-cla"></a>
+<a id="what-is-the-document-license-under-which-community-group-specifications-are-published"></a>
 
 See [Community Group IPR policies](../get-involved/index.md#intellectual-property-policies).
-
-
-See the [Patent and Copyright Policy Summary](../about/process/summary/). 
 
 ### What are main similarities and differences between IPR policies of Working Groups and Community Groups?
 <a id="what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups"></a>
 <a id="why-did-w3c-create-new-agreements-for-community-groups"></a>
 
 See the [W3C IPR policy comparison](../compare/index.md#intellectual-property-and-specifications).
-
-### What is the document license under which Community Group Specifications are published?
-<a id="what-is-the-document-license-under-which-community-group-specifications-are-published"></a>
-
-The W3C Community Contributor License Agreement (CLA) includes a copyright grant (section 2) as does the Final Specification Agreement. In either case, the grant is directly from the person who signs the Agreement to “any person or entity who exercises copyright or patent rights granted under this CLA…”
 
 ### How do I make a contribution to a Specification?
 <a id="i-am-a-participant-how-do-i-make-a-contribution"></a>

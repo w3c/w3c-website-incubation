@@ -84,13 +84,19 @@ Community Groups may work in languages other than English. However:
 * Any Specifications must be available in English.
 * Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.
 
-### Meetings
+### Work modes
 
-Community Groups may (but are not required to) hold both face-to-face meetings and teleconferences. If a group holds meetings, the following are required per the [Community Group process](../agreements/):
+Groups often combine these work modes as needed:
 
-- the meeting is announced to the group in a timely fashion so that people can schedule attendance;
-- an agenda is posted;
-- meeting minutes are published, including topics discussions and decisions.
+* Asynchronous discussion and specification development, typically on GitHub.
+* Remote synchronous meetings.
+* Participation in W3C's big annual in-person meeting, called TPAC (typically held in the last quarter each year).
+
+If a group holds meetings, the Chairs must:
+
+- Announce the schedule to the group in a timely fashion so that people can schedule attendance.
+- Post an agenda.
+- Publish minutes (publicly) including topics discussions and decisions.
 
 ### Decisions
 
