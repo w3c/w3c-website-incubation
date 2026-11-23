@@ -12,9 +12,9 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 <a id="contact-staff"></a>
 Questions? [Contact W3C about Community Groups](../index.md#contact).
 
-## Participate in a Community Group
+## General
 
-### How do I get involved in W3C Community Groups?
+### How do I participate in a Community Group?
 <a id="get-an-account"></a>
 <a id="get-involved"></a>
 <a id="how-do-i-join-a-group"></a>
@@ -29,19 +29,13 @@ Questions? [Contact W3C about Community Groups](../index.md#contact).
 <a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
 <a id="how-do-i-log-in-and-log-out"></a>
 <a id="help-i-cant-log-in"></a>
-
-See [how to get involved in Community Groups](../get-involved/index.md).
-
-### What policies govern participation in a Community Group?
 <a id="participation-policies"></a>
 <a id="code-of-conduct"></a>
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
 
-See [Community Group policies](../get-involved/#policies).
+See [how to get involved in Community Groups](../get-involved/index.md).
 
-## About Groups
-
-### How do I propose a new Community Group?
+### How do I propose / support creation of / run a Community Group?
 <a id="how-do-i-propose-a-group"></a>
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
@@ -51,21 +45,10 @@ See [Community Group policies](../get-involved/#policies).
 <a id="can-community-groups-hold-meetings"></a>
 <a id="can-cgs-and-bgs-conduct-work-in-a-language-other-than-english"></a>
 <a id="what-tools-infrastructure-is-available-to-groups"></a>
-
-See [Community Group good practices](../good-practice/).
-
-### How do I support creation of a group?
 <a id="how-do-i-support-creation-of-a-group"></a>
-
-1. [Get a W3C account](/account/request/) (if you don’t have one).
-2. Push the “Support group” button for the group you wish to support. If you are not logged in, you will be prompted to log in.
-
-Whenever you are logged in, you can see which groups you have already supported in the [list of proposed groups](../groups/proposed/).
-
-### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
 
-Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](../index.md#contact) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
+See [Community Group good practices](../good-practice/).
 
 ## Publish a Community Group Specification
 

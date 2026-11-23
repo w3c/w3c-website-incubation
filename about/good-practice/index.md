@@ -43,7 +43,21 @@ Once confident that you can build a community, here are the steps to proposing a
 If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
 Proposals from existing W3C Community members are announced as "Proposed" without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
 All proposed groups are listed on the [proposed groups page](../groups/proposed/) and recent ones are listed on the [Community Group home page](../). The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.
-Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](../groups/). The three most recent launched groups are displayed on the [Community Group home page](../). All people who supported the group receive an email announcing the launch; those emails are archived at [public-council@w3.org](https://lists.w3.org/Archives/Public/public-council/). Finally, a call for participation in the new group is created as the first blog post on the group's home page.
+
+### Getting support for the proposed group
+
+Before W3C will launch a Community Group, five individuals must express support for the group. In order for a person to support creation of a Community Group, that person must:
+
+1. [Have a W3C account](/account/request/).
+2. Push the “Support group” button for that proposal. If the person is not logged in, they will be prompted to log in.
+
+The [list of proposed groups](../groups/proposed/) shows who has expressed support for the creation of each group.
+
+### W3C launch of the group
+
+Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](../groups/).
+
+All people who supported the group receive an email announcing the launch; those emails are archived at [public-council@w3.org](https://lists.w3.org/Archives/Public/public-council/). 
 
 **Note**: After support from the fifth person, please expect one business day before the W3C launches the group.
 
@@ -77,13 +91,6 @@ Most groups use GitHub for issue management and specification development. A CG 
 
 Chairs publish Specifications on behalf of the group. Specifications must satisfy a small set of [requirements](../specs/reqs/). Read more about [how to publish a living specification](../faq/index.md#how-do-we-publish-a-living-spec).
 
-#### Working in a language other than English
-
-Community Groups may work in languages other than English. However:
-
-* Any Specifications must be available in English.
-* Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.
-
 ### Work modes
 
 Groups often combine these work modes as needed:
@@ -97,6 +104,14 @@ If a group holds meetings, the Chairs must:
 - Announce the schedule to the group in a timely fashion so that people can schedule attendance.
 - Post an agenda.
 - Publish minutes (publicly) including topics discussions and decisions.
+
+#### Working in a language other than English
+
+Community Groups may work in languages other than English. However:
+
+* Any Specifications must be available in English.
+* Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.
+
 
 ### Decisions
 
@@ -134,3 +149,9 @@ Please do not suggest this work is related to standardization or is endorsed by 
 
 Please refer to the [Community Group Process](../process/) for more information.
 
+## FAQ
+
+### What can I modify on the group's home page?
+<a id="modify-home-page"></a>
+
+Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](../index.md#contact) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
