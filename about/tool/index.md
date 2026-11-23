@@ -131,4 +131,6 @@ We have some IRC bots that are useful for groups; follow links for documentation
 
 - [RRSAgent](/guide/meetings/rrsagent.html), for saving an IRC session to w3.org. Note: you need to set the visibility ("ACLs") of the minutes. From IRC you may do so with "RRSagent, set logs shortname-public" where shortname is the group's shortname. This makes the minutes group-writable (for later editing) and publicly readable. 
 - [Zakim](/guide/meetings/zakim.html) for agenda management
+- [Quick start guide](http://dev.w3.org/2002/scribe/scribedoc.htm#Quick_Start_Guide) for setting up tools for managing an agenda, generating minutes, and updating issues lists.
+- [Scribe 101](http://www.w3.org/2008/04/scribe.html): Taking meeting minutes using W3C IRC tools.
 

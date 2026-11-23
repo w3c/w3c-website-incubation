@@ -20,7 +20,7 @@ No. For more information, see [comparison of W3C standardization and incubation 
 ### How can I talk about W3C endorsement of Community Group Specifications?
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
 
-See documentation on [communications and branding](../good-practice-for-running-a-group/#communications-and-branding).
+See documentation on [communications and branding](../good-practice/#communications-and-branding).
 
 ## Participate in a Community Group
 
@@ -85,47 +85,12 @@ People have a “W3C account” which is then used to create a “WordPress acco
 
 When you join a group, you are automatically subscribed to the group’s list(s). The way our lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side.
 
-## Propose a New Community Group
+## About Groups
 
 ### How do I propose a group?
 <a id="how-do-i-propose-a-group"></a>
-
-Before you propose a group you should be confident that you will be able to build a community around your topic of interest. Community Groups are not meant merely to draw attention to one's own work. They are intended for community discussion around ideas for the web. For those ideas to gain traction and have a global impact, group Chairs must be committed to driving discussion and participation from diverse stakeholders.
-
-You should also check to see whether there is already a Community Group working on your topic of interest. It may be easier to contribute to a thriving existing community than to build one from scratch.
-
-Once confident that you can build a community, here are the steps to proposing a group:
-
-1. [Get a W3C account](/account/request/) (if you don’t have one).
-2. Push the [Create a Community Group](../groups/propose_cg/) button. If you are not logged in, you will be prompted to log in.
-3. Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names. For information on the group description, see [When I propose a Community Group, what should I say in the description?](#proposal-good-practice)
-
-If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
-Proposals from existing W3C Community members are announced as "Proposed" without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
-All proposed groups are listed on the [proposed groups page](../groups/proposed/) and recent ones are listed on the [Community Group home page](../). The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.
-Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](../groups/). The three most recent launched groups are displayed on the [Community Group home page](../). All people who supported the group receive an email announcing the launch; those emails are archived at [public-council@w3.org](https://lists.w3.org/Archives/Public/public-council/). Finally, a call for participation in the new group is created as the first blog post on the group's home page.
-
-**Note**: After support from the fifth person, please expect one business day before the W3C launches the group.
-
-### When I propose a Community Group, what should I say in the description?
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
-
-To encourage participation, a Community Group description should be short, but include enough information to enable people to understand the purpose of the group and what they will do. We recommend including the following information in the group description:
-
-- The group's mission. For example, the first sentence might begin: "The mission of this group is to ...."
-- Whether the group will publish one or more Specifications. If the group plans to publish Specifications, please include the sentence "This group may publish Specifications." If the group does not plan to publish Specifications (e.g., because it will just be a discussion group), this will make it easier for people to join the group (as there will be no patent licensing commitments). In this case, please include the following sentence in the description: "This group will not publish Specifications."
-- Who should participate, that is desired skills and expertise.
-
-In addition:
-
-- **Please keep descriptions short** (one or two paragraphs). Please do not include lengthy unedited AI-generated content in your description.
-- Please do not include information about group operations in the description. This can be done after the group has been created in a Community Group charter. We recommend using the [Community Group charter template](https://github.com/w3c/cg-charter/); see [how to get started in a new group](#how-do-we-get-started-in-a-new-group) for more information.
-- A description may include limited HTML markup (including headers, paragraphs, lists, and links).
-
-Please also note that the Community Group process describes grounds for rejection of proposed groups, including "when the scope is likely to cause offense or confusion, appears primarily intended for commercial purposes, is frivolous, or is overly broad." One example of a source of confusion is when the description or materials that are intended as input to the proposed group use the word "standard." Please note that **Community Groups do not publish W3C standards**. Instead, a description should refer to "technology" or "specifications" but not standards.
-
-To change a group's description at any time (even after the launch of the group) [contact W3C staff](../index.md#contact).
 
 ### How do I support creation of a group?
 <a id="how-do-i-support-creation-of-a-group"></a>
@@ -141,32 +106,11 @@ Whenever you are logged in, you can see which groups you have already supported 
 <a id="how-do-we-get-started-in-a-new-group"></a>
 <a id="how-do-we-choose-a-chair"></a>
 <a id="training-materials"></a>
-
-See [Good Practice for Setting and Running a Community Group](../good-practice-for-running-a-group).
-
-### Can Community Groups hold meetings?
 <a id="can-community-groups-hold-meetings"></a>
-
-Yes, both face-to-face and teleconferences. W3C does not provide teleconference services to CGs.
-
-### Can a Community Group conduct work in a language other than English?
 <a id="can-cgs-and-bgs-conduct-work-in-a-language-other-than-english"></a>
-
-Yes. However:
-
-* Any Specifications must be available in English.
-* Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.
-
-### What tools / infrastructure is available to a Community Group?
 <a id="what-tools-infrastructure-is-available-to-groups"></a>
 
-Please see our [documentation of tools and infrastructure](../about/tool).
-
-### Can a Community Group use its own infrastructure not hosted by W3C?
-<a id="can-a-community-group-use-its-own-infrastructure-not-hosted-by-w3c"></a>
-
-For some actions, yes. W3C infrastructure is used to record who joins or leaves a group. A Community Group may use its own infrastructure to host communications, as long as those communications are public and archived permanently. The recommended way to accomplish this is to use a W3C archived mailing list in conjunction with the offsite system.
-Draft Specifications may be published anywhere, although snapshot Specifications are published on W3C’s site.
+See [Community Group good practices](../good-practice/).
 
 ### What can I modify on the group's home page?
 <a id="modify-home-page"></a>
