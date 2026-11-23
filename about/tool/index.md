@@ -65,6 +65,12 @@ Group chairs can add "WordPress pages" to the group's site:
 
 By default, we have configured the system to show the entirety of each recent blog post on the group's home page. You can choose to display only a portion of your post, and you can choose where to cut off the display. To do so, insert a "more tag" using the proper icon in the toolbar or pressing Alt-Shift-T. The homepage will then display only what's before this tag.
 
+### Modifying the blog layout
+<a id="modify-home-page"></a>
+
+Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](../index.md#contact) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
+
+
 ## Mailing lists
 <a id="lists"></a>
 

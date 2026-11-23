@@ -148,10 +148,3 @@ Please do not suggest this work is related to standardization or is endorsed by 
 * This activity is "W3C work".
 
 Please refer to the [Community Group Process](../process/) for more information.
-
-## FAQ
-
-### What can I modify on the group's home page?
-<a id="modify-home-page"></a>
-
-Although it is not possible to change or restyle the overall structure of a Community Group home page, you may request that links be added to the page by [contacting W3C staff](../index.md#contact) In particular, you are strongly encouraged to link to GitHub repos and other tools used by a group. W3C uses tooling to gauge group activity via these tools.
