@@ -38,9 +38,14 @@ If you plan to participate in a Community Group you should familiarize yourself 
 - [W3C Community Group Process](process/), which covers how groups are created and specifications managed.
 - [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 - [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/)
-- [W3C IPR policies](process/iprsummary/)
 
-Note in particular that joining a Community Group that publishes Specifications involves an Intellectual Property (IPR) commitment for any contributions you make to those Specifications.
+### Intellectual property policies
+
+Joining a Community Group that publishes Specifications involves an Intellectual Property (IPR) commitment for any contributions you make to those Specifications. Please see:
+
+- [Overall summary of Community Group IPR policies](process/iprsummary/)
+- [Contributor License Agreement (CLA)](process/cla/), which everyone signs upon joining a Community Group. The [CLA Deed](process/cla-deed/) summarizes this policy.
+- [Final Specification Agreement (FSA)](proces/final/), an optional agreement that is sometimes used to solidify patent commitments around a Community Group Specification. The [FSA Deed](process/fsa-deed) summarizes this policy.
 
 ## Join a Community Group
 
