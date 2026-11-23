@@ -239,7 +239,7 @@ Although it is not possible to change or restyle the overall structure of a Comm
 - Once adopted, the draft Specification must satisfy [requirements for Community Group specifications](../../specs/reqs/index.md) including requirements for status information, style sheets, and naming.
 - The Chair publishes the draft Specification via tooling provided by W3C. **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
 
-To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact.
+To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact).
 
 ### How do we publish a snapshot Specification?
 <a id="how-do-we-publish-a-snapshot-spec"></a>
