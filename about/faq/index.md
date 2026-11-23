@@ -50,44 +50,13 @@ See [how to get involved in Community Groups](../get-involved/index.md).
 
 See [Community Group good practices](../good-practice/).
 
-## Publish a Community Group Specification
-
 ### How do we publish a living Specification?
 <a id="how-do-we-publish-a-living-spec"></a>
 <a id="migrate-from-github"></a>
 <a id="is-there-a-style-for-community-and-business-group-reports"></a>
 <a id="bring-spec-in"></a>
 
-- A Specification is considered to be **input to a Community Group** until the Community Group has made a decision to adopt it as a **Community Group Specification**.
-- A Chair puts a question to the Community Group whether to take up a specification as a Community Group deliverable.
-- The Chair announces the decision on the Community Group's public mailing list and in any other forum actively used by the group.
-- Once adopted, the draft Specification must satisfy [requirements for Community Group specifications](../../specs/reqs/index.md) including requirements for status information, style sheets, and naming.
-- The Chair publishes the draft Specification via tooling provided by W3C. **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
-
-To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact).
-
-For more in-depth guidance, see the [W3C Editors' home page](https://www.w3.org/guide/editor/).
-
-### How do we publish a snapshot Specification?
-<a id="how-do-we-publish-a-snapshot-spec"></a>
-
-**Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
-
-Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Publication of a snapshot Specification triggers a call for "Final Specification Commitments" under the [Final Specification Agreement (FSA)](../about/process/final/). It is **optional** for participants to make a Final Specification Commitment. 
-
-For each snapshot Specification there is a page that lists commitments as well as group participants that have not yet made a commitment. On that commitments page there is a button for people to make a commitment under the FSA.
-
-### Can a Community Group Specification use W3C namespaces?
-<a id="can-i-use-w3c-namespaces-in-our-specification"></a>
-<a id="cg-w3c-namespaces"></a>
-
-Yes, see [Requesting approval for a W3C namespace for a Community Group](https://www.w3.org/guide/editor/namespaces#cg-approval).
-
-### Can a Community Group Specification define a media type for the IANA registry?
-<a id="media-type-registration"></a>
-
-Yes. W3C Community Groups may request to register a **provisional media type** through W3C per the [W3C Policy to Register an Internet Media Type for a W3C Specification](https://www.w3.org/guide/editor/mediatypes.html). All requests for W3C media types submitted to IANA are validated by W3C.
-Please [contact W3C staff](../index.md#contact) with questions.
+See [management of Community Group Specifications](../../specs/management/).
 
 ## Community Group Specifications and Intellectual Property (IPR)
 

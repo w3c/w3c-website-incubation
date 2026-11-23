@@ -85,11 +85,9 @@ W3C provides some chair training materials:
 
 [Contact the W3C staff](../index.md#contact) if you would like to schedule a discussion about chairing a Community Group.
 
-### GitHub and Specification development
+### Manage specifications
 
-Most groups use GitHub for issue management and specification development. A CG Chair may request that W3C set up one or more repos for their group; see [more information about GitHub for CGs](../about/tool/index.md#github). See also [W3C on GitHub](https://www.w3.org/guide/github/) for pointers.
-
-Chairs publish Specifications on behalf of the group. Specifications must satisfy a small set of [requirements](../specs/reqs/). Read more about [how to publish a living specification](../faq/index.md#how-do-we-publish-a-living-spec).
+See [Management of Community Group Specifications](../../specs/management/).
 
 ### Work modes
 
