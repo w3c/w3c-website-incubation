@@ -66,9 +66,12 @@ Joining a Community Group that publishes Specifications involves an Intellectual
 - Visit the [list of Community Groups](https://www.w3.org/community/groups) and choose a group to join.
 - That group's home page has a "Join" button. If you are not logged in, you will be prompted to log into your W3C account. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
 
+### What is your affiliation?
+
 What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../about/process/cla/). Below we describe the join process for different affiliations.
 
-### If you work for a W3C Member
+
+#### If you work for a W3C Member
 <a id="member-participation"></a>
 
 W3C Membership is not required to participate in a Community Group. If you do work for a [W3C Member](https://www.w3.org/membership/list/):
@@ -76,7 +79,7 @@ W3C Membership is not required to participate in a Community Group. If you do wo
 - If you are a Member Advisory Committee Representative, you may join a [current group](../groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
 - If you are otherwise an employee of a W3C Member, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](../groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
 
-### If you work for a non-Member organization
+#### If you work for a non-Member organization
 
 While W3C has a preference for organizational, rather than individual patent and copyright commitments, people may request to participate without representing their organization’s legal interests. 
 
@@ -85,11 +88,11 @@ While W3C has a preference for organizational, rather than individual patent and
 
 If your organization wishes to become a Member, please see [information about W3C Membership](https://www.w3.org/membership/).
 
-### No Affiliation
+#### No Affiliation
 
 - If you have no affiliation with any organization, you may join immediately as an individual.
 
-## Infrastructure impact of joining a group
+### Infrastructure impact of joining a group
 <a id="i-cant-unsubscribe-from-a-groups-list"></a>
 
 Once you have joined a group:
