@@ -25,6 +25,8 @@ Questions? [Contact W3C about Community Groups](../index.md#contact).
 <a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
 <a id="do-i-have-to-join-to-follow-a-groups-work"></a>
 <a id="how-to-i-upload-a-photo-to-my-profile"></a>
+<a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
+<a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
 
 See [how to get involved in Community Groups](../get-involved/index.md).
 
@@ -34,27 +36,6 @@ See [how to get involved in Community Groups](../get-involved/index.md).
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
 
 See [Community Group policies](../get-involved/#policies).
-
-### Can an individual who works for a W3C Member join a Community Group?
-<a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
-
-See [participating as a Member in a Community Group](../get-involved/#member-participation).
-
-### Is W3C Membership required to participate in a Community Group?
-<a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
-
-No. Anyone may participate in a Community Group without payment of fee, and W3C Membership is not required. If your organization wishes to become a Member, please see [information about W3C Membership](https://www.w3.org/membership/).
-
-### Are there Invited Experts in Community Groups?
-<a id="are-there-invited-experts-in-community-groups"></a>
-
-W3C Working Groups and Interest Groups can have Invited Experts. Community Groups do not have Invited Experts because anyone may participate.
-
-### Do Community Groups have staff contacts?
-<a id="staff-contact"></a>
-
-W3C Working Groups and Interest Groups have Staff Contacts (whose roles are defined in the W3C Process Document). Community Groups do not have Staff Contacts, although staff may participate in Community Groups,
-especially in support of W3C strategic priorities. The nature of the participation varies by group.
 
 ### How do I log in and log out?
 <a id="how-do-i-log-in-and-log-out"></a>

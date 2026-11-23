@@ -18,11 +18,15 @@ You will need to join a Community Group for these activities:
 * Contributing to a Community Group Specification
 * Chairing a group to help participants achieve their goals
 
-This document describes participation in a W3C Community Group. See also [how to propose and run a Community Group](../good-practice/).
+This document describes participation in a W3C Community Group:
 
-[Contact the W3C staff](../index.md#contact) with any questions.
+* [Get a W3C user agent](#get-a-w3c-user-account)
+* [Familiarize yourself with Community Group policies](#policies)
+* [Join a Community Group](#join-a-community-group)
 
-## Get a W3C User Account
+See also [how to propose and run a Community Group](../good-practice/) and [contact the W3C staff](../index.md#contact) with any questions.
+
+## Get a W3C user account
 
 Some of these activities (such as joining or proposing a group) require you to have a W3C account. There is no cost for a W3C account.
 
@@ -30,7 +34,7 @@ Some of these activities (such as joining or proposing a group) require you to h
 - Optionally [update your photo](https://www.w3.org/users/myprofile/).
 - Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating. 
 
-## Familiarize yourself with Community Group Policies
+## Familiarize yourself with Community Group policies
 <a id="policies"></a>
 
 If you plan to participate in a Community Group you should familiarize yourself with policies that govern participation:
@@ -57,7 +61,7 @@ What you see after pushing the Join button depends on the affiliation you have d
 ### If you work for a W3C Member
 <a id="member-participation"></a>
 
-If you work for a [W3C Member](https://www.w3.org/membership/list/):
+W3C Membership is not required to participate in a Community Group. If you do work for a [W3C Member](https://www.w3.org/membership/list/):
 
 - If you are a Member Advisory Committee Representative, you may join a [current group](../groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
 - If you are otherwise an employee of a W3C Member, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](../groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
@@ -68,6 +72,8 @@ While W3C has a preference for organizational, rather than individual patent and
 
 - If you are affiliated with a non-Member organization, you may join a [current group](../groups/) immediately on behalf of the organization, which we recommend in most cases.
 - Or, you may request to participate without representing your affiliated organization, but those requests are subject to approval at the discretion of the W3C Staff. We attempt to address requests within one business day. W3C publishes [guidelines for evaluating individual requests to participate in a group](../about/process/ind-req-guidelines/).
+
+If your organization wishes to become a Member, please see [information about W3C Membership](https://www.w3.org/membership/).
 
 ### No Affiliation
 
@@ -99,3 +105,13 @@ Yes. The primary question from W3C’s perspective is: who controls the patent a
 <a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
 
 No. However the Community Development Lead is empowered to do so, and there may be other mechanisms defined in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Guidelines to suspend or remove participants from groups](https://www.w3.org/guide/process/suspension.html).
+
+### Are there Invited Experts in Community Groups?
+<a id="are-there-invited-experts-in-community-groups"></a>
+
+No. W3C Working Groups and Interest Groups can have Invited Experts. Community Groups do not have Invited Experts because anyone may participate.
+
+### Do Community Groups have staff contacts?
+<a id="staff-contact"></a>
+
+No. W3C Working Groups and Interest Groups have Staff Contacts (whose roles are defined in the W3C Process Document). Community Groups do not have Staff Contacts, although staff may participate in Community Groups, especially in support of W3C strategic priorities.
