@@ -241,6 +241,8 @@ Although it is not possible to change or restyle the overall structure of a Comm
 
 To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact).
 
+For more in-depth guidance, see the [W3C Editors' home page](https://www.w3.org/guide/editor/).
+
 ### How do we publish a snapshot Specification?
 <a id="how-do-we-publish-a-snapshot-spec"></a>
 
