@@ -27,6 +27,8 @@ Questions? [Contact W3C about Community Groups](../index.md#contact).
 <a id="how-to-i-upload-a-photo-to-my-profile"></a>
 <a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
 <a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
+<a id="how-do-i-log-in-and-log-out"></a>
+<a id="help-i-cant-log-in"></a>
 
 See [how to get involved in Community Groups](../get-involved/index.md).
 
@@ -36,25 +38,6 @@ See [how to get involved in Community Groups](../get-involved/index.md).
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
 
 See [Community Group policies](../get-involved/#policies).
-
-### How do I log in and log out?
-<a id="how-do-i-log-in-and-log-out"></a>
-
-W3C uses a mix of HTTP Basic Authentication and a web form based login system for resources that are restricted or personalized. This means that when you attempt to access a resource that requires a user name and password, you are prompted. Thereafter you are logged in. But there is no log out procedure for HTTP-based authentication.
-We also use some tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have log in and log out procedures. The username and passwords are the same as for other pages.
-
-### Help, I can’t log in!
-<a id="help-i-cant-log-in"></a>
-
-Please log in to our Community Group site with your W3C username, not your email address.
-People have a “W3C account” which is then used to create a “WordPress account”. We have limited (LDAP) synchronization between the accounts (but plan to improve our LDAP sync). As a result, there are a small number of issues that can occur if the accounts are not in sync:
-
-- You cannot log in to WordPress and an error message indicates that there is already an account with your email address. Solution: W3C has to update your email address in your WordPress account.
-
-### Help, I can’t unsubscribe from a group’s list!
-<a id="i-cant-unsubscribe-from-a-groups-list"></a>
-
-When you join a group, you are automatically subscribed to the group’s list(s). The way our lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side.
 
 ## About Groups
 

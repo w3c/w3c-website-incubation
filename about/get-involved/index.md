@@ -34,6 +34,16 @@ Some of these activities (such as joining or proposing a group) require you to h
 - Optionally [update your photo](https://www.w3.org/users/myprofile/).
 - Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating. 
 
+### Logging in to w3.org
+
+Please log in to w3.org site with **your W3C username**, not your email address.
+
+Notes: 
+
+- On w3.org, W3C uses a mix of HTTP Basic Authentication and a web form based login system. **There is no log out procedure for HTTP-based authentication**.
+- Community Groups also use some tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have log in and log out procedures. The username and passwords are the same as for w3.org.
+- If you encounter an issue logging into a Community Group's WordPress site, please [contact W3C staff](../index.md#contact]). W3C may need to  update your email address in your WordPress account.
+
 ## Familiarize yourself with Community Group policies
 <a id="policies"></a>
 
@@ -78,6 +88,15 @@ If your organization wishes to become a Member, please see [information about W3
 ### No Affiliation
 
 - If you have no affiliation with any organization, you may join immediately as an individual.
+
+## Infrastructure impact of joining a group
+<a id="i-cant-unsubscribe-from-a-groups-list"></a>
+
+Once you have joined a group:
+
+- You are listed as a group participant.
+- You are automatically subscribed to the group’s mailing list(s). The way our lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side. 
+- You are subscribed to the group's calendar(s). Group meetings will show up in [your W3C calendar](https://www.w3.org/users/myprofile/calendar/).
 
 ## FAQ regarding participation
 
