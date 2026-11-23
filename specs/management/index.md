@@ -48,7 +48,8 @@ A Community Group Specification may use W3C namespaces; see [Requesting approval
 
 ### Media types
 
-
+W3C Community Groups may request to register a **provisional media type** through W3C per the [W3C Policy to Register an Internet Media Type for a W3C Specification](https://www.w3.org/guide/editor/mediatypes.html). All requests for W3C media types submitted to IANA are validated by W3C.
+Please [contact W3C staff](../index.md#contact) with questions.
 
 ### More information
 
