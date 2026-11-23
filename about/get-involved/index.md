@@ -18,7 +18,7 @@ You will need to join a Community Group for these activities:
 * Contributing to a Community Group Specification
 * Chairing a group to help participants achieve their goals
 
-This document describes how to get started in a W3C Community Group; see the [Community Group FAQ](../faq/index.md) for other information about participation.
+This document describes participation in a W3C Community Group. See also [how to propose and run a Community Group](../good-practice/).
 
 [Contact the W3C staff](../index.md#contact) with any questions.
 

@@ -2,6 +2,10 @@
 
 Although each group is different, there are generally accepted practices to help ensure the success of your group.
 
+* [Propose a group](#propose-a-community-group)
+* [Set up a group](#set-up-a-community-group) once it has been created.
+* [Run a group](#run-a-community-group)
+
 ## Propose a Community Group
 
 ### Preparation
