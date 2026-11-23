@@ -77,8 +77,18 @@ See also the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 
 ### Communications and Branding
 
-Please refer to the Community Group Process on:
+W3C encourages you to spread the word about the work that you are doing in Community Groups, and to encourage participation.
 
-- [General Communications Policies](../agreements/#general-policies)
-- [Communications and Branding](../agreements/#comm-communications)
+Please do say:
 
+* This is community-driven work happening in a W3C Community Group.
+* W3C hosts Community Groups.
+
+Please do not suggest this work is related to standardization or is endorsed by W3C. For example, do not say:
+
+* W3C endorses this group's Specification.
+* The effort of this Community Group is standardization.
+* This Specification is a draft standard.
+* This activity is "W3C work".
+
+Please refer to the [Community Group Process](../process/) for more information.

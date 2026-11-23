@@ -15,26 +15,12 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 <a id="are-community-group-specifications-w3c-standards"></a>
 <a id="does-the-community-group-process-replace-the-recommendation-track"></a>
 
-No. Community Groups are for incubation. When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
-
-See the [comparison of W3C standardization and incubation programs](../compare/index.md).
+No. For more information, see [comparison of W3C standardization and incubation programs](../compare/index.md).
 
 ### How can I talk about W3C endorsement of Community Group Specifications?
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
 
-W3C encourages you to spread the word about the work that you are doing in Community Groups, and to encourage participation.
-
-Please do say:
-
-* This is community-driven work happening in a W3C Community Group.
-* W3C hosts Community Groups.
-
-Please do not suggest this work is related to standardization or is endorsed by W3C. For example, do not say:
-
-* W3C endorses this group's Specification.
-* The effort of this Community Group is standardization.
-* This Specification is a draft standard.
-* This activity is "W3C work".
+See documentation on [communications and branding](../good-practice-for-running-a-group/#communications-and-branding).
 
 ## Participate in a Community Group
 
@@ -43,80 +29,42 @@ Please do not suggest this work is related to standardization or is endorsed by 
 <a id="get-involved"></a>
 <a id="how-do-i-join-a-group"></a>
 <a id="groups-i-am-in"></a>
+<a id="i-am-in-a-community-group-the-organization-i-work-for-becomes-a-w3c-member-what-happens"></a>
+<a id="pseudonymous-participation"></a>
+<a id="can-someone-participating-in-a-multi-partner-research-project-join-a-community-group"></a>
+<a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
+<a id="do-i-have-to-join-to-follow-a-groups-work"></a>
+<a id="how-to-i-upload-a-photo-to-my-profile"></a>
 
 See [how to get involved in Community Groups](../get-involved/index.md).
-
 
 ### What policies govern participation in a Community Group?
 <a id="participation-policies"></a>
 <a id="code-of-conduct"></a>
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
 
-The [W3C Community Group Process](process/) includes a number of participation policies:
-
-- [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
-- [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/)
-- [W3C IPR policies](process/iprsummary/)
+See [Community Group policies](../get-involved/#policies).
 
 ### Can an individual who works for a W3C Member join a Community Group?
 <a id="can-an-individual-who-works-for-a-w3c-member-join-a-community-group"></a>
 
-Only the Advisory Committee Representative of a Member organization may join a group (or approve requests to join), and does so on behalf of the organization. W3C infrastructure includes tools so that employees of a Member organization can send requests to their Advisory Committee Representative to ask them to join a group.
-See also the [Guidelines for Evaluating Individual Requests to Participate in a Group](../about/process/ind-req-guidelines/).
+See [participating as a Member in a Community Group](../get-involved/#member-participation).
 
 ### Is W3C Membership required to participate in a Community Group?
 <a id="is-w3c-membership-required-to-participate-in-a-community-group"></a>
 
-No. Anyone may participate in a Community Group without payment of fee, and W3C Membership is not required.
-
-If your organization wishes to become a Member, please see [information about W3C Membership](/membership/).
-
-### I am in a Community Group. The organization I work for becomes a W3C Member. What happens?
-<a id="i-am-in-a-community-group-the-organization-i-work-for-becomes-a-w3c-member-what-happens"></a>
-
-If you are participating in a group and are affiliated with an organization that becomes a W3C Member:
-
-- W3C updates your account to record your affiliation with a W3C Member.
-- This automatically ends your participation in the Community Group. We do this because changes in employment change representation under the Contributor Agreement (CLA).
-- Your (now Member) organization is encouraged to rejoin the group. For W3C Members, the Advisory Committee Representative is the only person authorized to join a Community Group. After joining, the Advisory Committee Representative nominates you as a participant.
-
-**Note:** Some of these actions happen automatically, others manually. W3C expects to streamline the process of organization transitions and their impact on participants.
-
-### Can I participate pseudonymously?
-<a id="pseudonymous-participation"></a>
-
-W3C does not currently have a formal policy for pseudonymous participation, but is interested in understanding how best to serve the community in this situation. When a person's legal identity is unknown to the community, W3C must nonetheless ensure sufficient IPR confidence within the community for related contributions and take into account existing participation policies. The Chairs of a group and the individual who wishes to participate pseudonymously should [contact the staff](../index.md#contact).
+No. Anyone may participate in a Community Group without payment of fee, and W3C Membership is not required. If your organization wishes to become a Member, please see [information about W3C Membership](https://www.w3.org/membership/).
 
 ### Are there Invited Experts in Community Groups?
 <a id="are-there-invited-experts-in-community-groups"></a>
 
 W3C Working Groups and Interest Groups can have Invited Experts. Community Groups do not have Invited Experts because anyone may participate.
 
-### Can someone participating in a multi-partner research project join a Community Group?
-<a id="can-someone-participating-in-a-multi-partner-research-project-join-a-community-group"></a>
-
-Yes. The primary question from W3C’s perspective is: who controls the patent and copyrights to contributed materials? If the project controls the rights, W3C will ask that a representative who has the authority to sign the CLA on behalf of the project join the group.
-
 ### Do Community Groups have staff contacts?
 <a id="staff-contact"></a>
 
 W3C Working Groups and Interest Groups have Staff Contacts (whose roles are defined in the W3C Process Document). Community Groups do not have Staff Contacts, although staff may participate in Community Groups,
 especially in support of W3C strategic priorities. The nature of the participation varies by group.
-
-### Can the Chair force a participant to leave the group?
-<a id="can-the-chair-force-a-participant-to-leave-the-group"></a>
-
-No. However the Community Development Lead is empowered to do so, and there may be other mechanisms defined in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Guidelines to suspend or remove participants from groups](https://www.w3.org/guide/process/suspension.html).
-
-### Can I interact with a group without joining?
-<a id="do-i-have-to-join-to-follow-a-groups-work"></a>
-
-Yes. You do not need to join the group if you only intend to follow the group’s work or engage in discussions without making material contributions; you may use the public mailing lists for those purposes. However, if you plan to contribute materially to the development of a Specification, W3C requires that you participate under the CLA.
-
-### How do I add a photo to my profile?
-<a id="how-to-i-upload-a-photo-to-my-profile"></a>
-
-[Update your photo](https://www.w3.org/users/myprofile/); you will be prompted to log in if you have not done so already.
 
 ### How do I log in and log out?
 <a id="how-do-i-log-in-and-log-out"></a>
