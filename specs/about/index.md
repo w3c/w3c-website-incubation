@@ -12,7 +12,7 @@ implement, adopt, or refer to a Community Group Specification.
 
 We welcome review and experimentation with Community Group Specifications, but please remember: <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong> 
 
-See also the [comparison of standardization and incubation programs](../../about/compare/index.md).
+See also the [comparison of standardization and incubation programs](../../about/compare/).
 
 ## Communication of Community Group specification status
 

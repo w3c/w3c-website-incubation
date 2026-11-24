@@ -23,13 +23,13 @@ The Chair announces the decision on the Community Group's public mailing list an
 
 Most groups use GitHub for issue management and specification management. A CG Chair may request that W3C set up one or more repos for their group; see [more information about GitHub for CGs](../../about/tool/index.md#github). See also [W3C on GitHub](https://www.w3.org/guide/github/) for pointers.
 
-To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../index.md#contact).
+To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organization](https://github.com/w3c-cg/) (which offers some tooling to help groups manage Specifications), [contact W3C staff](../../about/index.md#contact).
 
 Most groups GitHub pull requests to manage contributions. W3C can configure GitHub repos managed by a Community Group so that contributions from non-participants must be reviewed by the W3C staff before they are merged.
 
 ### Opting out a contribution
 
-The [CLA](../about/process/cla) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
+The [CLA](../../about/process/cla/) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
 
 ### Regarding contributions from non-participants
 
@@ -58,7 +58,7 @@ The [W3C Editors' home page](https://www.w3.org/guide/editor/) includes general 
 
 ### Living specifications and snapshots
 
-Developers generally prefer living specifications so that implementers and adopters always find up-to-date information at the same link. Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Read more about [living specifications and snapshots](../about/index.md#living-specifications-and-snapshots).
+Developers generally prefer living specifications so that implementers and adopters always find up-to-date information at the same link. Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Read more about [living specifications and snapshots](../../about/index.md#living-specifications-and-snapshots).
 
 ### Namspaces
 
@@ -67,7 +67,7 @@ A Community Group Specification may use W3C namespaces; see [Requesting approval
 ### Media types
 
 W3C Community Groups may request to register a **provisional media type** through W3C per the [W3C Policy to Register an Internet Media Type for a W3C Specification](https://www.w3.org/guide/editor/mediatypes.html). All requests for W3C media types submitted to IANA are validated by W3C.
-Please [contact W3C staff](../index.md#contact) with questions.
+Please [contact W3C staff](../../about/index.md#contact) with questions.
 
 ## IPR
 
@@ -78,7 +78,7 @@ For background about IPR plicies related to specifications see:
 
 ### Final Specification Commitments
 
-Publication of a snapshot Specification triggers a call for "Final Specification Commitments" under the [Final Specification Agreement (FSA)](../about/process/final/). The announcement includes instructions for how participants can make a commitment. It is **optional** for participants to make a Final Specification Commitment. 
+Publication of a snapshot Specification triggers a call for "Final Specification Commitments" under the [Final Specification Agreement (FSA)](../../about/process/final/). The announcement includes instructions for how participants can make a commitment. It is **optional** for participants to make a Final Specification Commitment. 
 
 Note that when participants choose not to make a Final Specification Commitment, this can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.
 

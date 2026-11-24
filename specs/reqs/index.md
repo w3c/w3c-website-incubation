@@ -5,7 +5,7 @@ A Community Group Specification is either:
 * A living specification, which changes in place at its address on the web, or
 * A snapshot, which does not change at that address after the publication date.
 
-Learn more about the [communication of Community Group specification status](../about/index.md#communication-of-community-group-specification-status).
+Learn more about the [communication of Community Group specification status](../../about/index.md#communication-of-community-group-specification-status).
 
 ## Format requirements for Community Group specifications
 
@@ -47,8 +47,8 @@ validator.
 
 ### Copyright statement
 
-* Living specifications must use the boilerplate text (as required by the validator) that refers to the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
-* Snapshots must use the boilerplate text (as required by the validator) that refers to the [Final Specification Agreement (FSA)](https://www.w3.org/community/about/process/fsa/).
+* Living specifications must use the boilerplate text (as required by the validator) that refers to the [W3C Community Contributor License Agreement (CLA)](../../about/process/cla/).
+* Snapshots must use the boilerplate text (as required by the validator) that refers to the [Final Specification Agreement (FSA)](../../about/process/fsa/).
 
 The reason is that Community Groups publish snapshots (formerly known
 as Final Reports) almost exclusively in order to expand intellectual
