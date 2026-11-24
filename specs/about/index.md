@@ -16,7 +16,7 @@ See also the [comparison of standardization and incubation programs](../../about
 
 ## Communication of Community Group specification status
 
-### Living documents and snapshots
+### Living specifications and snapshots
 
 A Community Group Specification is either:
 

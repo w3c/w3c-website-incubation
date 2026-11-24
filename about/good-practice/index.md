@@ -5,6 +5,8 @@ Although each group is different, there are generally accepted practices to help
 * [Propose a group](#propose-a-community-group)
 * [Set up a group](#set-up-a-community-group) once it has been created.
 * [Run a group](#run-a-community-group)
+* [Transition to standardization](#transition-to-standardization)
+* [Archive a Community Group](#archive-a-community-group)
 
 ## Propose a Community Group
 
@@ -65,10 +67,10 @@ All people who supported the group receive an email announcing the launch; those
 
 Once a Community Group has been launched, here are good practices for the initial setup:
 
-- Every group must have one or more Chairs. Read [how to choose your Chair(s)](../about/tool/#choose-chair).
-- Review the [Community Group process](../process/) and [contributor agreements](../about/process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
+- Every group must have one or more Chairs. Read [how to choose your Chair(s)](..//tool/#choose-chair).
+- Review the [Community Group process](../process/) and [contributor agreements](..//process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
 - Invite people to join the group; read more about [how to join a group](#how-do-i-join-a-group). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
-- Review your group's home page and the [infrastructure available to your group](../about/tool/) to get work done.
+- Review your group's home page and the [infrastructure available to your group](../tool/) to get work done.
 - @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
 - We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
 - The Group Chair(s) are authorized to publish Specifications of the group; see [how to publish a specification](../faq/index.md#how-do-we-publish-a-specification).
@@ -146,3 +148,34 @@ Please do not suggest this work is related to standardization or is endorsed by 
 * This activity is "W3C work".
 
 Please refer to the [Community Group Process](../process/) for more information.
+
+## Transition to standardization
+
+When a Community Group wishes for a Working Group to adopt one of its Specifications, W3C facilitates the transition to the W3C Standards Track in a number of ways:
+
+- **Continuity of IPR commitments.** The Community Group Agreement is designed to ensure smooth transition of IPR commitments from Community Groups to Working Groups.
+- **Continuity of participation.** When a Working Group takes up a Community Group Specification, non-Member employees may continue their participation in the Working Group for a limited duration while their employer makes the transition to Membership. The individual’s employer must have fulfilled the organizational patent requirements of the Community Group Agreement.
+- **Adoption by an Existing Working Group.** If W3C has chartered a Working Group with a scope that encompasses the deliverable of a Community Group, the Working Group may adopt it without needing to recharter.
+
+See [How to transition work from a Community Group to a Working Group](https://www.w3.org/guide/process/cg-transition.html) for more information.
+
+## Archive a Community Group
+
+From time to time W3C archives inactive groups, in part to make it easier for the community to find active groups. A Chair may also request to archive a group by [contacting W3C staff](../index.md#contact).
+
+Per the [Community Group process](../process/), a group is deemed inactive if there are fewer than 3 participants, if there are no chairs, or if there does not appear to be any activity in the group (e.g., email or activity in known GitHub repositories) within the past six months, or if the only activity is among 3 or fewer people.
+
+See [W3C documentation on closing Community Groups](https://www.w3.org/community/council/wiki/Closing_a_Community_or_Business_Group).
+
+### Impact of archiving a group
+
+When a group is archived, the following happens automatically:
+
+- The list of participants is emptied and people can no longer join the group.
+- The group's home page indicates that it has been closed and the date of closure.
+- The group appears in the [list of past groups](../../groups/past/).
+
+By default, W3C does nothing to the group's home page (blog), mailing lists, and wiki. However, we recommend:
+
+- Updating the group's home page description to let people know where to turn (e.g., that work has moved to a W3C Working Group, etc.). The group can augment this communication with a blog post as well.
+- Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list.

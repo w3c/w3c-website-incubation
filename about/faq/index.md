@@ -12,9 +12,7 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 <a id="contact-staff"></a>
 Questions? [Contact W3C about Community Groups](../index.md#contact).
 
-## General
-
-### How do I participate in a Community Group?
+## How do I participate in a Community Group?
 <a id="get-an-account"></a>
 <a id="get-involved"></a>
 <a id="how-do-i-join-a-group"></a>
@@ -35,7 +33,7 @@ Questions? [Contact W3C about Community Groups](../index.md#contact).
 
 See [how to get involved in Community Groups](../get-involved/index.md).
 
-### How do I propose / support creation of / run a Community Group?
+## How do I propose / support creation of / run a Community Group?
 <a id="how-do-i-propose-a-group"></a>
 <a id="proposal-good-practice"></a>
 <a id="change-description"></a>
@@ -50,140 +48,13 @@ See [how to get involved in Community Groups](../get-involved/index.md).
 
 See [Community Group good practices](../good-practice/).
 
-### How do we publish a living Specification?
+## How do we manage our Specification?
 <a id="how-do-we-publish-a-living-spec"></a>
 <a id="migrate-from-github"></a>
 <a id="is-there-a-style-for-community-and-business-group-reports"></a>
 <a id="bring-spec-in"></a>
 
-See [management of Community Group Specifications](../../specs/management/).
-
-## Community Group Specifications and Intellectual Property (IPR)
-
-### What are the IPR policies for Community Group Specifications?
-<a id="summarize-agreements"></a>
-<a id="sign-cla"></a>
-<a id="what-is-the-document-license-under-which-community-group-specifications-are-published"></a>
-
-See [Community Group IPR policies](../get-involved/index.md#intellectual-property-policies).
-
-### What are main similarities and differences between IPR policies of Working Groups and Community Groups?
-<a id="what-are-main-similarities-and-differences-between-ipr-policies-of-working-groups-and-communitybusiness-groups"></a>
-<a id="why-did-w3c-create-new-agreements-for-community-groups"></a>
-
-See the [W3C IPR policy comparison](../compare/index.md#intellectual-property-and-specifications).
-
-### How do I make a contribution to a Specification?
-<a id="i-am-a-participant-how-do-i-make-a-contribution"></a>
-<a id="how-to-make-a-contribution"></a>
-
-Most groups rely on GitHub pull requests. W3C can configure GitHub repos managed by a Community Group so that contributions from non-participants must be reviewed by the W3C staff before they are merged.
-Another mechanism available to all Community Groups (but infrequently used) is a publicly readable “contrib” mailing list where participants can clearly record their Contributions. Read more about [group mailing lists](../about/tool/#lists).
-In some groups, there may be an Editor whose job it is to record Contributions from other participants. When participants entrust the Editor with the job of recording contributed material, the group must be diligent about recording the true source and date of the Contribution when the Editor is merely transcribing the Contribution. This is particularly important when a Contribution is initially spoken (e.g., during a teleconference) and transcribed by the Editor or some other party. The date of an oral Contribution is the date on which it was spoken.
-
-### Do all Participants have to sign the Final Specification Agreement?
-<a id="do-all-participants-have-to-sign-the-final-specification-agreement"></a>
-
-No. The two-Agreement system was designed to make it easier and faster to start groups: in general, it is possible to start a group with little understanding of the direction of a Specification. However, in exchange, Participants may choose not to sign the Final Agreement, if, for example, they are not satisfied with the emerging specification.
-Of course, walking away from a specification can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.
-Please also note the Non-Circumvention provision of the CLA.
-
-### Some people want to participate but not sign the Contributor Agreement. How do we manage that?
-<a id="some-people-want-to-participate-but-not-sign-the-contributor-agreement-how-do-we-manage-that"></a>
-
-Each group has a public communications channel that anyone may read and write to, without having those people sign the Contributor Agreement (CLA). While this arrangement makes it easier for people to be part of a conversation, accepting text contributions from non-participants (via any channel, electronic or otherwise) raises significant IPR concerns for both participants and implementers. Each group, therefore, also has a contribution list that is only writable by group participants.
-The Contributor Agreement is intended to be lightweight to encourage organizational IPR commitments, which benefit all. Some points that can be communicated to organizations that are reluctant to participate:
-
-- The obligations under the CLA only apply to Community Group Specifications. If the group does not publish a specification, there are no patent licensing obligations. And the CLA includes no disclosure obligations.
-- A participant only has licensing obligations for contributions. No contributions; no obligations.
-- Even after a contribution, there is a 45-day opt-out period starting on the date that the contribution *first appears in a Specification*. Thus, something contributed in error may be withdrawn within that window.
-- Even after a contribution, if the material is not included in a Specification within 6 months, the licensing obligations under the CLA dissolve.
-- Even after a contribution, if the contribution is modified during the evolution of the Specification, the licensing obligations under the CLA dissolve.
-- The final specification commitment is voluntary.
-
-### If my organization joins no Community Groups, does this proposal change existing agreements or commitments within W3C Working Groups?
-<a id="if-my-organization-joins-no-community-groups-does-this-proposal-change-existing-agreements-or-commitments-within-w3c-working-groups"></a>
-
-No.
-
-### How does a Participant make a commitment under the Final Specification Agreement?
-<a id="fsa-mechanics"></a>
-
-As described in the FAQ question [How do we publish a specification?](#how-do-we-publish-a-specification), when a snapshot Specification is published, the group is informed of an opportunity to make a commitment under the Final Specification Agreement. The announcement includes a link to a page that lists commitments for that Specification as well as group participants that have not yet made a commitment. On that commitments page there is a button for participants to make a commitment.
-
-### Can non-Participants sign the Final Specification Agreement?
-<a id="can-non-participants-sign-the-final-specification-agreement"></a>
-
-Yes.
-
-### What are the mechanics of opting out a contribution?
-<a id="what-are-the-mechanics-of-opting-out-a-contribution"></a>
-
-The [CLA](../about/agreements/cla) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
-
-### Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?
-<a id="can-i-grant-claims-under-a-non-assert-instead-of-the-license-defined-in-the-cla-and-final-specification-agreements"></a>
-
-No. However, you may, at your option, grant a non-assert in addition to the license provisions of the agreements (see “Optional, Additional Patent Grant.”). Some examples of non-assert agreements include OWF agreements, the Oasis non-Assert Covenant, or the Microsoft Open Specification Promise.
-
-### Can I publish my contributions to a Community Group Specification under a different license?
-<a id="can-i-publish-a-community-group-specification-under-a-different-license"></a>
-
-W3C does not restrict authors’ reuse of their contributions to Community Group Specifications.
-
-### Can I publish code snippets that are part of a Specification under a different license?
-<a id="can-i-publish-code-snippets-under-a-different-license"></a>
-
-Yes, outside the Specification.
-
-### Can I publish other people’s contributions to a Community Group Specification under a different license?
-<a id="can-i-publish-other-peoples-contributions-to-a-community-or-business-group-specification-under-a-different-license"></a>
-
-Yes, under the copyright terms of the CLA. Note, however, that patent commitments extend only to implementations of the Community Group Specification or any W3C Recommendation including that work; please see the Community Group policies for more detail.
-
-### Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?
-<a id="can-i-make-it-a-condition-of-participation-or-publishing-that-people-must-agree-to-licensing-terms-beyond-the-clafsa"></a>
-
-No.
-
-## Transition from incubation to standardization
-
-### How do Community Groups make it easier to move to the standards track?
-<a id="how-do-community-groups-make-it-easier-to-move-to-the-standards-track"></a>
-<a id="can-community-or-business-group-work-accelerate-standardization"></a>
-
-When a Community Group wishes for a Working Group to adopt one of its Specifications, W3C facilitates the transition to the W3C Standards Track in a number of ways:
-
-- **Continuity of IPR commitments.** The Community Group Agreement is designed to ensure smooth transition of IPR commitments from Community Groups to Working Groups.
-- **Continuity of participation.** When a Working Group takes up a Community Group Specification, non-Member employees may continue their participation in the Working Group for a limited duration while their employer makes the transition to Membership. The individual’s employer must have fulfilled the organizational patent requirements of the Community Group Agreement.
-- **Adoption by an Existing Working Group.** If W3C has chartered a Working Group with a scope that encompasses the deliverable of a Community Group, the Working Group may adopt it without needing to recharter.
-
-See [How to transition work from a Community Group to a Working Group](https://www.w3.org/guide/process/cg-transition.html) for more information.
-
-## Archive a Community Group
-
-### How do we archive a group and what happens?
-<a id="close-a-group"></a>
-<a id="archive-a-group"></a>
-
-To archive a group [contact W3C staff](../index.md#contact).
-
-When a group is closed, the following happens automatically:
-
-- The list of participants is emptied and people can no longer join the group.
-- The group's home page indicates that it has been closed and the date of closure.
-- The group appears in the [list of past groups](../groups/past/).
-
-By default, we do nothing to the group's home page (blog), mailing lists, and wiki. However, we recommend:
-
-- Updating the group's home page description to let people know where to turn (e.g., that work has moved to a W3C Working Group, etc.). The group can augment this communication with a blog post as well.
-- Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list.
-
-### What are reasons that may lead the W3C staff to archive an inactive group?
-<a id="close-inactive"></a>
-
-From time to time W3C closes inactive groups, in part to make it easier for the community to find active groups. Per the [Community Group process](../about/process/), a group is deemed inactive if there are fewer than 3 participants, if there are no chairs, or if there does not appear to be any activity in the group (e.g., email or activity in known GitHub repositories) within the past six months, or if the only activity is among 3 or fewer people.
-Ten (10) days before closing a group for inactivity, W3C alerts the group participants. Group participants may petition to keep the group open, but must provide rationale for doing so.
+See [management of Community Group Specifications](../../specs/management/), which includes guidance for editors as well as answers to some IPR questions for participants.
 
 ## Historical Topics
 
