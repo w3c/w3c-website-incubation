@@ -2,7 +2,7 @@
 
 Each Community Group snapshot Specification includes this copyright statement:
 
-> **Copyright © [YEAR(S)] the Contributors to the [Name/Version Information] Specification, published by the W3C [Name of Community Group] under the [W3C Community Final Specification Agreement (FSA)](https://incubation.w3.org/about/process/final/). A human-readable [summary](http://incubation.w3.org/about/process/fsa-deed/) is available.**
+> **Copyright © [YEAR(S)] the Contributors to the [Name/Version Information] Specification, published by the W3C [Name of Community Group] under the [W3C Community Final Specification Agreement (FSA)](https://incubation.w3.org/about/process/final/). A human-readable [summary](https://incubation.w3.org/about/process/fsa-deed/) is available.**
 
 **Note for Editors**: For markup boilerplate, please see the [Report Requirements](../../../specs/reqs/).
 

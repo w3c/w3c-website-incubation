@@ -37,7 +37,7 @@ For Community Groups, W3C does not make these commitments. In some cases, Commun
 **Notes**:
 
 * A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. See below for information on Recommendation Track deprecation labels.
-* W3C is an [ISO/JTC1 PAS Submitter](http://www.w3.org/2010/04/pasfaq.html) and only submits W3C Recommendations (not Community Group Specifications) to ISO.
+* W3C is an [ISO/JTC1 PAS Submitter](https://www.w3.org/2010/04/pasfaq.html) and only submits W3C Recommendations (not Community Group Specifications) to ISO.
 
 ## Intellectual property and specifications
 
@@ -45,7 +45,7 @@ One key to the success of the open web and a core principle of the [W3C Vision](
 
 |  | Working Group specifications (Recommendation Track) |  Community Group specifications |
 | :---- | ----- | ----- |
-| **Patent Policy and copyright licensing** | [W3C Patent Policy](https://www.w3.org/policies/patent-policy/) for patent commitments, and generally the [W3C Software and Document License](https://www.w3.org/copyright/software-license-2023/) for copyright (though in rare cases the less permissive [Document License](https://www.w3.org/copyright/document-license-2023/)). | [Community Group Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/) for draft specifications and optionally [Final Specification Agreement](https://www.w3.org/community/about/process/final/) for stable specifications; see the [summary](https://www.w3.org/community/about/process/summary/). |
+| **Patent Policy and copyright licensing** | [W3C Patent Policy](https://www.w3.org/policies/patent-policy/) for patent commitments, and generally the [W3C Software and Document License](https://www.w3.org/copyright/software-license-2023/) for copyright (though in rare cases the less permissive [Document License](https://www.w3.org/copyright/document-license-2023/)). | [Community Group Contributor License Agreement (CLA)](https://incubation.w3.org/about/process/cla/) for draft specifications and optionally [Final Specification Agreement](https://incubation.w3.org/about/process/final/) for stable specifications; see the [summary](https://incubation.w3.org/about/process/iprsummary/). |
 | **Royalty-Free patent licensing commitments** | [Royalty-Free licensing commitments](https://www.w3.org/policies/patent-policy/#sec-Requirements) for the full text of a specification from all group participants. These commitments come into effect when a WG specification reached Candidate Recommendation status. (Prior to 2020 they came into effect only at Recommendation.) | [Royalty-Free licensing commitments](https://www.w3.org/policies/patent-policy/#sec-Requirements) for one’s contributions. For stable CG Specifications (published as snapshots) a group calls for (optional) full-text commitments from group participants. |
 | **Organizational IPR commitments** | The Advisory Committee Representative of a W3C Member makes an organizational commitment for all deliverables of the group. | The Advisory Committee Representative of a W3C Member makes an organizational commitment. For non-Members, W3C seeks organizational commitments but evaluates each request to determine if an organizational commitment is unnecessary. |
 | **Individual IPR commitments** | Invited Experts make individual commitments. | Unaffiliated individuals make individual commitments. |
@@ -77,7 +77,7 @@ For a technology to become part of W3C’s roadmap for the web, W3C has a number
 
 |  | Working Groups (Recommendation Track) |  Community Groups |
 | :---- | ----- | ----- |
-| **Process description** | [W3C Process](https://www.w3.org/policies/process/) | [Community Group process](https://www.w3.org/community/about/process/) |
+| **Process description** | [W3C Process](https://www.w3.org/policies/process/) | [Community Group process](https://incubation.w3.org/about/process/) |
 | **List of current groups** | [Working Groups](https://www.w3.org/groups/wg/) | [Community Groups](https://www.w3.org/groups/cg/) |
 | **Who can propose a group** | An Advisory Committee representative may request that the W3C staff initiate “[charter refinement](https://www.w3.org/policies/process/#charter-initiation).” After successful refinement, the W3C staff proposes charters to the Membership for formal review. | Anyone, at no cost |
 | **Chair approval** | W3C staff per [W3C Process](https://www.w3.org/policies/process/#ReqsAllGroups) | Determined by CG participants |

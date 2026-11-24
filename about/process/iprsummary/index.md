@@ -65,4 +65,4 @@ The CLA and FSA were designed in several ways to make it easy for work to transi
 <a id="seealso"></a>
 
 - [Community Group FAQ](../../faq/) which includes some patent policy questions and answers.
-- [Business Benefits of the W3C Patent Policy](http://www.w3.org/2004/03/pp-points-20040210.html). Although this document was written for the W3C Patent Policy, much of it is relevant for the Community Group policies because they share the same definition of Essential Claims.
+- [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html). Although this document was written for the W3C Patent Policy, much of it is relevant for the Community Group policies because they share the same definition of Essential Claims.

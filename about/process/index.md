@@ -1,10 +1,6 @@
 # Community Group Process
 
-This document defines the <a id="cgroups">W3C Community Group Process</a>. See also:
-
-* [W3C Business Group Process](bg-process.md)
-* [W3C Process Document](https://www.w3.org/policies/process/), which governs W3C Working Groups, Interest Groups, and some elected bodies.
-
+This document defines the <a id="cgroups">W3C Community Group Process</a>. 
 <a id="community-council"></a>
 If you have questions, please [contact W3C Staff](../index.md#contact) or raise an issue in the [Community Group Program CG repo](https://github.com/w3c/cg-program).
 
@@ -160,3 +156,9 @@ A Community Group may continue to exist after a Working Group has been chartered
 
 W3C recommends that once a Working Group has taken up a Community Group Specification, the Community Group should no longer develop the same material in parallel. Working Group licensing commitments are limited to the deliverables of the Working Group, so commitments do not follow text that is taken up by other groups (Community Groups or Working Groups).
 
+## Other resources
+
+See also:
+
+* [W3C Business Group Process](bg-process.md)
+* [W3C Process Document](https://www.w3.org/policies/process/), which governs W3C Working Groups, Interest Groups, and some elected bodies.

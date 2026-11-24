@@ -39,7 +39,7 @@ The administrative interface works as follows:
 
 When done with selection, press the "Propose Selected" button at the bottom of the page.
 
-**Note:** New chairs are asked to review [Chair training materials](https://www.w3.org/community/about/faq/#training-materials).
+**Note:** New chairs are asked to review [Chair training materials](../good-practice/#get-chair-training).
 
 ## WordPress Blog
 <a id="blog"></a>
@@ -83,7 +83,7 @@ The lists are intended to be used as follows for a group with the shortname "myg
 - **public-mygroup@w3.org**: Readable and writable by anyone. For group communications with the general public or other groups. Anyone may subscribe to this list, even without joining the group. Those who join the group are subscribed automatically.
 - **internal-mygroup@w3.org**: Readable by group participants, W3C Members, and W3C staff. Community Groups must only use this list for administrative matters. 
 
-**Note**: In the past we created two additional lists for each group named public-mygroup-contrib and internal-mygroup-contrib, to record contributions to Specifications governed by the [W3C Community Contributor License Agreement (CLA)](/community/about/agreements/cla/), but we have discontinued those lists.
+**Note**: In the past we created two additional lists for each group named public-mygroup-contrib and internal-mygroup-contrib, to record contributions to Specifications governed by the [W3C Community Contributor License Agreement (CLA)](../process/cla/), but we have discontinued those lists.
 
 ### Requests for additional mailing lists
 
@@ -124,7 +124,7 @@ Some of the cons may be mitigated by adding "w3cbot" as an owner of the organiza
 
 W3C uses the "w3c/cg-reports" repo to manage publication of snapshot Specifications (formerly called "Final Reports"). For more detail, see [information about using GitHub to publish snapshots](https://github.com/w3c/cg-reports?tab=readme-ov-file#cg-reports).
 
-More general information about W3C's use of GitHub, including good practices for specification development can be found in the resource [W3C on GitHub](/guide/github/).
+More general information about W3C's use of GitHub, including good practices for specification development can be found in the resource [W3C on GitHub](https://www.w3.org/guide/github/).
 
 ## Internet Relay Chat (IRC)
 <a id="irc"></a>
@@ -135,8 +135,8 @@ In addition to the numerous IRC clients available, W3C offers a [web-based clien
 
 We have some IRC bots that are useful for groups; follow links for documentation:
 
-- [RRSAgent](/guide/meetings/rrsagent.html), for saving an IRC session to w3.org. Note: you need to set the visibility ("ACLs") of the minutes. From IRC you may do so with "RRSagent, set logs shortname-public" where shortname is the group's shortname. This makes the minutes group-writable (for later editing) and publicly readable. 
-- [Zakim](/guide/meetings/zakim.html) for agenda management
-- [Quick start guide](http://dev.w3.org/2002/scribe/scribedoc.htm#Quick_Start_Guide) for setting up tools for managing an agenda, generating minutes, and updating issues lists.
-- [Scribe 101](http://www.w3.org/2008/04/scribe.html): Taking meeting minutes using W3C IRC tools.
+- [RRSAgent](https://www.w3.org/guide/meetings/rrsagent.html), for saving an IRC session to w3.org. Note: you need to set the visibility ("ACLs") of the minutes. From IRC you may do so with "RRSagent, set logs shortname-public" where shortname is the group's shortname. This makes the minutes group-writable (for later editing) and publicly readable. 
+- [Zakim](https://www.w3.org/guide/meetings/zakim.html) for agenda management
+- [Quick start guide](https://dev.w3.org/2002/scribe/scribedoc.htm#Quick_Start_Guide) for setting up tools for managing an agenda, generating minutes, and updating issues lists.
+- [Scribe 101](https://www.w3.org/2008/04/scribe.html): Taking meeting minutes using W3C IRC tools.
 

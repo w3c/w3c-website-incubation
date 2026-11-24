@@ -38,26 +38,26 @@ To change a group's description at any time (even after the launch of the group)
 
 Once confident that you can build a community, here are the steps to proposing a group:
 
-1. [Get a W3C account](/account/request/) (if you don’t have one).
-2. Push the [Create a Community Group](../groups/propose_cg/) button. If you are not logged in, you will be prompted to log in.
+1. [Get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
+2. Push the [Create a Community Group](/groups/propose_cg/) button. If you are not logged in, you will be prompted to log in.
 3. Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names. 
 
 If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
 Proposals from existing W3C Community members are announced as "Proposed" without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
-All proposed groups are listed on the [proposed groups page](../groups/proposed/) and recent ones are listed on the [Community Group home page](../). The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.
+All proposed groups are listed on the [proposed groups page](/groups/proposed/) and recent ones are listed on the [Community Group home page](../). The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.
 
 ### Getting support for the proposed group
 
 Before W3C will launch a Community Group, five individuals must express support for the group. In order for a person to support creation of a Community Group, that person must:
 
-1. [Have a W3C account](/account/request/).
+1. [Have a W3C account](https://www.w3.org/account/request/).
 2. Push the “Support group” button for that proposal. If the person is not logged in, they will be prompted to log in.
 
-The [list of proposed groups](../groups/proposed/) shows who has expressed support for the creation of each group.
+The [list of proposed groups](/groups/proposed/) shows who has expressed support for the creation of each group.
 
 ### W3C launch of the group
 
-Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](../groups/).
+Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](/groups/).
 
 All people who supported the group receive an email announcing the launch; those emails are archived at [public-council@w3.org](https://lists.w3.org/Archives/Public/public-council/). 
 
@@ -67,13 +67,13 @@ All people who supported the group receive an email announcing the launch; those
 
 Once a Community Group has been launched, here are good practices for the initial setup:
 
-- Every group must have one or more Chairs. Read [how to choose your Chair(s)](..//tool/#choose-chair).
-- Review the [Community Group process](../process/) and [contributor agreements](..//process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
-- Invite people to join the group; read more about [how to join a group](#how-do-i-join-a-group). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
+- Every group must have one or more Chairs. Read [how to choose your Chair(s)](tool/#choose-chair).
+- Review the [Community Group process](../process/) and [contributor agreements](../process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
+- Invite people to join the group; read more about [how to join a group](../get-involved/). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
 - Review your group's home page and the [infrastructure available to your group](../tool/) to get work done.
 - @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
 - We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
-- The Group Chair(s) are authorized to publish Specifications of the group; see [how to publish a specification](../faq/index.md#how-do-we-publish-a-specification).
+- The Group Chair(s) are authorized to publish Specifications of the group.
 
 ## Run a Community Group
 

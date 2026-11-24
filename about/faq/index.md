@@ -7,7 +7,7 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 <a id="are-community-group-specifications-w3c-standards"></a>
 <a id="does-the-community-group-process-replace-the-recommendation-track"></a>
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
-**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization. For more information, see the [comparison of W3C standardization and incubation programs](../compare/index.md) and  [guidance on communications about specifications](../good-practice/#communications-and-branding).
+**Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization. For more information, see the [comparison of W3C standardization and incubation programs](../compare/) and  [guidance on communications about specifications](../good-practice/#communications-and-branding).
 
 <a id="contact-staff"></a>
 Questions? [Contact W3C about Community Groups](../index.md#contact).
@@ -31,7 +31,7 @@ Questions? [Contact W3C about Community Groups](../index.md#contact).
 <a id="code-of-conduct"></a>
 <a id="where-is-the-full-process-for-creation-and-operation-of-groups-described"></a>
 
-See [how to get involved in Community Groups](../get-involved/index.md).
+See [how to get involved in Community Groups](../get-involved/).
 
 ## How do I propose / support creation of / run a Community Group?
 <a id="how-do-i-propose-a-group"></a>
@@ -71,27 +71,27 @@ Business Groups differ from Community Groups as follows:
 - Unlike Community Groups, non-Member organizations and unaffiliated individuals pay [a fee](../about/fees/) to participate in a Business Group.
 - Business Groups benefit from additional W3C staff involvement. (A Community Group has no staff involvement other than oversight of the program as a whole).
 - Community Group proceedings are public. Business Groups may choose public or non-public.
-- Business Groups may publish Reports under the [W3C Document License](g/copyright/document-license/).
+- Business Groups may publish Reports under the W3C Document License.
 - Non-Member and individual Business Group participants also sign a contract regarding payment.
 
 **Historical note**:
 
 <a id="do-community-and-business-groups-replace-other-group-types"></a>
-- Community and Business Groups replaced [Incubator Groups (XGs)](/2005/Incubator/).
+- Community and Business Groups replaced [Incubator Groups (XGs)](https://www.w3.org/2005/Incubator/).
 
 ### Under what licenses is the W3C Community Group logo available?
 <a id="under-what-licenses-is-the-w3c-community-group-logo-available"></a>
 
-The W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](http://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](../wp-content/themes/ttfv/img/community-group-logo.png).
-The logo is available as [PNG](../src/img/community-group-logo.png) and [SVG](../src/img/community-group-logo-v.svg).
+The W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](https://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](https://www.w3.org/community/wp-content/themes/ttfv/img/community-group-logo.png).
+The logo is available as [PNG](https://www.w3.org/community/src/img/community-group-logo.png) and [SVG](https://www.w3.org/community/src/img/community-group-logo-v.svg).
 
 ### Where is the history of agreements?
 <a id="where-is-the-history-of-agreements"></a>
 
 Early versions of Community Group processes and policies:
 
-- [Process Beta (pre 8 August 2011)](../about/process/process-beta-pre20110808/)
-- [CLA Beta (pre 8 August 2011)](../about/process/cla-beta-pre20110808/)
-- [FSA Beta (pre 8 August 2011)](../about/process/final-beta-pre20110808/)
+- [Process Beta (pre 8 August 2011)](https://www.w3.org/community/about/process/process-beta-pre20110808/)
+- [CLA Beta (pre 8 August 2011)](https://www.w3.org/community/about/process/cla-beta-pre20110808/)
+- [FSA Beta (pre 8 August 2011)](https://www.w3.org/community/about/process/final-beta-pre20110808/)
 
 
