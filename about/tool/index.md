@@ -12,7 +12,7 @@ Tools available with W3C staff approval as documented below:
 
 - Creation of GitHub repositories in the [w3c-cg GitHub organization](https://github.com/w3c-cg/)
 
-Upon request to team-community-process@w3.org the staff can add links in group’s tools menu for some external services:
+Upon [request](../index.md#contact) the W3C staff can add links in group’s tools menu for some external services:
 
 - Social media
 - GitHub (whether or not managed by W3C)
@@ -22,7 +22,7 @@ It is possible to have more than one tool for a given type (e.g., two repositori
 
 The same username and password provides access to all of the tools. However, some tools have their own login procedures and may use cookies (blog, wiki).
 
-Below we provide more details on specific tools. If you spot a bug, please write to team-community-process@w3.org.
+Below we provide more details on specific tools. If you spot a bug, please [contact the W3C staff](../index.md#contact).
 
 ## Nominating Chairs
 <a id="choose-chair"></a>
@@ -100,7 +100,7 @@ A Community Group may request that W3C create GitHub repositories for it. As of 
 
 Repos are created for groups as follows:
 
-- The CG Chair, in a request to team-community-process@w3.org, identifies the associated CG and provides a shortname for the repo.
+- The CG Chair, in a [request to W3C staff](../index.md#contact), identifies the associated CG and provides a shortname for the repo.
 - The Community Development Lead is responsible for approving these requests. This includes validating names (to ensure relevance, avoid duplication, etc.).
 - If the repo is to be used for specifications, the Community Development Lead uses the [repository manager](https://labs.w3.org/repo-manager/) to (1) add the CG to the manager and (2) create the repo.
 - The Community Development Lead grants maintainer rights to the CG Chairs on the newly created repo.
