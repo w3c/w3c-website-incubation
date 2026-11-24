@@ -2,12 +2,12 @@
 
 Many (but not all) Community Groups publish Specifications. This document provides information about specification:
 
-* [development](#develoment)
-* [publication](#publication)
+* [Contributions](#contributions)
+* [Publication](#publication)
+* [Guidance for editors](#guidance-for-editors)
 * [IPR topics](#ipr)
-* [guidance for editors](#guidance-for-editors)
 
-## Development
+## Contributions
 
 ### Input to a Community Group
 
@@ -19,7 +19,7 @@ A Chair puts a question to the Community Group whether to take up a specificatio
 
 The Chair announces the decision on the Community Group's public mailing list and in any other forum actively used by the group.
 
-### Use of GitHub
+### GitHub for contribution management
 
 Most groups use GitHub for issue management and specification management. A CG Chair may request that W3C set up one or more repos for their group; see [more information about GitHub for CGs](../../about/tool/index.md#github). See also [W3C on GitHub](https://www.w3.org/guide/github/) for pointers.
 
@@ -27,10 +27,28 @@ To migrate a Specification into a GitHub repository of the [w3c-cg GitHub organi
 
 Most groups GitHub pull requests to manage contributions. W3C can configure GitHub repos managed by a Community Group so that contributions from non-participants must be reviewed by the W3C staff before they are merged.
 
+### Opting out a contribution
+
+The [CLA](../about/process/cla) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
+
+### Regarding contributions from non-participants
+
+Chairs should not accept contributions to Specifications from people who are not official group participants. Accepting text contributions from non-participants (via any channel, electronic or otherwise) raises significant IPR concerns for both participants and implementers.
+
+The Contributor Agreement is intended to be lightweight to encourage organizational IPR commitments, which benefit all. Some points that can be communicated to organizations that are reluctant to participate:
+
+- The obligations under the CLA only apply to Community Group Specifications. If the group does not publish a specification, there are no patent licensing obligations. And the CLA includes no disclosure obligations.
+- A participant only has licensing obligations for contributions. No contributions; no obligations.
+- Even after a contribution, there is a 45-day opt-out period starting on the date that the contribution *first appears in a Specification*. Thus, something contributed in error may be withdrawn within that window.
+- Even after a contribution, if the material is not included in a Specification within 6 months, the licensing obligations under the CLA dissolve.
+- Even after a contribution, if the contribution is modified during the evolution of the Specification, the licensing obligations under the CLA dissolve.
+- The final specification commitment is voluntary. Note that non-participants can make FSA commitments if they wish.
+
 ## Publication
 
-Chairs publish Specifications on behalf of a Community Group. A specification 
-must satisfy a small set of [requirements](../reqs/) before it can be published.
+Chairs publish Specifications on behalf of a Community Group. Publication is the process by which the group registers a specification with the W3C system so that it can be readily discovered, validated, and referenced.
+
+A specification must satisfy a small set of [requirements](../reqs/) before it can be published.
 
  **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
 
@@ -63,23 +81,6 @@ For background about IPR plicies related to specifications see:
 Publication of a snapshot Specification triggers a call for "Final Specification Commitments" under the [Final Specification Agreement (FSA)](../about/process/final/). The announcement includes instructions for how participants can make a commitment. It is **optional** for participants to make a Final Specification Commitment. 
 
 Note that when participants choose not to make a Final Specification Commitment, this can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.
-
-### Opting out a contribution
-
-The [CLA](../about/process/cla) defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.
-
-### Regarding contributions from non-participants
-
-Chairs should not accept contributions to Specifications from people who are not official group participants. Accepting text contributions from non-participants (via any channel, electronic or otherwise) raises significant IPR concerns for both participants and implementers.
-
-The Contributor Agreement is intended to be lightweight to encourage organizational IPR commitments, which benefit all. Some points that can be communicated to organizations that are reluctant to participate:
-
-- The obligations under the CLA only apply to Community Group Specifications. If the group does not publish a specification, there are no patent licensing obligations. And the CLA includes no disclosure obligations.
-- A participant only has licensing obligations for contributions. No contributions; no obligations.
-- Even after a contribution, there is a 45-day opt-out period starting on the date that the contribution *first appears in a Specification*. Thus, something contributed in error may be withdrawn within that window.
-- Even after a contribution, if the material is not included in a Specification within 6 months, the licensing obligations under the CLA dissolve.
-- Even after a contribution, if the contribution is modified during the evolution of the Specification, the licensing obligations under the CLA dissolve.
-- The final specification commitment is voluntary. Note that non-participants can make FSA commitments if they wish.
 
 ### IPR FAQ
 

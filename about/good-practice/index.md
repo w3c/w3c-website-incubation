@@ -1,4 +1,4 @@
-# Good practice for proposing, setting up, and running a Community Group
+# Group lifecycle good practices
 
 Although each group is different, there are generally accepted practices to help ensure the success of your group.
 

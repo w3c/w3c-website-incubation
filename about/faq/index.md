@@ -46,7 +46,7 @@ See [how to get involved in Community Groups](../get-involved/index.md).
 <a id="how-do-i-support-creation-of-a-group"></a>
 <a id="modify-home-page"></a>
 
-See [Community Group good practices](../good-practice/).
+See [Group lifecycle good practices](../good-practice/).
 
 ## How do we manage our Specification?
 <a id="how-do-we-publish-a-living-spec"></a>
