@@ -1,0 +1,20 @@
+title: W3C Incubation Program
+url: https://incubation.w3.org
+remote_theme: w3c/w3c-jekyll-theme@incubation-layout
+defaults:
+  -
+    scope:
+      path: "" # an empty string here means all files in the project
+    values:
+      layout: "incubation_default" # use the incubation layout (terracotta identity) from the theme
+exclude: ["README.md", "**/README.md"]  # list the files that shouldn't be converted
+titles_from_headings:
+  enabled:     true
+  strip_title: true
+  collections: false
+optional_front_matter:
+  remove_originals: true
+readme_index:
+  remove_originals: true
+toc:
+  max_level: 3 # edit the level depending on your needs
