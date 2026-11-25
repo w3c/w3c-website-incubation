@@ -17,6 +17,7 @@ See also the [comparison of standardization and incubation programs](../../about
 ## Communication of Community Group specification status
 
 ### Living specifications and snapshots
+<a id="living-v-snapshot"></a>
 
 A Community Group Specification is either:
 
@@ -39,6 +40,7 @@ the living specification to understand current activity.
 When W3C Groups and other standards bodies want to refer to specifications, they should consider the stability, associated patent commitments, level of endorsement, and overall quality of the referenced specification. Note: The [W3C Normative References policy](https://www.w3.org/guide/process/tilt/normative-references.html) governs references from Recommendation Track Documents, including references to Community Group Specifications.
 
 ### Group activity signals
+<a id="activity-signals"></a>
 
 Each living specification includes a signal about the Community
 Group's level of activity.
@@ -61,6 +63,7 @@ If the Community Group plans no further work on the technology, it should indica
 If the Community Group plans to continue work on the technology, then the Specification should remain a <b>Draft</b>. The status section should describe the landscape, for example: provide the date that a snapshot was transferred to another group, what the Community Groups plans are to continue development of the technology, and a clear statement about the relationship of that work to standardization activities.
 
 ### Progress towards standardization
+<a id="progress-bar"></a>
 
 Living specification drafts include the following states in a progress bar:
 
