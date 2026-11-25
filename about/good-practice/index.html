@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en" class="no-js cg-theme-terracotta">
+
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="home" href="https://www.w3.org/"/>
+    <link rel="icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-32.png"/>
+    <link rel="apple-touch-icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png"/>
+
+    <link rel="stylesheet" href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-core.css" media="screen"/>
+
+    <!--
+    CSS Mustard Cut
+    Print (Edge doesn't apply to print otherwise)
+    Edge, Chrome 39+, Opera 26+, Safari 9+, iOS 9+, Android ~5+, Android UCBrowser ~11.8+
+    FF 47+
+    -->
+    <link rel="stylesheet" id="advanced-stylesheet"
+          href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-advanced.css" media="
+                only print,
+                only all and (pointer: fine), only all and (pointer: coarse), only all and (pointer: none),
+                only all and (min--moz-device-pixel-ratio:0) and (display-mode:browser), (min--moz-device-pixel-ratio:0) and (display-mode:fullscreen)
+            ">
+    <link rel="stylesheet" href="https://www.w3.org/assets/website-2021/styles/print.css" media="print"/>
+
+    
+
+    <script src="https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js"></script>
+
+    <script>
+        var myFont = new FontFaceObserver('Noto Sans');
+
+        Promise.all([myFont.load()]).then(function () {
+            document.documentElement.className += " fonts-loaded";
+        });
+
+        (function () {
+            var linkEl = document.getElementById('advanced-stylesheet');
+            if (window.matchMedia && window.matchMedia(linkEl.media).matches) {
+                var script = document.createElement('script');
+                script.src = 'https://www.w3.org/assets/website-2021/js/main.js?ver=1.4';
+                script.defer = true;
+                document.querySelector('head').appendChild(script);
+                (function (H) {
+                    H.className = H.className.replace(/\bno-js\b/, 'js')
+                })(document.documentElement);
+            }
+        })();
+    </script>
+
+    <title>Group lifecycle good practices</title>
+
+    
+
+    <meta property="og:image" name="image" content="https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png">
+
+    
+
+</head>
+
+
+<body class="default">
+    <a class="skip-link" href="#main">Skip to content</a>
+   <header class="global-header">
+    <span role="status" aria-live="polite"></span>
+    
+    <div class="banner" id="beta-banner">
+        <div class="banner__inner l-center">
+            <p>This is a <b>beta site</b> for the W3C Incubation Program; <a href="https://github.com/w3c/cg-program/tree/main/beta-2026">feedback welcome</a>. Visit the <a href="https://www.w3.org/">main W3C site</a>.</p>
+        </div>
+    </div>
+    <nav id="global-nav" aria-label="Main">
+        <div class="global-nav__inner l-center">
+            <a class="logo-link" href="https://www.w3.org/" hreflang="en">
+                <span class="logo">
+                    <img src="https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg" alt="W3C" role="img"/>
+                </span>
+                <span class="visuallyhidden">Visit the W3C homepage</span>
+            </a>
+            <button type="button" class="button button--ghost with-icon--after with-icon--larger" data-trigger="mobile-nav"
+                    style="display: none;"></button>
+            <ul data-component="nav-double-intro">
+                <li class="top-nav-item has-children">
+                    <a href="/about/" class="nav-link">Incubation program</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">About the Incubation program</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>W3C's Incubation program is designed to make it easy for people to bring new ideas for Web technology for discussion in W3C. Ideas that gain traction may advance from incubation to standardization.</p>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/">About Incubation at W3C</a></li>
+                                <li><a href="/about/compare/">Incubation / standardization comparison</a></li>
+                                <li><a href="/about/faq/">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/groups/" class="nav-link">Community Groups</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Incubation discussions happen in W3C Community Groups.</p>
+                                    <a href="/about/">Learn more about Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/groups/">Current Community Groups</a></li>
+                                <li><a href="/groups/proposed/">Proposed Community Groups</a></li>
+                                <li><a href="/groups/?closed=1">Archived Community Groups</a></li>
+                                <li><a href="/about/good-practice/">Group lifecycle good practices</a></li>
+                                <li><a href="/about/process/">Community Group Process</a></li>
+                                <li><a href="/groups/propose/">Propose a new CG</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/specs/" class="nav-link">Specifications</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Specifications</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Community Group specifications represent community-driven incubation; these are not yet W3C standards.</p>
+                                    <a href="/specs/about/">Learn more about Community Group specifications.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/specs/">List of incubated specifications</a></li>
+                                <li><a href="/specs/about/">About CG specifications</a></li>
+                                <li><a href="/about/process/iprsummary/">Specification IPR Policies</a></li>
+                                <li><a href="/specs/management/">How groups manage specifications</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/about/get-involved/" class="nav-link">Get involved</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Get involved in Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Anyone may participate in a Community Group without fee, and W3C Membership is not required. A <a href="https://www.w3.org/account/">W3C account</a> is required to join or propose a CG.</p>
+                                    <a href="/about/get-involved/">Learn more about getting involved in Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/get-involved/#familiarize-yourself-with-community-group-policies">Participation and IPR policies</a></li>
+                                <li><a href="/about/get-involved/#join-a-community-group">Join a Community Group</a></li>
+                                <li><a href="/about/get-involved/">Other ways to get involved</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/help/search/" class="nav-link icon-link">
+                        <img class="icon" src="https://www.w3.org/assets/website-2021/svg/search.svg" width="24" height="24" alt aria-hidden="true"><span class="hide-at-max-width">Search</span>
+                    </a>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/users/myprofile/" id="account-login-link" class="account-login icon-link with-icon--after">
+                        My account
+                        <span class="avatar avatar--small icon"><img src="https://www.w3.org/assets/website-2021/svg/avatar.svg" width="24" height="24" alt aria-hidden="true"/></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+   
+
+
+
+
+<nav id="breadcrumb" aria-label="Breadcrumb">
+    <div class="l-center">
+        <div class="l-cluster">
+            <ol class="breadcrumbs clean-list">
+                
+                <li><a href="/">W3C Incubation Program</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/about/" >About the W3C Incubation Program (Community Groups)</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/about/good-practice/"  aria-current="page">Group lifecycle good practices</a></li>
+                
+            </ol>
+        </div>
+    </div>
+</nav>
+
+   
+   <main id="main">
+       <div class="content">
+           <article><h1>Group lifecycle good practices</h1>
+               
+               <p>Although each group is different, there are generally accepted practices to help ensure the success of your group.</p>
+
+<ul>
+  <li><a href="#propose-a-community-group">Propose a group</a></li>
+  <li><a href="#set-up-a-community-group">Set up a group</a> once it has been created.</li>
+  <li><a href="#run-a-community-group">Run a group</a></li>
+  <li><a href="#transition-to-standardization">Transition to standardization</a></li>
+  <li><a href="#archive-a-community-group">Archive a Community Group</a></li>
+</ul>
+
+<h2 id="propose-a-community-group">Propose a Community Group</h2>
+
+<h3 id="preparation">Preparation</h3>
+
+<p>Before you propose a group you should be confident that you will be able to build a community around your topic of interest. Community Groups are not meant merely to draw attention to one’s own work. They are intended for community discussion around ideas for the web. For those ideas to gain traction and have a global impact, group Chairs must be committed to driving discussion and participation from diverse stakeholders.</p>
+
+<p>You should also check to see whether there is already a Community Group working on your topic of interest. It may be easier to contribute to a thriving existing community than to build one from scratch.</p>
+
+<h3 id="writing-a-description-for-the-group">Writing a description for the group</h3>
+
+<p>To encourage participation, a Community Group description should be short, but include enough information to enable people to understand the purpose of the group and what they will do. We recommend including the following information in the group description:</p>
+
+<ul>
+  <li>The group’s mission. For example, the first sentence might begin: “The mission of this group is to ….”</li>
+  <li>Whether the group will publish one or more Specifications. If the group plans to publish Specifications, please include the sentence “This group may publish Specifications.” If the group does not plan to publish Specifications (e.g., because it will just be a discussion group), this will make it easier for people to join the group (as there will be no patent licensing commitments). In this case, please include the following sentence in the description: “This group will not publish Specifications.”</li>
+  <li>Who should participate, that is desired skills and expertise.</li>
+</ul>
+
+<p>In addition:</p>
+
+<ul>
+  <li><strong>Please keep descriptions short</strong> (one or two paragraphs). Please do not include lengthy unedited AI-generated content in your description.</li>
+  <li>Please do not include information about group operations in the description. This can be done after the group has been created in a Community Group charter. We recommend using the <a href="https://github.com/w3c/cg-charter/">Community Group charter template</a>.</li>
+  <li>A description may include limited HTML markup (including headers, paragraphs, lists, and links).</li>
+</ul>
+
+<p>Please also note that the Community Group process describes grounds for rejection of proposed groups, including “when the scope is likely to cause offense or confusion, appears primarily intended for commercial purposes, is frivolous, or is overly broad.” One example of a source of confusion is when the description or materials that are intended as input to the proposed group use the word “standard.” Please note that <strong>Community Groups do not publish W3C standards</strong>. Instead, a description should refer to “technology” or “specifications” but not standards.</p>
+
+<p>To change a group’s description at any time (even after the launch of the group) <a href="/about/#contact">contact W3C staff</a>.</p>
+
+<h3 id="proposing-the-group">Proposing the group</h3>
+
+<p>Once confident that you can build a community, here are the steps to proposing a group:</p>
+
+<ol>
+  <li><a href="https://www.w3.org/account/request/">Get a W3C account</a> (if you don’t have one).</li>
+  <li>Push the <a href="/groups/propose_cg/">Create a Community Group</a> button. If you are not logged in, you will be prompted to log in.</li>
+  <li>Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names.</li>
+</ol>
+
+<p>If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to “Proposed” or rejecting spammy proposals.
+Proposals from existing W3C Community members are announced as “Proposed” without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
+All proposed groups are listed on the <a href="/groups/proposed/">proposed groups page</a> and recent ones are listed on the <a href="../">Community Group home page</a>. The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.</p>
+
+<h3 id="getting-support-for-the-proposed-group">Getting support for the proposed group</h3>
+
+<p>Before W3C will launch a Community Group, five individuals must express support for the group. In order for a person to support creation of a Community Group, that person must:</p>
+
+<ol>
+  <li><a href="https://www.w3.org/account/request/">Have a W3C account</a>.</li>
+  <li>Push the “Support group” button for that proposal. If the person is not logged in, they will be prompted to log in.</li>
+</ol>
+
+<p>The <a href="/groups/proposed/">list of proposed groups</a> shows who has expressed support for the creation of each group.</p>
+
+<h3 id="w3c-launch-of-the-group">W3C launch of the group</h3>
+
+<p>Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the <a href="/groups/">current groups page</a>.</p>
+
+<p>All people who supported the group receive an email announcing the launch; those emails are archived at <a href="https://lists.w3.org/Archives/Public/public-council/">public-council@w3.org</a>.</p>
+
+<p><strong>Note</strong>: After support from the fifth person, please expect one business day before the W3C launches the group.</p>
+
+<h2 id="set-up-a-community-group">Set up a Community Group</h2>
+
+<p>Once a Community Group has been launched, here are good practices for the initial setup:</p>
+
+<ul>
+  <li>Every group must have one or more Chairs. Read <a href="tool/#choose-chair">how to choose your Chair(s)</a>.</li>
+  <li>Review the <a href="../process/">Community Group process</a> and <a href="../process/summary/">contributor agreements</a>. These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.</li>
+  <li>Invite people to join the group; read more about <a href="../get-involved/">how to join a group</a>. When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the <a href="https://github.com/w3c/onboarding/">onboarding template repo</a>.</li>
+  <li>Review your group’s home page and the <a href="../tool/">infrastructure available to your group</a> to get work done.</li>
+  <li>@@Your group has a blog (currently WordPress) that you may use to post news. Each group’s posts are also disseminated on the Community Group home page.</li>
+  <li>We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our <a href="https://github.com/w3c/cg-charter">charter template</a>. You can request review of the draft charter by creating a pull request in the <a href="https://github.com/w3c-cg/charter-proposals">charter-proposals repository</a>. Once adopted by a CG, the CG typically publishes the charter on GitHub. Please <a href="/about/#contact">contact W3C Staff</a> to have a link added to the group’s home page.</li>
+  <li>The Group Chair(s) are authorized to publish Specifications of the group.</li>
+</ul>
+
+<h2 id="run-a-community-group">Run a Community Group</h2>
+
+<h3 id="get-chair-training">Get Chair training</h3>
+
+<p>W3C provides some chair training materials:</p>
+
+<ul>
+  <li><a href="https://www.w3.org/2026/Talks/w3c-chairtraining.pdf">General W3C Chair Training</a> (February 2026)</li>
+  <li><a href="https://customer-0kix77mxh2zzzae0.cloudflarestream.com/ae958ca6b17cdefb84545d7b79b3a2ba/watch">Recording of a Chair training session</a> (February 2026)</li>
+  <li><a href="https://www.w3.org/2026/Talks/cg-chairtraining.pdf">CG specific intro deck for Chairs</a></li>
+</ul>
+
+<p><a href="/about/#contact">Contact the W3C staff</a> if you would like to schedule a discussion about chairing a Community Group.</p>
+
+<h3 id="manage-specifications">Manage specifications</h3>
+
+<p>See <a href="../../specs/management/">Management of Community Group Specifications</a>.</p>
+
+<h3 id="work-modes">Work modes</h3>
+
+<p>Groups often combine these work modes as needed:</p>
+
+<ul>
+  <li>Asynchronous discussion and specification development, typically on GitHub.</li>
+  <li>Remote synchronous meetings.</li>
+  <li>Participation in W3C’s big annual in-person meeting, called TPAC (typically held in the last quarter each year).</li>
+</ul>
+
+<p>If a group holds meetings, the Chairs must:</p>
+
+<ul>
+  <li>Announce the schedule to the group in a timely fashion so that people can schedule attendance.</li>
+  <li>Post an agenda.</li>
+  <li>Publish minutes (publicly) including topics discussions and decisions.</li>
+</ul>
+
+<h4 id="working-in-a-language-other-than-english">Working in a language other than English</h4>
+
+<p>Community Groups may work in languages other than English. However:</p>
+
+<ul>
+  <li>Any Specifications must be available in English.</li>
+  <li>Groups that conduct work in a language other than English are encouraged to provide periodic updates in English for the benefit of the global community.</li>
+</ul>
+
+<h3 id="decisions">Decisions</h3>
+
+<ul>
+  <li>A Community Group may adopt operational agreements (recorded, for example, in the form of a charter) that establish the group’s scope of work, decision-making processes, communications preferences, and other operations.</li>
+  <li>Community Groups are not obligated to achieve decisions by consensus, but it is strongly recommended. See our <a href="../council/wiki/Templates/CG_Charter#Decision_Process">recommended decision process</a>, part of our recommended charter template.</li>
+  <li>You can use a WordPress poll to help in the decision-making process.</li>
+</ul>
+
+<h3 id="community-management">Community management</h3>
+
+<h4 id="w3c-staff-participation">W3C Staff Participation</h4>
+
+<p>W3C management does not typically allocate staff to full-time support of individual Community Groups. However, W3C management may do so on occasion according to the <a href="https://www.w3.org/2016/04/cg-support/">policy for W3C Team support for Community Groups</a>.</p>
+
+<h4 id="managing-disruptive-participation">Managing disruptive participation</h4>
+
+<p>In general, W3C participants interact in a constructive fashion. In rare cases of disruptive participation, the Community Group process includes some tools to help keep a group on track. While the Chair does not have the right to ban participants, the <a href="../agreements/#participation">Community Development Lead is so empowered</a>. Discussion among the parties involved should take place before any person is banned. For more information see <a href="../agreements/#general-policies">general communications policies</a>.</p>
+
+<p>See also the <a href="https://www.w3.org/policies/code-of-conduct/">W3C Code of Conduct</a>, which applies to all W3C participants.</p>
+
+<h3 id="communications-and-branding">Communications and Branding</h3>
+
+<p>W3C encourages you to spread the word about the work that you are doing in Community Groups, and to encourage participation.</p>
+
+<p>Please do say:</p>
+
+<ul>
+  <li>This is community-driven work happening in a W3C Community Group.</li>
+  <li>W3C hosts Community Groups.</li>
+</ul>
+
+<p>Please do not suggest this work is related to standardization or is endorsed by W3C. For example, do not say:</p>
+
+<ul>
+  <li>W3C endorses this group’s Specification.</li>
+  <li>The effort of this Community Group is standardization.</li>
+  <li>This Specification is a draft standard.</li>
+  <li>This activity is “W3C work”.</li>
+</ul>
+
+<p>Please refer to the <a href="../process/">Community Group Process</a> for more information.</p>
+
+<h2 id="transition-to-standardization">Transition to standardization</h2>
+
+<p>When a Community Group wishes for a Working Group to adopt one of its Specifications, W3C facilitates the transition to the W3C Standards Track in a number of ways:</p>
+
+<ul>
+  <li><strong>Continuity of IPR commitments.</strong> The Community Group Agreement is designed to ensure smooth transition of IPR commitments from Community Groups to Working Groups.</li>
+  <li><strong>Continuity of participation.</strong> When a Working Group takes up a Community Group Specification, non-Member employees may continue their participation in the Working Group for a limited duration while their employer makes the transition to Membership. The individual’s employer must have fulfilled the organizational patent requirements of the Community Group Agreement.</li>
+  <li><strong>Adoption by an Existing Working Group.</strong> If W3C has chartered a Working Group with a scope that encompasses the deliverable of a Community Group, the Working Group may adopt it without needing to recharter.</li>
+</ul>
+
+<p>See <a href="https://www.w3.org/guide/process/cg-transition.html">How to transition work from a Community Group to a Working Group</a> for more information.</p>
+
+<h2 id="archive-a-community-group">Archive a Community Group</h2>
+
+<p>From time to time W3C archives inactive groups, in part to make it easier for the community to find active groups. A Chair may also request to archive a group by <a href="/about/#contact">contacting W3C staff</a>.</p>
+
+<p>Per the <a href="../process/">Community Group process</a>, a group is deemed inactive if there are fewer than 3 participants, if there are no chairs, or if there does not appear to be any activity in the group (e.g., email or activity in known GitHub repositories) within the past six months, or if the only activity is among 3 or fewer people.</p>
+
+<p>See <a href="https://www.w3.org/community/council/wiki/Closing_a_Community_or_Business_Group">W3C documentation on closing Community Groups</a>.</p>
+
+<h3 id="impact-of-archiving-a-group">Impact of archiving a group</h3>
+
+<p>When a group is archived, the following happens automatically:</p>
+
+<ul>
+  <li>The list of participants is emptied and people can no longer join the group.</li>
+  <li>The group’s home page indicates that it has been closed and the date of closure.</li>
+  <li>The group appears in the <a href="../../groups/past/">list of past groups</a>.</li>
+</ul>
+
+<p>By default, W3C does nothing to the group’s home page (blog), mailing lists, and wiki. However, we recommend:</p>
+
+<ul>
+  <li>Updating the group’s home page description to let people know where to turn (e.g., that work has moved to a W3C Working Group, etc.). The group can augment this communication with a blog post as well.</li>
+  <li>Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list.</li>
+</ul>
+
+           </article>
+           
+       </div>
+       
+   </main>  
+   <footer class="global-footer">
+    <div class="l-center">
+        <div class="global-footer__links">
+            <div class="l-cluster">
+                <ul class="clean-list">
+                        <li><a href="https://www.w3.org/" hreflang="en"><span lang="en" dir="ltr">Home</span></a></li>
+                        <li><a href="https://www.w3.org/contact/" hreflang="en"><span lang="en" dir="ltr">Contact</span></a></li>
+                        <li><a href="https://www.w3.org/help/" hreflang="en"><span lang="en" dir="ltr">Help</span></a></li>
+                        <li><a href="https://www.w3.org/support-us/" hreflang="en"><span lang="en" dir="ltr">Support us</span></a></li>
+                        <li><a href="https://www.w3.org/policies/" hreflang="en"><span lang="en" dir="ltr">Legal &amp; Policies</span></a></li>
+                        <li><a href="https://www.w3.org/about/corporation/" hreflang="en"><span lang="en" dir="ltr">Corporation</span></a></li>
+                        <li><a href="https://status.w3.org/" hreflang="en"><span lang="en" dir="ltr">System Status</span></a></li>
+                </ul>
+            </div>
+            <ul class="clean-list">
+                <li>
+                    <a class="with-icon--larger" href="https://w3c.social/@w3c" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/mastodon.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on Mastodon</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a class="with-icon--larger" href="https://github.com/w3c/" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/github.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on GitHub</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="copyright"><span lang="en" dir="ltr">Copyright &copy; 2026 <a href="https://www.w3.org/">World Wide Web Consortium</a>.<br> <abbr title="World Wide Web Consortium">W3C</abbr><sup>&reg;</sup> <a href="https://www.w3.org/policies/#disclaimers">liability</a>, <a href="https://www.w3.org/policies/#trademarks">trademark</a> and <a rel="license" href="https://www.w3.org/copyright/document-license/" title="W3C Document License">permissive license</a> rules apply.</span></p>
+    </div>
+</footer>
+
+</body>
+
+</html>
+

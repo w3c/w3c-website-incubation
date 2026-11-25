@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en" class="no-js cg-theme-terracotta">
+
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="home" href="https://www.w3.org/"/>
+    <link rel="icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-32.png"/>
+    <link rel="apple-touch-icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png"/>
+
+    <link rel="stylesheet" href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-core.css" media="screen"/>
+
+    <!--
+    CSS Mustard Cut
+    Print (Edge doesn't apply to print otherwise)
+    Edge, Chrome 39+, Opera 26+, Safari 9+, iOS 9+, Android ~5+, Android UCBrowser ~11.8+
+    FF 47+
+    -->
+    <link rel="stylesheet" id="advanced-stylesheet"
+          href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-advanced.css" media="
+                only print,
+                only all and (pointer: fine), only all and (pointer: coarse), only all and (pointer: none),
+                only all and (min--moz-device-pixel-ratio:0) and (display-mode:browser), (min--moz-device-pixel-ratio:0) and (display-mode:fullscreen)
+            ">
+    <link rel="stylesheet" href="https://www.w3.org/assets/website-2021/styles/print.css" media="print"/>
+
+    
+
+    <script src="https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js"></script>
+
+    <script>
+        var myFont = new FontFaceObserver('Noto Sans');
+
+        Promise.all([myFont.load()]).then(function () {
+            document.documentElement.className += " fonts-loaded";
+        });
+
+        (function () {
+            var linkEl = document.getElementById('advanced-stylesheet');
+            if (window.matchMedia && window.matchMedia(linkEl.media).matches) {
+                var script = document.createElement('script');
+                script.src = 'https://www.w3.org/assets/website-2021/js/main.js?ver=1.4';
+                script.defer = true;
+                document.querySelector('head').appendChild(script);
+                (function (H) {
+                    H.className = H.className.replace(/\bno-js\b/, 'js')
+                })(document.documentElement);
+            }
+        })();
+    </script>
+
+    <title>About Community Group specifications</title>
+
+    
+
+    <meta property="og:image" name="image" content="https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png">
+
+    
+
+</head>
+
+
+<body class="default">
+    <a class="skip-link" href="#main">Skip to content</a>
+   <header class="global-header">
+    <span role="status" aria-live="polite"></span>
+    
+    <div class="banner" id="beta-banner">
+        <div class="banner__inner l-center">
+            <p>This is a <b>beta site</b> for the W3C Incubation Program; <a href="https://github.com/w3c/cg-program/tree/main/beta-2026">feedback welcome</a>. Visit the <a href="https://www.w3.org/">main W3C site</a>.</p>
+        </div>
+    </div>
+    <nav id="global-nav" aria-label="Main">
+        <div class="global-nav__inner l-center">
+            <a class="logo-link" href="https://www.w3.org/" hreflang="en">
+                <span class="logo">
+                    <img src="https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg" alt="W3C" role="img"/>
+                </span>
+                <span class="visuallyhidden">Visit the W3C homepage</span>
+            </a>
+            <button type="button" class="button button--ghost with-icon--after with-icon--larger" data-trigger="mobile-nav"
+                    style="display: none;"></button>
+            <ul data-component="nav-double-intro">
+                <li class="top-nav-item has-children">
+                    <a href="/about/" class="nav-link">Incubation program</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">About the Incubation program</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>W3C's Incubation program is designed to make it easy for people to bring new ideas for Web technology for discussion in W3C. Ideas that gain traction may advance from incubation to standardization.</p>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/">About Incubation at W3C</a></li>
+                                <li><a href="/about/compare/">Incubation / standardization comparison</a></li>
+                                <li><a href="/about/faq/">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/groups/" class="nav-link">Community Groups</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Incubation discussions happen in W3C Community Groups.</p>
+                                    <a href="/about/">Learn more about Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/groups/">Current Community Groups</a></li>
+                                <li><a href="/groups/proposed/">Proposed Community Groups</a></li>
+                                <li><a href="/groups/?closed=1">Archived Community Groups</a></li>
+                                <li><a href="/about/good-practice/">Group lifecycle good practices</a></li>
+                                <li><a href="/about/process/">Community Group Process</a></li>
+                                <li><a href="/groups/propose/">Propose a new CG</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/specs/" class="nav-link">Specifications</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Specifications</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Community Group specifications represent community-driven incubation; these are not yet W3C standards.</p>
+                                    <a href="/specs/about/">Learn more about Community Group specifications.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/specs/">List of incubated specifications</a></li>
+                                <li><a href="/specs/about/">About CG specifications</a></li>
+                                <li><a href="/about/process/iprsummary/">Specification IPR Policies</a></li>
+                                <li><a href="/specs/management/">How groups manage specifications</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/about/get-involved/" class="nav-link">Get involved</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Get involved in Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Anyone may participate in a Community Group without fee, and W3C Membership is not required. A <a href="https://www.w3.org/account/">W3C account</a> is required to join or propose a CG.</p>
+                                    <a href="/about/get-involved/">Learn more about getting involved in Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/get-involved/#familiarize-yourself-with-community-group-policies">Participation and IPR policies</a></li>
+                                <li><a href="/about/get-involved/#join-a-community-group">Join a Community Group</a></li>
+                                <li><a href="/about/get-involved/">Other ways to get involved</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/help/search/" class="nav-link icon-link">
+                        <img class="icon" src="https://www.w3.org/assets/website-2021/svg/search.svg" width="24" height="24" alt aria-hidden="true"><span class="hide-at-max-width">Search</span>
+                    </a>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/users/myprofile/" id="account-login-link" class="account-login icon-link with-icon--after">
+                        My account
+                        <span class="avatar avatar--small icon"><img src="https://www.w3.org/assets/website-2021/svg/avatar.svg" width="24" height="24" alt aria-hidden="true"/></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+   
+
+
+
+
+<nav id="breadcrumb" aria-label="Breadcrumb">
+    <div class="l-center">
+        <div class="l-cluster">
+            <ol class="breadcrumbs clean-list">
+                
+                <li><a href="/">W3C Incubation Program</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/specs/" > Specs</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/specs/about/"  aria-current="page">About Community Group specifications</a></li>
+                
+            </ol>
+        </div>
+    </div>
+</nav>
+
+   
+   <main id="main">
+       <div class="content">
+           <article><h1>About Community Group specifications</h1>
+               
+               <p>Developers, implementers, and other direct users of a Community Group Specification generally want to understand its status and find answers to questions such as:</p>
+
+<ul>
+  <li>Is the definition of this technology stable?</li>
+  <li>How interoperably has it been implemented?</li>
+  <li>Are people adopting this technology?</li>
+  <li>What IPR, process, and other guarantees come with this Specification?</li>
+</ul>
+
+<p>The following sections are designed to inform decisions about whether to
+implement, adopt, or refer to a Community Group Specification.</p>
+
+<p>We welcome review and experimentation with Community Group Specifications, but please remember: <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong></p>
+
+<p>See also the <a href="../../about/compare/">comparison of standardization and incubation programs</a>.</p>
+
+<h2 id="communication-of-community-group-specification-status">Communication of Community Group specification status</h2>
+
+<h3 id="living-specifications-and-snapshots">Living specifications and snapshots</h3>
+
+<p>A Community Group Specification is either:</p>
+
+<ul>
+  <li>A living specification, which changes in place at its address on the web, or</li>
+  <li>A snapshot, which does not change at that address after the publication date.</li>
+</ul>
+
+<p>Developers generally prefer living specifications so that implementers
+and adopters always find up-to-date information at the same link.</p>
+
+<p>However, in some situations (typically related to intellectual
+property or references from other specifications), a group may create
+a snapshot of a specification to provide assurances to the community
+that the content at that URL will not change after its publication
+date.</p>
+
+<p>After it has been published, a snapshot does not communicate a group’s
+ongoing activity related to that technology. Readers should refer to
+the living specification to understand current activity.</p>
+
+<p>When W3C Groups and other standards bodies want to refer to specifications, they should consider the stability, associated patent commitments, level of endorsement, and overall quality of the referenced specification. Note: The <a href="https://www.w3.org/guide/process/tilt/normative-references.html">W3C Normative References policy</a> governs references from Recommendation Track Documents, including references to Community Group Specifications.</p>
+
+<h3 id="group-activity-signals">Group activity signals</h3>
+
+<p>Each living specification includes a signal about the Community
+Group’s level of activity.</p>
+
+<dl>
+<dt id="draft">Draft</dt>
+<dd>A W3C Community Group is currently working on the specification.</dd>
+<dt id="unmaintained">Unmaintained</dt>
+<dd>No W3C Community Group is currently working on the specification and W3C is not aware that the specification is under development elsewhere. The status section of the document explains the context.</dd>
+<dt id="transferred">Transferred</dt>
+<dd>No W3C Community Group is currently working on the specification and it has been transferred elsewhere for more development or standardization. The status section of the document explains the context.</dd>
+</dl>
+
+<h4 id="use-case-specification-transferred-and-community-group-continues-work">Use case: Specification transferred and Community Group continues work</h4>
+
+<p>If a Community Group wishes to transfer a Specification from a particular moment in time to a group for standardization, it should create a snapshot of what was transferred.</p>
+
+<p>If the Community Group plans no further work on the technology, it should indicate that the Specification has been <b>Transferred</b>.</p>
+
+<p>If the Community Group plans to continue work on the technology, then the Specification should remain a <b>Draft</b>. The status section should describe the landscape, for example: provide the date that a snapshot was transferred to another group, what the Community Groups plans are to continue development of the technology, and a clear statement about the relationship of that work to standardization activities.</p>
+
+<h3 id="progress-towards-standardization">Progress towards standardization</h3>
+
+<p>Living specification drafts include the following states in a progress bar:</p>
+
+<dl>
+<dt id="early-idea">Early idea</dt>
+<dd>There are no known implementations. It may be too soon for adopters to experiment given lack of implementation.</dd>
+<dt id="implementer-experimentation">Implementer experimentation</dt>
+<dd>One of the following signals is available: experimental implementation, intent to prototype, or origin trial. There is enough implementation to support some experimentation, which can help improve the technology.</dd>
+<dt id="partial-availability">Partial availability</dt>
+<dd>At least one implementation is shipping. There is now a shipping implementation, so experimentation encouraged, but use with caution for broad deployment given limited availability.</dd>
+<dt id="standardization-started">Standardization started</dt>
+<dd>This means that some or all of this specification is now undergoing standardization (e.g., in a W3C Working Group). Experimentation is encouraged and interoperability will increase as standardization proceeds. </dd>
+</dl>
+
+<h3 id="editors-drafts">Editors drafts</h3>
+
+<p>Groups handle proposals to change specifications in different ways. For example, merge proposals (e.g., via GitHub pull requests) directly into a specification after group approval.</p>
+
+<p>In other cases, the Editor works on a publicly available “Editor’s Draft.” Editor’s Drafts have no formal standing in any W3C process. From time to time the group may approve the Editor’s Draft and the content is published as a group draft.</p>
+
+<h3 id="additional-status-signals">Additional status signals</h3>
+
+<p>Community Group specifications include additional <a href="https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md">metadata</a> in “usage guidance” tables to help inform decisions to implement, adopt, or refer to specifications.</p>
+
+           </article>
+           
+       </div>
+       
+   </main>  
+   <footer class="global-footer">
+    <div class="l-center">
+        <div class="global-footer__links">
+            <div class="l-cluster">
+                <ul class="clean-list">
+                        <li><a href="https://www.w3.org/" hreflang="en"><span lang="en" dir="ltr">Home</span></a></li>
+                        <li><a href="https://www.w3.org/contact/" hreflang="en"><span lang="en" dir="ltr">Contact</span></a></li>
+                        <li><a href="https://www.w3.org/help/" hreflang="en"><span lang="en" dir="ltr">Help</span></a></li>
+                        <li><a href="https://www.w3.org/support-us/" hreflang="en"><span lang="en" dir="ltr">Support us</span></a></li>
+                        <li><a href="https://www.w3.org/policies/" hreflang="en"><span lang="en" dir="ltr">Legal &amp; Policies</span></a></li>
+                        <li><a href="https://www.w3.org/about/corporation/" hreflang="en"><span lang="en" dir="ltr">Corporation</span></a></li>
+                        <li><a href="https://status.w3.org/" hreflang="en"><span lang="en" dir="ltr">System Status</span></a></li>
+                </ul>
+            </div>
+            <ul class="clean-list">
+                <li>
+                    <a class="with-icon--larger" href="https://w3c.social/@w3c" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/mastodon.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on Mastodon</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a class="with-icon--larger" href="https://github.com/w3c/" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/github.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on GitHub</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="copyright"><span lang="en" dir="ltr">Copyright &copy; 2026 <a href="https://www.w3.org/">World Wide Web Consortium</a>.<br> <abbr title="World Wide Web Consortium">W3C</abbr><sup>&reg;</sup> <a href="https://www.w3.org/policies/#disclaimers">liability</a>, <a href="https://www.w3.org/policies/#trademarks">trademark</a> and <a rel="license" href="https://www.w3.org/copyright/document-license/" title="W3C Document License">permissive license</a> rules apply.</span></p>
+    </div>
+</footer>
+
+</body>
+
+</html>
+

@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en" class="no-js cg-theme-terracotta">
+
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="home" href="https://www.w3.org/"/>
+    <link rel="icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-32.png"/>
+    <link rel="apple-touch-icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png"/>
+
+    <link rel="stylesheet" href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-core.css" media="screen"/>
+
+    <!--
+    CSS Mustard Cut
+    Print (Edge doesn't apply to print otherwise)
+    Edge, Chrome 39+, Opera 26+, Safari 9+, iOS 9+, Android ~5+, Android UCBrowser ~11.8+
+    FF 47+
+    -->
+    <link rel="stylesheet" id="advanced-stylesheet"
+          href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-advanced.css" media="
+                only print,
+                only all and (pointer: fine), only all and (pointer: coarse), only all and (pointer: none),
+                only all and (min--moz-device-pixel-ratio:0) and (display-mode:browser), (min--moz-device-pixel-ratio:0) and (display-mode:fullscreen)
+            ">
+    <link rel="stylesheet" href="https://www.w3.org/assets/website-2021/styles/print.css" media="print"/>
+
+    
+
+    <script src="https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js"></script>
+
+    <script>
+        var myFont = new FontFaceObserver('Noto Sans');
+
+        Promise.all([myFont.load()]).then(function () {
+            document.documentElement.className += " fonts-loaded";
+        });
+
+        (function () {
+            var linkEl = document.getElementById('advanced-stylesheet');
+            if (window.matchMedia && window.matchMedia(linkEl.media).matches) {
+                var script = document.createElement('script');
+                script.src = 'https://www.w3.org/assets/website-2021/js/main.js?ver=1.4';
+                script.defer = true;
+                document.querySelector('head').appendChild(script);
+                (function (H) {
+                    H.className = H.className.replace(/\bno-js\b/, 'js')
+                })(document.documentElement);
+            }
+        })();
+    </script>
+
+    <title>Comparison of standardization and incubation programs</title>
+
+    
+
+    <meta property="og:image" name="image" content="https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png">
+
+    
+
+</head>
+
+
+<body class="default">
+    <a class="skip-link" href="#main">Skip to content</a>
+   <header class="global-header">
+    <span role="status" aria-live="polite"></span>
+    
+    <div class="banner" id="beta-banner">
+        <div class="banner__inner l-center">
+            <p>This is a <b>beta site</b> for the W3C Incubation Program; <a href="https://github.com/w3c/cg-program/tree/main/beta-2026">feedback welcome</a>. Visit the <a href="https://www.w3.org/">main W3C site</a>.</p>
+        </div>
+    </div>
+    <nav id="global-nav" aria-label="Main">
+        <div class="global-nav__inner l-center">
+            <a class="logo-link" href="https://www.w3.org/" hreflang="en">
+                <span class="logo">
+                    <img src="https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg" alt="W3C" role="img"/>
+                </span>
+                <span class="visuallyhidden">Visit the W3C homepage</span>
+            </a>
+            <button type="button" class="button button--ghost with-icon--after with-icon--larger" data-trigger="mobile-nav"
+                    style="display: none;"></button>
+            <ul data-component="nav-double-intro">
+                <li class="top-nav-item has-children">
+                    <a href="/about/" class="nav-link">Incubation program</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">About the Incubation program</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>W3C's Incubation program is designed to make it easy for people to bring new ideas for Web technology for discussion in W3C. Ideas that gain traction may advance from incubation to standardization.</p>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/">About Incubation at W3C</a></li>
+                                <li><a href="/about/compare/">Incubation / standardization comparison</a></li>
+                                <li><a href="/about/faq/">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/groups/" class="nav-link">Community Groups</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Incubation discussions happen in W3C Community Groups.</p>
+                                    <a href="/about/">Learn more about Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/groups/">Current Community Groups</a></li>
+                                <li><a href="/groups/proposed/">Proposed Community Groups</a></li>
+                                <li><a href="/groups/?closed=1">Archived Community Groups</a></li>
+                                <li><a href="/about/good-practice/">Group lifecycle good practices</a></li>
+                                <li><a href="/about/process/">Community Group Process</a></li>
+                                <li><a href="/groups/propose/">Propose a new CG</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/specs/" class="nav-link">Specifications</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Specifications</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Community Group specifications represent community-driven incubation; these are not yet W3C standards.</p>
+                                    <a href="/specs/about/">Learn more about Community Group specifications.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/specs/">List of incubated specifications</a></li>
+                                <li><a href="/specs/about/">About CG specifications</a></li>
+                                <li><a href="/about/process/iprsummary/">Specification IPR Policies</a></li>
+                                <li><a href="/specs/management/">How groups manage specifications</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/about/get-involved/" class="nav-link">Get involved</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Get involved in Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Anyone may participate in a Community Group without fee, and W3C Membership is not required. A <a href="https://www.w3.org/account/">W3C account</a> is required to join or propose a CG.</p>
+                                    <a href="/about/get-involved/">Learn more about getting involved in Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/get-involved/#familiarize-yourself-with-community-group-policies">Participation and IPR policies</a></li>
+                                <li><a href="/about/get-involved/#join-a-community-group">Join a Community Group</a></li>
+                                <li><a href="/about/get-involved/">Other ways to get involved</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/help/search/" class="nav-link icon-link">
+                        <img class="icon" src="https://www.w3.org/assets/website-2021/svg/search.svg" width="24" height="24" alt aria-hidden="true"><span class="hide-at-max-width">Search</span>
+                    </a>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/users/myprofile/" id="account-login-link" class="account-login icon-link with-icon--after">
+                        My account
+                        <span class="avatar avatar--small icon"><img src="https://www.w3.org/assets/website-2021/svg/avatar.svg" width="24" height="24" alt aria-hidden="true"/></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+   
+
+
+
+
+<nav id="breadcrumb" aria-label="Breadcrumb">
+    <div class="l-center">
+        <div class="l-cluster">
+            <ol class="breadcrumbs clean-list">
+                
+                <li><a href="/">W3C Incubation Program</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/about/" >About the W3C Incubation Program (Community Groups)</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/about/compare/"  aria-current="page">Comparison of standardization and incubation programs</a></li>
+                
+            </ol>
+        </div>
+    </div>
+</nav>
+
+   
+   <main id="main">
+       <div class="content">
+           <article><h1>Comparison of standardization and incubation programs</h1>
+               
+               <p>The tables below compare:</p>
+
+<ul>
+  <li>The <strong>W3C standardization program</strong> (Working Groups using the Recommendation Track process), which requires reviews and implementation experience to increase (and strengthen) guarantees that adopters can rely on. The public <a href="https://www.w3.org/policies/process/#wide-review">reviews</a> conducted during the Recommendation Track process include reviews to help ensure that future web standards support W3C values. These “horizontal reviews” cover topics such as accessibility, internationalization, security, privacy, and web architecture.</li>
+  <li>The <strong>W3C incubation program</strong> (Community Groups), a lighter-weight process that makes it easier to iterate on new ideas for web Technology (and possibly fail quickly). These technologies are not (yet) on W3C’s roadmap for the web and carry fewer guarantees than those undergoing standardization. When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.</li>
+</ul>
+
+<p>This document does not describe other types of W3C deliverables, including W3C Statements, Registries, Group Notes, Test Suites, etc.</p>
+
+<h2 id="high-level-requirements">High-level requirements</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Requirements</th>
+      <th>Working Group specifications (Recommendation Track)</th>
+      <th>Community Group specifications</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Wide review (including horizontal reviews)</strong></td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><strong>Implementation experience</strong></td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Note</strong>: Both Working Group and Community Group specifications are always available publicly at no cost.</p>
+
+<h2 id="specification-lifecycles">Specification lifecycles</h2>
+
+<p>W3C Working Groups and Community Groups can both publish technical specifications, but their lifecycles are governed by different processes.</p>
+
+<p>For standardization, W3C makes a number of commitments for the development and long-term maintenance of Recommendations so that adopters of the standards may depend on them. The W3C community pursues these commitments through consensus-building, systematic specification reviews, implementation and testing, predictable intellectual property commitments, and persistent public availability.</p>
+
+<p>For Community Groups, W3C does not make these commitments. In some cases, Community Groups do pursue and achieve some of the same goals (e.g., interoperable implementations).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th><strong>WG Working Draft</strong></th>
+      <th><strong>WG Candidate Rec. Snapshot</strong></th>
+      <th><strong>WG Recommendation</strong></th>
+      <th><strong>CG Draft</strong></th>
+      <th><strong>CG Final</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>On W3C’s roadmap for the web</strong></td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>No</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><strong>Represents W3C-wide endorsement</strong></td>
+      <td>No</td>
+      <td>No</td>
+      <td>Yes</td>
+      <td>No</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><strong>Stability</strong></td>
+      <td>Unstable / in development</td>
+      <td>Stable but not completed</td>
+      <td>Stable and completed (as a standard)</td>
+      <td>Unstable / in development</td>
+      <td>Stable and completed  (as incubation)</td>
+    </tr>
+    <tr>
+      <td><strong>Satisfies chartered requirements and dependencies</strong></td>
+      <td>Unknown</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Unknown</td>
+      <td>Unknown</td>
+    </tr>
+    <tr>
+      <td><strong>Has received wide review (including horizontal reviews)</strong></td>
+      <td>Unknown</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Unknown</td>
+      <td>Unknown</td>
+    </tr>
+    <tr>
+      <td><strong>Has adequate implementation experience</strong></td>
+      <td>Unknown</td>
+      <td>Unknown</td>
+      <td>Yes</td>
+      <td>Unknown</td>
+      <td>Unknown</td>
+    </tr>
+    <tr>
+      <td><strong>Benefits from royalty-free patent commitments</strong></td>
+      <td>No</td>
+      <td>Yes (for Snapshots published since 2020)</td>
+      <td>Yes</td>
+      <td>From contributors for their contributions</td>
+      <td>For the full text of the specification from anyone who has opted in to make a full specification commitment</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Notes</strong>:</p>
+
+<ul>
+  <li>A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. See below for information on Recommendation Track deprecation labels.</li>
+  <li>W3C is an <a href="https://www.w3.org/2010/04/pasfaq.html">ISO/JTC1 PAS Submitter</a> and only submits W3C Recommendations (not Community Group Specifications) to ISO.</li>
+</ul>
+
+<h2 id="intellectual-property-and-specifications">Intellectual property and specifications</h2>
+
+<p>One key to the success of the open web and a core principle of the <a href="https://www.w3.org/TR/w3c-vision/">W3C Vision</a> is that web technology be broadly available to implementers on a royalty-free basis. For this reason, W3C asks participants to make intellectual property (IPR) commitments when they join groups. Community Groups have a lighter-weight IPR policy (to foster innovation) but Working Groups provide better patent protection (suitable for global standards).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"> </th>
+      <th>Working Group specifications (Recommendation Track)</th>
+      <th>Community Group specifications</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Patent Policy and copyright licensing</strong></td>
+      <td><a href="https://www.w3.org/policies/patent-policy/">W3C Patent Policy</a> for patent commitments, and generally the <a href="https://www.w3.org/copyright/software-license-2023/">W3C Software and Document License</a> for copyright (though in rare cases the less permissive <a href="https://www.w3.org/copyright/document-license-2023/">Document License</a>).</td>
+      <td><a href="https://incubation.w3.org/about/process/cla/">Community Group Contributor License Agreement (CLA)</a> for draft specifications and optionally <a href="https://incubation.w3.org/about/process/final/">Final Specification Agreement</a> for stable specifications; see the <a href="https://incubation.w3.org/about/process/iprsummary/">summary</a>.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Royalty-Free patent licensing commitments</strong></td>
+      <td><a href="https://www.w3.org/policies/patent-policy/#sec-Requirements">Royalty-Free licensing commitments</a> for the full text of a specification from all group participants. These commitments come into effect when a WG specification reached Candidate Recommendation status. (Prior to 2020 they came into effect only at Recommendation.)</td>
+      <td><a href="https://www.w3.org/policies/patent-policy/#sec-Requirements">Royalty-Free licensing commitments</a> for one’s contributions. For stable CG Specifications (published as snapshots) a group calls for (optional) full-text commitments from group participants.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Organizational IPR commitments</strong></td>
+      <td>The Advisory Committee Representative of a W3C Member makes an organizational commitment for all deliverables of the group.</td>
+      <td>The Advisory Committee Representative of a W3C Member makes an organizational commitment. For non-Members, W3C seeks organizational commitments but evaluates each request to determine if an organizational commitment is unnecessary.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Individual IPR commitments</strong></td>
+      <td>Invited Experts make individual commitments.</td>
+      <td>Unaffiliated individuals make individual commitments.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Patent exclusion opportunities</strong></td>
+      <td>Yes, for a limited window of time. W3C convenes a Patent Advisory Group to address such situations.</td>
+      <td>None, but there’s an opt-out period to withdraw a contribution.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Disclosure obligations</strong></td>
+      <td>No for specifications in a Working Group where one participates, but Yes for specifications in other Working Groups</td>
+      <td>None.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>For more information about the W3C Patent Policy, see:</p>
+
+<ul>
+  <li><a href="https://www.w3.org/2003/12/22-pp-faq.html">W3C Patent Policy FAQ</a></li>
+  <li><a href="https://www.w3.org/2004/03/pp-points-20040210.html">Business Benefits of the W3C Patent Policy</a></li>
+</ul>
+
+<h1 id="group-governance">Group governance</h1>
+
+<p>Community Groups have a lighter-weight process so that groups can iterate quickly over new ideas and “fork” if necessary (since it is easy to create a new CG). On the other hand, Working Groups offer more protections to participants and others in the ecosystem, which provides more incentives for participants to work together to reach consensus decisions, and provides confidence to regulators that all participants are afforded due process. For baseline protections in both types of groups, all participation is grounded in the <a href="%20https://www.w3.org/policies/code-of-conduct/%20">W3C Code of Conduct</a> and <a href="https://www.w3.org/policies/antitrust-2024/">W3C Antitrust and Competition Policy</a>.</p>
+
+<h2 id="participation">Participation</h2>
+
+<p>The criteria for participation vary by group type.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"> </th>
+      <th>Working Groups (Recommendation Track)</th>
+      <th>Community Groups</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Organizational participation</strong></td>
+      <td><a href="https://www.w3.org/membership/">W3C Member</a> representatives. Advisory Committee Representatives join groups on behalf of W3C Members.</td>
+      <td>Any organization may participate, without fee. Individuals join groups on behalf of the organization identified via the “affiliation” part of their W3C account.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Individual participation</strong></td>
+      <td>By invitation, see the <a href="https://www.w3.org/policies/process/#invited-expert-wg">W3C Invited Expert policy</a>.</td>
+      <td>Anyone, without fee. Individuals join groups on their own behalf if the “affiliation” in their W3C account is “none.”</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>W3C Staff participation</strong></td>
+      <td>Staff Contacts fulfill <a href="https://www.w3.org/guide/teamcontact/role.html">defined roles</a>.</td>
+      <td>There are no formal Staff Contacts, but W3C staff may participate.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="group-creation-and-chairing">Group creation and chairing</h2>
+
+<p>For a technology to become part of W3C’s roadmap for the web, W3C has a number of requirements for charter development, review and support by the Membership (in particular of the scope of work), and chair selection. For incubation, it is much easier to start a new group because the W3C community as a whole has not yet invested in the future of that group.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"> </th>
+      <th>Working Groups (Recommendation Track)</th>
+      <th>Community Groups</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Process description</strong></td>
+      <td><a href="https://www.w3.org/policies/process/">W3C Process</a></td>
+      <td><a href="https://incubation.w3.org/about/process/">Community Group process</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>List of current groups</strong></td>
+      <td><a href="https://www.w3.org/groups/wg/">Working Groups</a></td>
+      <td><a href="https://www.w3.org/groups/cg/">Community Groups</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Who can propose a group</strong></td>
+      <td>An Advisory Committee representative may request that the W3C staff initiate “<a href="https://www.w3.org/policies/process/#charter-initiation">charter refinement</a>.” After successful refinement, the W3C staff proposes charters to the Membership for formal review.</td>
+      <td>Anyone, at no cost</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Chair approval</strong></td>
+      <td>W3C staff per <a href="https://www.w3.org/policies/process/#ReqsAllGroups">W3C Process</a></td>
+      <td>Determined by CG participants</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Note:</strong> W3C publicly announces the creation of all groups (on the mailing list <a href="https://lists.w3.org/Archives/Public/public-new-work/">public-new-work@w3.org</a>).</p>
+
+<h2 id="group-charters">Group charters</h2>
+
+<p>A charter defines a group’s scope, deliverables, and some aspects of its operations. All proposed Working Group charters are reviewed by the Membership prior to group creation. Community Groups are not required to have charters but it is considered good practice. CG charters are not reviewed by the Membership, indeed frequently a CG charter is created by the participants after the launch of the group.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"> </th>
+      <th>Working Groups (Recommendation Track)</th>
+      <th>Community Groups</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Group charter</strong></td>
+      <td>Required (<a href="https://www.w3.org/guide/process/charter.html">How to create a WG charter</a>)</td>
+      <td>Recommended (<a href="https://w3c.github.io/cg-charter/CGCharter.html">CG charter template</a>)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Charter review before group creation</strong></td>
+      <td><a href="https://www.w3.org/policies/process/#group-lifecycle">W3C process</a> defines an early community review phase, then formal review by the Membership.</td>
+      <td>Minimal validation by W3C staff.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Note</strong>: Both Working Group and Community Group technical proceedings and deliverables are required to be publicly available.</p>
+
+<h2 id="group-decisions">Group decisions</h2>
+
+<p>All Working Groups follow the same decision processes defined in the W3C Process Document, designed to provide fairness, due process, and assurances to participants and external stakeholders. Community Groups have more discretion to define their own decision processes. It is by design (to enable fast innovation) that Community Groups provide fewer protections than Working Groups.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left"> </th>
+      <th>Working Groups (Recommendation Track)</th>
+      <th>Community Groups</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Group decision process</strong></td>
+      <td>Defined in W3C Process; consensus required.</td>
+      <td>Determined by CG; consensus recommended but not required.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Formal objection handling</strong></td>
+      <td><a href="https://www.w3.org/policies/process/#addressing-fo">Defined in W3C Process</a>; all Formal Objections must be given due consideration.</td>
+      <td>Determined by CG; not required.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Decision appeal path</strong></td>
+      <td><a href="https://www.w3.org/policies/process/#ACAppeal">Defined in W3C Process</a></td>
+      <td>None (The W3C staff is working on a <a href="https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md#decisions-and-appeals">revision to the CG Process</a> to include an appeal path for non-technical decisions.)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Requirement to address all feedback of non-participants</strong></td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="recommendation-track-deprecation-labels">Recommendation Track deprecation labels</h2>
+
+<p>When Recommendations no longer serve their intended purpose, W3C may un-Recommend them down in different ways:</p>
+
+<ul>
+  <li>A Superseded Recommendation has been replaced by a newer version that W3C prefers.</li>
+  <li>An Obsolete Recommendation is one that lacks sufficient market relevance.</li>
+  <li>When W3C no longer endorses a specification and believes there is no reasonable prospect of it being restored, it rescinds the specification. This can be a Rescinded Recommendation or a Rescinded Candidate Recommendation.</li>
+</ul>
+
+           </article>
+           
+       </div>
+       
+   </main>  
+   <footer class="global-footer">
+    <div class="l-center">
+        <div class="global-footer__links">
+            <div class="l-cluster">
+                <ul class="clean-list">
+                        <li><a href="https://www.w3.org/" hreflang="en"><span lang="en" dir="ltr">Home</span></a></li>
+                        <li><a href="https://www.w3.org/contact/" hreflang="en"><span lang="en" dir="ltr">Contact</span></a></li>
+                        <li><a href="https://www.w3.org/help/" hreflang="en"><span lang="en" dir="ltr">Help</span></a></li>
+                        <li><a href="https://www.w3.org/support-us/" hreflang="en"><span lang="en" dir="ltr">Support us</span></a></li>
+                        <li><a href="https://www.w3.org/policies/" hreflang="en"><span lang="en" dir="ltr">Legal &amp; Policies</span></a></li>
+                        <li><a href="https://www.w3.org/about/corporation/" hreflang="en"><span lang="en" dir="ltr">Corporation</span></a></li>
+                        <li><a href="https://status.w3.org/" hreflang="en"><span lang="en" dir="ltr">System Status</span></a></li>
+                </ul>
+            </div>
+            <ul class="clean-list">
+                <li>
+                    <a class="with-icon--larger" href="https://w3c.social/@w3c" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/mastodon.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on Mastodon</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a class="with-icon--larger" href="https://github.com/w3c/" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/github.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on GitHub</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="copyright"><span lang="en" dir="ltr">Copyright &copy; 2026 <a href="https://www.w3.org/">World Wide Web Consortium</a>.<br> <abbr title="World Wide Web Consortium">W3C</abbr><sup>&reg;</sup> <a href="https://www.w3.org/policies/#disclaimers">liability</a>, <a href="https://www.w3.org/policies/#trademarks">trademark</a> and <a rel="license" href="https://www.w3.org/copyright/document-license/" title="W3C Document License">permissive license</a> rules apply.</span></p>
+    </div>
+</footer>
+
+</body>
+
+</html>
+

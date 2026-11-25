@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" class="no-js cg-theme-terracotta">
+
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="home" href="https://www.w3.org/"/>
+    <link rel="icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-32.png"/>
+    <link rel="apple-touch-icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png"/>
+
+    <link rel="stylesheet" href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-core.css" media="screen"/>
+
+    <!--
+    CSS Mustard Cut
+    Print (Edge doesn't apply to print otherwise)
+    Edge, Chrome 39+, Opera 26+, Safari 9+, iOS 9+, Android ~5+, Android UCBrowser ~11.8+
+    FF 47+
+    -->
+    <link rel="stylesheet" id="advanced-stylesheet"
+          href="https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles/incubation-advanced.css" media="
+                only print,
+                only all and (pointer: fine), only all and (pointer: coarse), only all and (pointer: none),
+                only all and (min--moz-device-pixel-ratio:0) and (display-mode:browser), (min--moz-device-pixel-ratio:0) and (display-mode:fullscreen)
+            ">
+    <link rel="stylesheet" href="https://www.w3.org/assets/website-2021/styles/print.css" media="print"/>
+
+    
+
+    <script src="https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js"></script>
+
+    <script>
+        var myFont = new FontFaceObserver('Noto Sans');
+
+        Promise.all([myFont.load()]).then(function () {
+            document.documentElement.className += " fonts-loaded";
+        });
+
+        (function () {
+            var linkEl = document.getElementById('advanced-stylesheet');
+            if (window.matchMedia && window.matchMedia(linkEl.media).matches) {
+                var script = document.createElement('script');
+                script.src = 'https://www.w3.org/assets/website-2021/js/main.js?ver=1.4';
+                script.defer = true;
+                document.querySelector('head').appendChild(script);
+                (function (H) {
+                    H.className = H.className.replace(/\bno-js\b/, 'js')
+                })(document.documentElement);
+            }
+        })();
+    </script>
+
+    <title>Management of Community Group Specifications</title>
+
+    
+
+    <meta property="og:image" name="image" content="https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png">
+
+    
+
+</head>
+
+
+<body class="default">
+    <a class="skip-link" href="#main">Skip to content</a>
+   <header class="global-header">
+    <span role="status" aria-live="polite"></span>
+    
+    <div class="banner" id="beta-banner">
+        <div class="banner__inner l-center">
+            <p>This is a <b>beta site</b> for the W3C Incubation Program; <a href="https://github.com/w3c/cg-program/tree/main/beta-2026">feedback welcome</a>. Visit the <a href="https://www.w3.org/">main W3C site</a>.</p>
+        </div>
+    </div>
+    <nav id="global-nav" aria-label="Main">
+        <div class="global-nav__inner l-center">
+            <a class="logo-link" href="https://www.w3.org/" hreflang="en">
+                <span class="logo">
+                    <img src="https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg" alt="W3C" role="img"/>
+                </span>
+                <span class="visuallyhidden">Visit the W3C homepage</span>
+            </a>
+            <button type="button" class="button button--ghost with-icon--after with-icon--larger" data-trigger="mobile-nav"
+                    style="display: none;"></button>
+            <ul data-component="nav-double-intro">
+                <li class="top-nav-item has-children">
+                    <a href="/about/" class="nav-link">Incubation program</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">About the Incubation program</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>W3C's Incubation program is designed to make it easy for people to bring new ideas for Web technology for discussion in W3C. Ideas that gain traction may advance from incubation to standardization.</p>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/">About Incubation at W3C</a></li>
+                                <li><a href="/about/compare/">Incubation / standardization comparison</a></li>
+                                <li><a href="/about/faq/">FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/groups/" class="nav-link">Community Groups</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Incubation discussions happen in W3C Community Groups.</p>
+                                    <a href="/about/">Learn more about Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/groups/">Current Community Groups</a></li>
+                                <li><a href="/groups/proposed/">Proposed Community Groups</a></li>
+                                <li><a href="/groups/?closed=1">Archived Community Groups</a></li>
+                                <li><a href="/about/good-practice/">Group lifecycle good practices</a></li>
+                                <li><a href="/about/process/">Community Group Process</a></li>
+                                <li><a href="/groups/propose/">Propose a new CG</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/specs/" class="nav-link">Specifications</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Specifications</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Community Group specifications represent community-driven incubation; these are not yet W3C standards.</p>
+                                    <a href="/specs/about/">Learn more about Community Group specifications.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/specs/">List of incubated specifications</a></li>
+                                <li><a href="/specs/about/">About CG specifications</a></li>
+                                <li><a href="/about/process/iprsummary/">Specification IPR Policies</a></li>
+                                <li><a href="/specs/management/">How groups manage specifications</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item has-children">
+                    <a href="/about/get-involved/" class="nav-link">Get involved</a>
+                    <div class="nav__submenu" data-nav="submenu" style="display: none;">
+                        <div class="l-center">
+                            <div class="nav__submenu__intro">
+                                <h2 class="nav__submenu__intro__heading">Get involved in Community Groups</h2>
+                                <div class="nav__submenu__intro__text">
+                                    <p>Anyone may participate in a Community Group without fee, and W3C Membership is not required. A <a href="https://www.w3.org/account/">W3C account</a> is required to join or propose a CG.</p>
+                                    <a href="/about/get-involved/">Learn more about getting involved in Community Groups.</a>
+                                </div>
+                            </div>
+                            <ul>
+                                <li><a href="/about/get-involved/#familiarize-yourself-with-community-group-policies">Participation and IPR policies</a></li>
+                                <li><a href="/about/get-involved/#join-a-community-group">Join a Community Group</a></li>
+                                <li><a href="/about/get-involved/">Other ways to get involved</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/help/search/" class="nav-link icon-link">
+                        <img class="icon" src="https://www.w3.org/assets/website-2021/svg/search.svg" width="24" height="24" alt aria-hidden="true"><span class="hide-at-max-width">Search</span>
+                    </a>
+                </li>
+                <li class="top-nav-item">
+                    <a hreflang="en" href="https://www.w3.org/users/myprofile/" id="account-login-link" class="account-login icon-link with-icon--after">
+                        My account
+                        <span class="avatar avatar--small icon"><img src="https://www.w3.org/assets/website-2021/svg/avatar.svg" width="24" height="24" alt aria-hidden="true"/></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+   
+
+
+
+
+<nav id="breadcrumb" aria-label="Breadcrumb">
+    <div class="l-center">
+        <div class="l-cluster">
+            <ol class="breadcrumbs clean-list">
+                
+                <li><a href="/">W3C Incubation Program</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/specs/" > Specs</a></li>
+                
+                    
+                    
+                    
+                    <li><a href="/specs/management/"  aria-current="page">Management of Community Group Specifications</a></li>
+                
+            </ol>
+        </div>
+    </div>
+</nav>
+
+   
+   <main id="main">
+       <div class="content">
+           <article><h1>Management of Community Group Specifications</h1>
+               
+               <p>Many (but not all) Community Groups publish Specifications. This document provides information about specification:</p>
+
+<ul>
+  <li><a href="#contributions">Contributions</a></li>
+  <li><a href="#publication">Publication</a></li>
+  <li><a href="#guidance-for-editors">Guidance for editors</a></li>
+  <li><a href="#ipr">IPR topics</a></li>
+</ul>
+
+<h2 id="contributions">Contributions</h2>
+
+<h3 id="input-to-a-community-group">Input to a Community Group</h3>
+
+<p>A Specification is considered to be <strong>input to a Community Group</strong> until the Community Group has made a decision to adopt it as a <strong>Community Group Specification</strong>.</p>
+
+<h3 id="adoption-by-a-community-group">Adoption by a Community Group</h3>
+
+<p>A Chair puts a question to the Community Group whether to take up a specification as a Community Group deliverable.</p>
+
+<p>The Chair announces the decision on the Community Group’s public mailing list and in any other forum actively used by the group.</p>
+
+<h3 id="github-for-contribution-management">GitHub for contribution management</h3>
+
+<p>Most groups use GitHub for issue management and specification management. A CG Chair may request that W3C set up one or more repos for their group; see <a href="/about/tool/#github">more information about GitHub for CGs</a>. See also <a href="https://www.w3.org/guide/github/">W3C on GitHub</a> for pointers.</p>
+
+<p>To migrate a Specification into a GitHub repository of the <a href="https://github.com/w3c-cg/">w3c-cg GitHub organization</a> (which offers some tooling to help groups manage Specifications), <a href="/about/#contact">contact W3C staff</a>.</p>
+
+<p>Most groups GitHub pull requests to manage contributions. W3C can configure GitHub repos managed by a Community Group so that contributions from non-participants must be reviewed by the W3C staff before they are merged.</p>
+
+<h3 id="opting-out-a-contribution">Opting out a contribution</h3>
+
+<p>The <a href="../../about/process/cla/">CLA</a> defines a limited opt-out that requires “at minimum, in writing using the same communication mechanisms that were used to submit the corresponding Contribution and must include the exact material being withdrawn.” W3C provides a public mailing list that is the recommended mechanism for recording contributions and opt-outs.</p>
+
+<h3 id="regarding-contributions-from-non-participants">Regarding contributions from non-participants</h3>
+
+<p>Chairs should not accept contributions to Specifications from people who are not official group participants. Accepting text contributions from non-participants (via any channel, electronic or otherwise) raises significant IPR concerns for both participants and implementers.</p>
+
+<p>The Contributor Agreement is intended to be lightweight to encourage organizational IPR commitments, which benefit all. Some points that can be communicated to organizations that are reluctant to participate:</p>
+
+<ul>
+  <li>The obligations under the CLA only apply to Community Group Specifications. If the group does not publish a specification, there are no patent licensing obligations. And the CLA includes no disclosure obligations.</li>
+  <li>A participant only has licensing obligations for contributions. No contributions; no obligations.</li>
+  <li>Even after a contribution, there is a 45-day opt-out period starting on the date that the contribution <em>first appears in a Specification</em>. Thus, something contributed in error may be withdrawn within that window.</li>
+  <li>Even after a contribution, if the material is not included in a Specification within 6 months, the licensing obligations under the CLA dissolve.</li>
+  <li>Even after a contribution, if the contribution is modified during the evolution of the Specification, the licensing obligations under the CLA dissolve.</li>
+  <li>The final specification commitment is voluntary. Note that non-participants can make FSA commitments if they wish.</li>
+</ul>
+
+<h2 id="publication">Publication</h2>
+
+<p>Chairs publish Specifications on behalf of a Community Group. Publication is the process by which the group registers a specification with the W3C system so that it can be readily discovered, validated, and referenced.</p>
+
+<p>A specification must satisfy a small set of <a href="../reqs/">requirements</a> before it can be published.</p>
+
+<p><strong>Note:</strong> As of the end of 2026, W3C’s CG Specification publication tooling is evolving.</p>
+
+<h2 id="guidance-for-editors">Guidance for Editors</h2>
+
+<p>The <a href="https://www.w3.org/guide/editor/">W3C Editors’ home page</a> includes general guidance for editors and information about tools commonly used to edit specifications.</p>
+
+<h3 id="living-specifications-and-snapshots">Living specifications and snapshots</h3>
+
+<p>Developers generally prefer living specifications so that implementers and adopters always find up-to-date information at the same link. Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Read more about <a href="/about/#living-specifications-and-snapshots">living specifications and snapshots</a>.</p>
+
+<h3 id="namspaces">Namspaces</h3>
+
+<p>A Community Group Specification may use W3C namespaces; see <a href="https://www.w3.org/guide/editor/namespaces#cg-approval">Requesting approval for a W3C namespace for a Community Group</a>.</p>
+
+<h3 id="media-types">Media types</h3>
+
+<p>W3C Community Groups may request to register a <strong>provisional media type</strong> through W3C per the <a href="https://www.w3.org/guide/editor/mediatypes.html">W3C Policy to Register an Internet Media Type for a W3C Specification</a>. All requests for W3C media types submitted to IANA are validated by W3C.
+Please <a href="/about/#contact">contact W3C staff</a> with questions.</p>
+
+<h2 id="ipr">IPR</h2>
+
+<p>For background about IPR plicies related to specifications see:</p>
+
+<ul>
+  <li><a href="/about/get-involved/#intellectual-property-policies">Community Group IPR policies</a> for participants</li>
+  <li><a href="/about/compare/#intellectual-property-and-specifications">W3C IPR policy comparison</a> between Working Groups and Community Groups</li>
+</ul>
+
+<h3 id="final-specification-commitments">Final Specification Commitments</h3>
+
+<p>Publication of a snapshot Specification triggers a call for “Final Specification Commitments” under the <a href="../../about/process/final/">Final Specification Agreement (FSA)</a>. The announcement includes instructions for how participants can make a commitment. It is <strong>optional</strong> for participants to make a Final Specification Commitment.</p>
+
+<p>Note that when participants choose not to make a Final Specification Commitment, this can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.</p>
+
+<h3 id="ipr-faq">IPR FAQ</h3>
+
+<h4 id="can-i-grant-claims-under-a-non-assert-instead-of-the-license-defined-in-the-cla-and-final-specification-agreements">Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?</h4>
+
+<p>No. However, you may, at your option, grant a non-assert in addition to the license provisions of the agreements (see “Optional, Additional Patent Grant.”).</p>
+
+<h4 id="can-i-publish-my-contributions-to-a-community-group-specification-under-a-different-license">Can I publish my contributions to a Community Group Specification under a different license?</h4>
+
+<p>W3C does not restrict authors’ reuse of their contributions to Community Group Specifications.</p>
+
+<h4 id="can-i-publish-code-snippets-that-are-part-of-a-specification-under-a-different-license">Can I publish code snippets that are part of a Specification under a different license?</h4>
+
+<p>Yes, outside the Specification.</p>
+
+<h4 id="can-i-publish-other-peoples-contributions-to-a-community-group-specification-under-a-different-license">Can I publish other people’s contributions to a Community Group Specification under a different license?</h4>
+
+<p>Yes, under the copyright terms of the CLA. Note, however, that patent commitments extend only to implementations of the Community Group Specification or any W3C Recommendation including that work; please see the Community Group policies for more detail.</p>
+
+<h4 id="can-i-make-it-a-condition-of-joining-a-community-group-or-publishing-a-specification-that-people-must-agree-to-licensing-terms-beyond-the-clafsa">Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?</h4>
+
+<p>No.</p>
+
+           </article>
+           
+       </div>
+       
+   </main>  
+   <footer class="global-footer">
+    <div class="l-center">
+        <div class="global-footer__links">
+            <div class="l-cluster">
+                <ul class="clean-list">
+                        <li><a href="https://www.w3.org/" hreflang="en"><span lang="en" dir="ltr">Home</span></a></li>
+                        <li><a href="https://www.w3.org/contact/" hreflang="en"><span lang="en" dir="ltr">Contact</span></a></li>
+                        <li><a href="https://www.w3.org/help/" hreflang="en"><span lang="en" dir="ltr">Help</span></a></li>
+                        <li><a href="https://www.w3.org/support-us/" hreflang="en"><span lang="en" dir="ltr">Support us</span></a></li>
+                        <li><a href="https://www.w3.org/policies/" hreflang="en"><span lang="en" dir="ltr">Legal &amp; Policies</span></a></li>
+                        <li><a href="https://www.w3.org/about/corporation/" hreflang="en"><span lang="en" dir="ltr">Corporation</span></a></li>
+                        <li><a href="https://status.w3.org/" hreflang="en"><span lang="en" dir="ltr">System Status</span></a></li>
+                </ul>
+            </div>
+            <ul class="clean-list">
+                <li>
+                    <a class="with-icon--larger" href="https://w3c.social/@w3c" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/mastodon.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on Mastodon</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a class="with-icon--larger" href="https://github.com/w3c/" hreflang="en">
+                        <img class="icon icon--larger" src="https://www.w3.org/assets/website-2021/svg/github.svg" width="20" height="20" alt aria-hidden="true" loading="lazy"/>
+                        <span class="visuallyhidden"><span lang="en" dir="ltr">W3C on GitHub</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <p class="copyright"><span lang="en" dir="ltr">Copyright &copy; 2026 <a href="https://www.w3.org/">World Wide Web Consortium</a>.<br> <abbr title="World Wide Web Consortium">W3C</abbr><sup>&reg;</sup> <a href="https://www.w3.org/policies/#disclaimers">liability</a>, <a href="https://www.w3.org/policies/#trademarks">trademark</a> and <a rel="license" href="https://www.w3.org/copyright/document-license/" title="W3C Document License">permissive license</a> rules apply.</span></p>
+    </div>
+</footer>
+
+</body>
+
+</html>
+
