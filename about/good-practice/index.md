@@ -3,7 +3,7 @@
 Although each group is different, there are generally accepted practices to help ensure the success of your group.
 
 * [Propose a group](#propose-a-community-group)
-* [Set up a group](#set-up-a-community-group) once it has been created.
+* [Set up a group](#set-up-a-community-group) and its [tooling](../tool/)
 * [Run a group](#run-a-community-group)
 * [Transition to standardization](#transition-to-standardization)
 * [Archive a Community Group](#archive-a-community-group)
@@ -70,7 +70,7 @@ Once a Community Group has been launched, here are good practices for the initia
 - Every group must have one or more Chairs. Read [how to choose your Chair(s)](tool/#choose-chair).
 - Review the [Community Group process](../process/) and [contributor agreements](../process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
 - Invite people to join the group; read more about [how to join a group](../get-involved/). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
-- Review your group's home page and the [infrastructure available to your group](../tool/) to get work done.
+- Review your group's home page and the [tools available to your group](../tool/) to get work done.
 - @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
 - We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
 - The Group Chair(s) are authorized to publish Specifications of the group.
