@@ -4,7 +4,7 @@ Many (but not all) Community Groups publish Specifications. This document provid
 
 * [Contributions](#contributions)
 * [Publication](#publication)
-* [Guidance for editors](#guidance-for-editors)
+* [Guidance for editors](#guidance-for-editors) and [CG specification requirements](../reqs/)
 * [IPR topics](#ipr)
 
 ## Contributions
