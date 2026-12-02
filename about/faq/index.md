@@ -7,6 +7,7 @@ The W3C Incubation Program is designed to make it easy for people to introduce n
 <a id="are-community-group-specifications-w3c-standards"></a>
 <a id="does-the-community-group-process-replace-the-recommendation-track"></a>
 <a id="how-can-i-talk-about-w3c-endorsement-of-cg-specifications"></a>
+
 **Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.** When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization. For more information, see the [comparison of W3C standardization and incubation programs](../compare/) and  [guidance on communications about specifications](../good-practice/#communications-and-branding).
 
 <a id="contact-staff"></a>
