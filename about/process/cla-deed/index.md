@@ -4,7 +4,7 @@ Each Community Group draft Specification includes this copyright statement:
 
 > **Copyright © [Date] the Contributors to the [Name/Version Information] Specification, published by the W3C [Name of Community Group] under the [W3C Community Contributor License Agreement (CLA)](https://incubation.w3.org/about/process/cla/). A human-readable [summary](https://incubation.w3.org/about/process/cla-deed/) is available.**
 
-**Note for Editors**: For markup boilerplate, please see the [Report Requirements](../../../reports/reqs/).
+**Note for Editors**: For markup boilerplate, please see the [Report Requirements](../../../specs/reqs/).
 
 ## Summary of Key License Terms
 <a id="keylicenseterms"></a>

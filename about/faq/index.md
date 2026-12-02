@@ -69,7 +69,7 @@ W3C has experimented with a Business Group program as a layer on top of Communit
 
 Business Groups differ from Community Groups as follows:
 
-- Unlike Community Groups, non-Member organizations and unaffiliated individuals pay [a fee](../about/fees/) to participate in a Business Group.
+- Unlike Community Groups, non-Member organizations and unaffiliated individuals pay [a fee](../fees/) to participate in a Business Group.
 - Business Groups benefit from additional W3C staff involvement. (A Community Group has no staff involvement other than oversight of the program as a whole).
 - Community Group proceedings are public. Business Groups may choose public or non-public.
 - Business Groups may publish Reports under the W3C Document License.
@@ -83,8 +83,7 @@ Business Groups differ from Community Groups as follows:
 ### Under what licenses is the W3C Community Group logo available?
 <a id="under-what-licenses-is-the-w3c-community-group-logo-available"></a>
 
-The W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](https://creativecommons.org/licenses/by/3.0/). Based on a work at [www.w3.org](https://www.w3.org/community/wp-content/themes/ttfv/img/community-group-logo.png).
-The logo is available as [PNG](https://www.w3.org/community/src/img/community-group-logo.png) and [SVG](https://www.w3.org/community/src/img/community-group-logo-v.svg).
+The W3C Community Logo by [W3C](https://www.w3.org/) is licensed under a [Creative Commons Attribution 3.0 Unported License](https://creativecommons.org/licenses/by/3.0/). The logo is available as [PNG](https://www.w3.org/community/src/img/community-group-logo.png) and [SVG](https://www.w3.org/community/src/img/community-group-logo-v.svg).
 
 ### Where is the history of agreements?
 <a id="where-is-the-history-of-agreements"></a>

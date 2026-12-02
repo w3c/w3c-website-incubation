@@ -33,4 +33,4 @@ The W3C Incubation Program is managed by a <a id="cdl">Community Development Lea
 
 Please send questions, feedback, feature requests, and bug reports to **team-community-process@w3.org**. That list is only visible to W3C staff.
 
-For larger suggestions about the program as a whole or new infrastructure features, you may also wish to join the [Community Group Program CG](https://www.w3.org/groups/cg/council) and consult its [issue tracker](https://github.com/w3c/cg-council/issues).
+For larger suggestions about the program as a whole or new infrastructure features, you may also wish to join the [Community Group Program CG](https://www.w3.org/groups/cg/council/) and consult its [issue tracker](https://github.com/w3c/cg-program/issues).

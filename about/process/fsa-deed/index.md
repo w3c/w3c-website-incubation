@@ -9,7 +9,7 @@ Each Community Group snapshot Specification includes this copyright statement:
 ## Summary of Key License Terms
 <a id="fsa-keyterms"></a>
 
-The [W3C Community Final Specification Agreement (FSA)](../../about/process/final/) expresses the full agreement between the parties that signed the agreement ("I" in the license agreement) and you ("you" in the license agreement). The following is a handy, human-readable expression of key terms of the FSA. This summary is **not** the actual agreement. This summary has no legal value or effect and its contents do not appear in the actual agreement.
+The [W3C Community Final Specification Agreement (FSA)](../final/) expresses the full agreement between the parties that signed the agreement ("I" in the license agreement) and you ("you" in the license agreement). The following is a handy, human-readable expression of key terms of the FSA. This summary is **not** the actual agreement. This summary has no legal value or effect and its contents do not appear in the actual agreement.
 
 ### What Signers Give under the Final Specification Agreement (FSA)
 <a id="signersgive"></a>

@@ -37,7 +37,7 @@ The two-step policy is thus designed to make it easier for organizations to star
 ## Patent Licensing Summary
 <a id="patent-summary"></a>
 
-Those who sign the agreements make **Royalty-Free licensing commitments** to implementers of the specification to which the material was contributed. The policies are **not actual patent licenses** but instead (like the [W3C Patent Policy](/policies/patent-policy/)) define requirements of any license granted under the policy.
+Those who sign the agreements make **Royalty-Free licensing commitments** to implementers of the specification to which the material was contributed. The policies are **not actual patent licenses** but instead (like the [W3C Patent Policy](https://www.w3.org/policies/patent-policy/)) define requirements of any license granted under the policy.
 
 To give IPR holders confidence that their licensing obligations extend only to material that they intend to commit, the policy includes several provisions to scope the commitment. The primary scoping provisions of the CLA are:
 
@@ -64,5 +64,5 @@ The CLA and FSA were designed in several ways to make it easy for work to transi
 ## Additional Resources
 <a id="seealso"></a>
 
-- [Community Group FAQ](../../faq/) which includes some patent policy questions and answers.
+- [Standardization / Incubation comparison](../../compare/) which includes some patent policy questions and answers.
 - [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html). Although this document was written for the W3C Patent Policy, much of it is relevant for the Community Group policies because they share the same definition of Essential Claims.

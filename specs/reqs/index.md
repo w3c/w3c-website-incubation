@@ -48,7 +48,7 @@ validator.
 ### Copyright statement
 
 * Living specifications must use the boilerplate text (as required by the validator) that refers to the [W3C Community Contributor License Agreement (CLA)](../../about/process/cla/).
-* Snapshots must use the boilerplate text (as required by the validator) that refers to the [Final Specification Agreement (FSA)](../../about/process/fsa/).
+* Snapshots must use the boilerplate text (as required by the validator) that refers to the [Final Specification Agreement (FSA)](../../about/process/final/).
 
 The reason is that Community Groups publish snapshots (formerly known
 as Final Reports) almost exclusively in order to expand intellectual

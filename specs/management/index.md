@@ -58,7 +58,7 @@ The [W3C Editors' home page](https://www.w3.org/guide/editor/) includes general 
 
 ### Living specifications and snapshots
 
-Developers generally prefer living specifications so that implementers and adopters always find up-to-date information at the same link. Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Read more about [living specifications and snapshots](../../about/index.md#living-specifications-and-snapshots).
+Developers generally prefer living specifications so that implementers and adopters always find up-to-date information at the same link. Community Groups typically publish a snapshot of a Specification to solidify and expand patent commitments. Read more about [living specifications and snapshots](../about/#living-v-snapshot).
 
 ### Namspaces
 

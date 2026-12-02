@@ -59,7 +59,7 @@ For more information about the W3C Patent Policy, see:
 
 # Group governance
 
-Community Groups have a lighter-weight process so that groups can iterate quickly over new ideas and “fork” if necessary (since it is easy to create a new CG). On the other hand, Working Groups offer more protections to participants and others in the ecosystem, which provides more incentives for participants to work together to reach consensus decisions, and provides confidence to regulators that all participants are afforded due process. For baseline protections in both types of groups, all participation is grounded in the [W3C Code of Conduct](%20https://www.w3.org/policies/code-of-conduct/%20) and [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/). 
+Community Groups have a lighter-weight process so that groups can iterate quickly over new ideas and “fork” if necessary (since it is easy to create a new CG). On the other hand, Working Groups offer more protections to participants and others in the ecosystem, which provides more incentives for participants to work together to reach consensus decisions, and provides confidence to regulators that all participants are afforded due process. For baseline protections in both types of groups, all participation is grounded in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/). 
 
 ## Participation
 
@@ -90,7 +90,7 @@ A charter defines a group’s scope, deliverables, and some aspects of its opera
 
 |  | Working Groups (Recommendation Track) |  Community Groups |
 | :---- | ----- | ----- |
-| **Group charter** | Required ([How to create a WG charter](https://www.w3.org/guide/process/charter.html)) | Recommended ([CG charter template](https://w3c.github.io/cg-charter/CGCharter.html)) |
+| **Group charter** | Required ([How to create a WG charter](https://www.w3.org/guide/process/charter.html)) | Recommended ([CG charter template](https://github.com/w3c/cg-charter/blob/gh-pages/CGCharter.md)) |
 | **Charter review before group creation** | [W3C process](https://www.w3.org/policies/process/#group-lifecycle) defines an early community review phase, then formal review by the Membership. | Minimal validation by W3C staff. |
 
 **Note**: Both Working Group and Community Group technical proceedings and deliverables are required to be publicly available.
@@ -103,7 +103,7 @@ All Working Groups follow the same decision processes defined in the W3C Process
 | :---- | ----- | ----- |
 | **Group decision process** | Defined in W3C Process; consensus required. | Determined by CG; consensus recommended but not required. |
 | **Formal objection handling** | [Defined in W3C Process](https://www.w3.org/policies/process/#addressing-fo); all Formal Objections must be given due consideration. | Determined by CG; not required. |
-| **Decision appeal path** | [Defined in W3C Process](https://www.w3.org/policies/process/#ACAppeal) | None (The W3C staff is working on a [revision to the CG Process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md#decisions-and-appeals) to include an appeal path for non-technical decisions.) |
+| **Decision appeal path** | [Defined in W3C Process](https://www.w3.org/policies/process/#ACAppeal) | None (The W3C staff is working on a [revision to the CG Process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md) to include an appeal path for non-technical decisions.) |
 | **Requirement to address all feedback of non-participants** | Yes | No |
 
 ## Recommendation Track deprecation labels

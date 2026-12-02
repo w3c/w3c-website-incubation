@@ -42,7 +42,7 @@ Notes:
 
 - On w3.org, W3C uses a mix of HTTP Basic Authentication and a web form based login system. **There is no log out procedure for HTTP-based authentication**.
 - Community Groups also use some tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have log in and log out procedures. The username and passwords are the same as for w3.org.
-- If you encounter an issue logging into a Community Group's WordPress site, please [contact W3C staff](../index.md#contact]). W3C may need to  update your email address in your WordPress account.
+- If you encounter an issue logging into a Community Group's WordPress site, please [contact W3C staff](../index.md#contact). W3C may need to  update your email address in your WordPress account.
 
 ## Familiarize yourself with Community Group policies
 <a id="policies"></a>
@@ -59,7 +59,7 @@ Joining a Community Group that publishes Specifications involves an Intellectual
 
 - [Overall summary of Community Group IPR policies](../process/iprsummary/)
 - [Contributor License Agreement (CLA)](../process/cla/), which everyone signs upon joining a Community Group. The [CLA Deed](../process/cla-deed/) summarizes this policy.
-- [Final Specification Agreement (FSA)](proces/final/), an optional agreement that is sometimes used to solidify patent commitments around a Community Group Specification. The [FSA Deed](../process/fsa-deed) summarizes this policy.
+- [Final Specification Agreement (FSA)](../process/final/), an optional agreement that is sometimes used to solidify patent commitments around a Community Group Specification. The [FSA Deed](../process/fsa-deed/) summarizes this policy.
 
 ## Join a Community Group
 

@@ -14,7 +14,7 @@ The following policies govern participation in Community Groups. They are design
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [W3C Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/)
-* [Community Group patent and copyright policies](https://www.w3.org/community/about/process/iprsummary/)
+* [Community Group patent and copyright policies](iprsummary/)
   * <a id="ipr"></a> The patent and copyright policies seek to balance the concerns of both implementers and intellectual property (IPR) holders. W3C has a preference for organizational, rather than individual commitments. Requests to participate in an individual capacity without a corresponding organizational commitment will be subject to approval by the W3C staff; such approval to be granted or denied in the W3C Staff’s sole discretion. See the  [Guidelines for Evaluating Individual Requests to Participate in a Group](ind-req-guidelines/).
 * [Guidelines to suspend or remove participants from groups](https://www.w3.org/guide/process/suspension.html), which this policy extends to Community Groups.
 
@@ -147,7 +147,7 @@ Some (but not all) Community Group Specifications are expected to serve as input
 <a id="participanttrans"></a>- **Continuity of participation**. When a Working Group takes up a Community Group or Business Group Specification, non-Member employees may continue their participation in the Working Group for a limited duration while their employer makes the transition to Membership. The individual’s employer must have fulfilled the organizational patent requirements of the [W3C Community Final Specification Agreement](final/).
 - **Adoption by an Existing Working Group**. If W3C has chartered a Working Group with a scope that encompasses the deliverable of a Community Group, the Working Group [may adopt it without needing to recharter](https://www.w3.org/policies/process/#CharterReview). Working Group charters created to standardize a Community Group Specifications are reviewed by the Membership according to the W3C Process.
 
-See [How to transition work from a Community Group to a Working Group](https://www.w3.org/Guide/process/cg-transition.html) for more information.
+See [How to transition work from a Community Group to a Working Group](https://www.w3.org/guide/process/cg-transition.html) for more information.
 
 ### Parallel Activities between a Community Group and a Working Group
 <a id="parallel"></a>

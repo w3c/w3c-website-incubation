@@ -67,8 +67,8 @@ All people who supported the group receive an email announcing the launch; those
 
 Once a Community Group has been launched, here are good practices for the initial setup:
 
-- Every group must have one or more Chairs. Read [how to choose your Chair(s)](tool/#choose-chair).
-- Review the [Community Group process](../process/) and [contributor agreements](../process/summary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
+- Every group must have one or more Chairs. Read [how to choose your Chair(s)](../tool/#choose-chair).
+- Review the [Community Group process](../process/) and [contributor agreements](../process/iprsummary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
 - Invite people to join the group; read more about [how to join a group](../get-involved/). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
 - Review your group's home page and the [tools available to your group](../tool/) to get work done.
 - @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
@@ -116,18 +116,18 @@ Community Groups may work in languages other than English. However:
 ### Decisions
 
 - A Community Group may adopt operational agreements (recorded, for example, in the form of a charter) that establish the group’s scope of work, decision-making processes, communications preferences, and other operations.
-- Community Groups are not obligated to achieve decisions by consensus, but it is strongly recommended. See our [recommended decision process](../council/wiki/Templates/CG_Charter#Decision_Process), part of our recommended charter template.
+- Community Groups are not obligated to achieve decisions by consensus, but it is strongly recommended. See our [recommended decision process](https://github.com/w3c/cg-charter/blob/gh-pages/CGCharter.md#decision-process), part of our recommended charter template.
 - You can use a WordPress poll to help in the decision-making process.
 
 ### Community management
 
 #### W3C Staff Participation
 
-W3C management does not typically allocate staff to full-time support of individual Community Groups. However, W3C management may do so on occasion according to the [policy for W3C Team support for Community Groups](https://www.w3.org/2016/04/cg-support/).
+W3C staff may choose to join a Community Group, but W3C management does not typically allocate staff to full-time support of individual Community Groups.
 
 #### Managing disruptive participation
 
-In general, W3C participants interact in a constructive fashion. In rare cases of disruptive participation, the Community Group process includes some tools to help keep a group on track. While the Chair does not have the right to ban participants, the [Community Development Lead is so empowered](../agreements/#participation). Discussion among the parties involved should take place before any person is banned. For more information see [general communications policies](../agreements/#general-policies).
+In general, W3C participants interact in a constructive fashion. In rare cases of disruptive participation, the Community Group process includes some tools to help keep a group on track. While the Chair does not have the right to ban participants, the [Community Development Lead is so empowered](../process/#participation). Discussion among the parties involved should take place before any person is banned. For more information see [general communications policies](../process/#general-policies).
 
 See also the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/), which applies to all W3C participants.
 
