@@ -16,13 +16,13 @@ Before you propose a group you should be confident that you will be able to buil
 
 You should also check to see whether there is already a Community Group working on your topic of interest. It may be easier to contribute to a thriving existing community than to build one from scratch.
 
-### Writing a description for the group
+### Group description
 
 To encourage participation, a Community Group description should be short, but include enough information to enable people to understand the purpose of the group and what they will do. We recommend including the following information in the group description:
 
 - The group's mission. For example, the first sentence might begin: "The mission of this group is to ...."
 - Whether the group will publish one or more Specifications. If the group plans to publish Specifications, please include the sentence "This group may publish Specifications." If the group does not plan to publish Specifications (e.g., because it will just be a discussion group), this will make it easier for people to join the group (as there will be no patent licensing commitments). In this case, please include the following sentence in the description: "This group will not publish Specifications."
-- Who should participate, that is desired skills and expertise.
+- Who should participate, with which desired skills and expertise.
 
 In addition:
 
@@ -30,7 +30,9 @@ In addition:
 - Please do not include information about group operations in the description. This can be done after the group has been created in a Community Group charter. We recommend using the [Community Group charter template](https://github.com/w3c/cg-charter/).
 - A description may include limited HTML markup (including headers, paragraphs, lists, and links).
 
-Please also note that the Community Group process describes grounds for rejection of proposed groups, including "when the scope is likely to cause offense or confusion, appears primarily intended for commercial purposes, is frivolous, or is overly broad." One example of a source of confusion is when the description or materials that are intended as input to the proposed group use the word "standard." Please note that **Community Groups do not publish W3C standards**. Instead, a description should refer to "technology" or "specifications" but not standards.
+Please also note that the Community Group process describes [grounds for rejection of a proposed group](../process/#creation). One example of a source of confusion is when the description or materials that are intended as input to the proposed group use the word "standard." Please note that **Community Groups do not publish W3C standards**. Instead, a description should refer to "technology" or "specifications" but not standards.
+
+#### Changing a group description
 
 To change a group's description at any time (even after the launch of the group) [contact W3C staff](../index.md#contact).
 
@@ -40,9 +42,9 @@ Once confident that you can build a community, here are the steps to proposing a
 
 1. [Get a W3C account](https://www.w3.org/account/request/) (if you don’t have one).
 2. Push the [Create a Community Group](/groups/propose_cg/) button. If you are not logged in, you will be prompted to log in.
-3. Enter a name, description, and short name for the group. Please read the instructions on that page, especially about syntax restrictions for short names. 
+3. Enter a name, description, and "short name" for the group. The short name is used, for example, in URLs. Please read the instructions on that page, especially about syntax restrictions for short names. 
 
-If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
+If you are new to the W3C Community, your proposal is evaluated by the W3C staff before being made public. This review typically happens within three business days, but may take longer depending on staff availability. The staff may contact you with suggestions to enhance the description, or to consider engaging with an existing group rather than creating a new one. The W3C staff is responsible for advancing the new group to "Proposed" or rejecting spammy proposals.
 Proposals from existing W3C Community members are announced as "Proposed" without staff review. However, the W3C staff may contact the person who proposed the group to discuss the description.
 All proposed groups are listed on the [proposed groups page](/groups/proposed/) and recent ones are listed on the [Community Group home page](../). The person who proposed the group receives an email notification that the proposal is now available, as well as some information about next steps.
 
@@ -57,13 +59,11 @@ The [list of proposed groups](/groups/proposed/) shows who has expressed support
 
 ### W3C launch of the group
 
-Once five people push the button to show their support for the group, W3C will create the infrastructure and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](/groups/).
+Once five people push the button to show their support for the group, W3C will (typically within two business days) create the baseline group infrastructure (e.g., mailing list) and announce the launch of the group. All launched (and not yet closed) groups appear on the [current groups page](/groups/).
 
 All people who supported the group receive an email announcing the launch; those emails are archived at [public-council@w3.org](https://lists.w3.org/Archives/Public/public-council/). 
 
-**Note**: After support from the fifth person, please expect one business day before the W3C launches the group.
-
-## Set up a Community Group
+## Initial setup of a Community Group
 
 Once a Community Group has been launched, here are good practices for the initial setup:
 
@@ -71,8 +71,8 @@ Once a Community Group has been launched, here are good practices for the initia
 - Review the [Community Group process](../process/) and [contributor agreements](../process/iprsummary/). These govern how people participate, and the copyright and patent licensing commitments that people (or organizations) make upon joining a group.
 - Invite people to join the group; read more about [how to join a group](../get-involved/). When someone joins a group, they receive a welcome email. If you wish to customize the welcome email for your group, see the [onboarding template repo](https://github.com/w3c/onboarding/).
 - Review your group's home page and the [tools available to your group](../tool/) to get work done.
-- @@Your group has a blog (currently WordPress) that you may use to post news. Each group's posts are also disseminated on the Community Group home page.
-- We recommend that you create a charter that explains clearly what the group will do and why people should join it. Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
+- **Note:** Currently each group has a blog (currently WordPress) and posts are disseminated on the Community Group home page and mailing list. As of 2026, W3C is considering deprecating this feature of Community Group baseline infrastructure.
+- We recommend that you create a charter that explains the group's scope of work, decision-making processes, communications preferences, and other operations.  Please consult our [charter template](https://github.com/w3c/cg-charter). You can request review of the draft charter by creating a pull request in the [charter-proposals repository](https://github.com/w3c-cg/charter-proposals). Once adopted by a CG, the CG typically publishes the charter on GitHub. Please [contact W3C Staff](../index.md#contact) to have a link added to the group's home page.
 - The Group Chair(s) are authorized to publish Specifications of the group.
 
 ## Run a Community Group
@@ -115,9 +115,7 @@ Community Groups may work in languages other than English. However:
 
 ### Decisions
 
-- A Community Group may adopt operational agreements (recorded, for example, in the form of a charter) that establish the group’s scope of work, decision-making processes, communications preferences, and other operations.
 - Community Groups are not obligated to achieve decisions by consensus, but it is strongly recommended. See our [recommended decision process](https://github.com/w3c/cg-charter/blob/gh-pages/CGCharter.md#decision-process), part of our recommended charter template.
-- You can use a WordPress poll to help in the decision-making process.
 
 ### Community management
 
@@ -135,12 +133,12 @@ See also the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 
 W3C encourages you to spread the word about the work that you are doing in Community Groups, and to encourage participation.
 
-Please do say:
+Please **do** say:
 
 * This is community-driven work happening in a W3C Community Group.
 * W3C hosts Community Groups.
 
-Please do not suggest this work is related to standardization or is endorsed by W3C. For example, do not say:
+Please **do not** suggest this work is related to standardization or is endorsed by W3C. For example, do not say:
 
 * W3C endorses this group's Specification.
 * The effort of this Community Group is standardization.
@@ -157,7 +155,7 @@ When a Community Group wishes for a Working Group to adopt one of its Specificat
 - **Continuity of participation.** When a Working Group takes up a Community Group Specification, non-Member employees may continue their participation in the Working Group for a limited duration while their employer makes the transition to Membership. The individual’s employer must have fulfilled the organizational patent requirements of the Community Group Agreement.
 - **Adoption by an Existing Working Group.** If W3C has chartered a Working Group with a scope that encompasses the deliverable of a Community Group, the Working Group may adopt it without needing to recharter.
 
-See [How to transition work from a Community Group to a Working Group](https://www.w3.org/guide/process/cg-transition.html) for more information.
+See [How to transition work from a Community Group to a Working Group](https://www.w3.org/guide/process/cg-transition.html) and [Considerations when transferring a CG Specification for Standardization](https://github.com/w3c/cg-program/blob/main/transfer-considerations.md) for more information.
 
 ## Archive a Community Group
 
