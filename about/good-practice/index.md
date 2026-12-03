@@ -176,4 +176,4 @@ When a group is archived, the following happens automatically:
 By default, W3C does nothing to the group's home page (blog), mailing lists, and wiki. However, we recommend:
 
 - Updating the group's home page description to let people know where to turn (e.g., that work has moved to a W3C Working Group, etc.). The group can augment this communication with a blog post as well.
-- Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list.
+- Closing mailing lists that will no longer be used. Please write to sysreq@w3.org to request that a mailing list be closed, which means that content is archived but people can send no new mail to the list. Upon request, W3C can leave open some mailing lists (e.g., if those lists were used prior to adoption by a CG or BG).

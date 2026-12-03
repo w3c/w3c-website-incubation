@@ -26,7 +26,7 @@ To help your community find tools used by the group, Chairs should [contact the 
 - GitHub repos (whether or not managed by W3C)
 - Any additional tools.
 
-It is possible to have more than one tool for a given type (e.g., two repositories).
+A group may use more than one tool for a given type (e.g., two GitHub repositories).
 
 ## Nominating Chairs
 <a id="choose-chair"></a>
@@ -47,6 +47,8 @@ When done with selection, press the "Propose Selected" button at the bottom of t
 
 ## WordPress Blog
 <a id="blog"></a>
+
+**Note**: As of the end of 2026, W3C is investigating ending support for WordPress for Community Groups.
 
 Each group's home page news is managed via a [WordPress](https://wordpress.com) blog. Any group participant may write new entries but only chairs can publish them. Blog posts are automatically posted to the group's public mailing list. In addition, the group may aggregate external feeds (e.g., twitter or identity) into the group's blog stream. This is done via the WordPress dashboard by an administrator (a member of the W3C Team); please contact the Systems Team if you wish to integrate external feeds into your group's news stream.
 
@@ -92,10 +94,6 @@ The lists are intended to be used as follows for a group with the shortname "myg
 ### Requests for additional mailing lists
 
 If a group wishes to use additional mailing lists (e.g., one for a task force), please send a request to sysreq@w3.org.
-
-### List maintenance after group closure
-
-By default, W3C automatically deactivates CG/BG mailing lists when a group closes. Upon request, W3C can leave open some mailing lists (e.g., if those lists were used prior to adoption by a CG or BG).
 
 ## GitHub
 <a id="github"></a>
@@ -144,3 +142,6 @@ We have some IRC bots that are useful for groups; follow links for documentation
 - [Quick start guide](https://w3c.github.io/scribe2/scribedoc.html) for setting up tools for managing an agenda, generating minutes, and updating issues lists.
 - [Scribe 101](https://www.w3.org/2008/04/scribe.html): Taking meeting minutes using W3C IRC tools.
 
+## Impact of archiving a group on its tools
+
+See the [impact of archiving a Community Group](../good-practice/#impact-of-archiving-a-group).
