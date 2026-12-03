@@ -28,13 +28,14 @@ See also [how to propose and run a Community Group](../good-practice/) and [cont
 
 ## Get a W3C user account
 
-Some of these activities (such as joining or proposing a group) require you to have a W3C account. There is no cost for a W3C account.
+Some of these activities (such as joining or proposing a group) require you to have a W3C account. There is no cost for a W3C account. A W3C account involves:
 
-- [Request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one). A W3C account involves:
-  - A username and password (see [how to log in](#logging-in)).
-  - One or more email addresses (which are for communication, not logging in)
-  - An affiliation (e.g., your employer, university, or no affiliation if not employed). You are required to accurately describe your affiliation. If you have questions about how to represent your affiliation, [contact the W3C staff](../index.md#contact).
-  - Optionally [update your photo](https://www.w3.org/users/myprofile/).
+- A username and password (see [how to log in](#logging-in)).
+- One or more email addresses (which are for communication, not logging in)
+- An affiliation (e.g., your employer, university, or no affiliation if not employed). You are required to accurately describe your affiliation. If you have questions about how to represent your affiliation, [contact the W3C staff](../index.md#contact).
+- Optionally [update your photo](https://www.w3.org/users/myprofile/).
+ 
+ [Request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one). 
 
 ### Logging in to w3.org
 <a id="logging-in"></a>
