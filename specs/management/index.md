@@ -11,9 +11,9 @@ Many (but not all) Community Groups publish Specifications. This document provid
 
 ### Input to a Community Group
 
-A Specification is considered to be **input to a Community Group** until the Community Group has made a decision to adopt it as a **Community Group Specification**.
+A Specification is **not** a Community Group Specification until the group has made a **decision to adopt it** as a Community Group Specification.
 
-### Adoption by a Community Group
+### Decision to adopt a Specification
 
 A Chair puts a question to the Community Group whether to take up a specification as a Community Group deliverable.
 

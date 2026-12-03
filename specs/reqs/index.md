@@ -12,11 +12,11 @@ Learn more about the [communication of Community Group specification status](../
 A W3C-provided validation tool defines the authoritative source of
 format requirements for Community Group specifications.
 
-W3C will only publish (register) a Community Group Specification that:
+W3C will only publish (register) a Community Group Specification that satisfies all of the following:
 
-* Is an HTML document, and
-* Passes the validator at the time of registration, and
-* Satisfies the additional requirements listed below.
+* It is an HTML document (possibly with included images, etc.)
+* It passes the validator at the time of registration
+* It satisfies the additional requirements listed below
 
 ### Authoring tools 
 
@@ -43,7 +43,7 @@ validator.
 
 * A Specification must not cause confusion about its status, in particular with respect to deliverables published by Working Groups or Interest Groups. For example, Specifications must not suggest that they are standards or on the standards-track.
 * To avoid confusion about standardization status, a Community Group Specification must not use a [W3C organization logo](https://www.w3.org/policies/logos/#org-logos) or any logo that could create confusion about the status of the work.
-* Specification title must not include the name W3C.
+* The specification title must not include the name W3C.
 
 ### Copyright statement
 
@@ -61,6 +61,6 @@ property coverage for a Specification.
 ### Requirements specific to snapshots
 
 * A version of the Specification must be available in English.
-* Snapshots must be published on the W3C web site (which is achieved via W3C tooling).
+* Snapshots must be published on the W3C web site (which is achieved via [W3C tooling](https://github.com/w3c/cg-reports/)).
 * The content of the snapshot at that URL must not change other than for minor editorial changes.
 
