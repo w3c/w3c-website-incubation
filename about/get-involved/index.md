@@ -30,18 +30,23 @@ See also [how to propose and run a Community Group](../good-practice/) and [cont
 
 Some of these activities (such as joining or proposing a group) require you to have a W3C account. There is no cost for a W3C account.
 
-- [Request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one). 
-- Optionally [update your photo](https://www.w3.org/users/myprofile/).
-- Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating. 
+- [Request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one). A W3C account involves:
+  - A username and password (see [how to log in](#logging-in)).
+  - One or more email addresses (which are for communication, not logging in)
+  - An affiliation (e.g., your employer, university, or no affiliation if not employed).
+  - Optionally [update your photo](https://www.w3.org/users/myprofile/).
+
+Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating. 
 
 ### Logging in to w3.org
+<a id="logging-in"></a>
 
 Please log in to w3.org site with **your W3C username**, not your email address.
 
 Notes: 
 
 - On w3.org, W3C uses a mix of HTTP Basic Authentication and a web form based login system. **There is no log out procedure for HTTP-based authentication**.
-- Community Groups also use some tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have log in and log out procedures. The username and passwords are the same as for w3.org.
+- Community Groups also use some W3C-provided tools (blogs, wikis) that have their own login processes that are based on cookies. These tools have their own log in and log out procedures which are distinct from the W3C Web site procedures. However, they do use your the username and password from your W3C account.
 - If you encounter an issue logging into a Community Group's WordPress site, please [contact W3C staff](../index.md#contact). W3C may need to  update your email address in your WordPress account.
 
 ## Familiarize yourself with Community Group policies
@@ -49,7 +54,7 @@ Notes:
 
 If you plan to participate in a Community Group you should familiarize yourself with policies that govern participation:
 
-- [W3C Community Group Process](../process/), which covers how groups are created and specifications managed.
+- [W3C Community Group Process](../process/), which covers some aspects of participation as well as how groups are created and specifications managed.
 - [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 - [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/)
 
@@ -59,14 +64,14 @@ Joining a Community Group that publishes Specifications involves an Intellectual
 
 - [Overall summary of Community Group IPR policies](../process/iprsummary/)
 - [Contributor License Agreement (CLA)](../process/cla/), which everyone signs upon joining a Community Group. The [CLA Deed](../process/cla-deed/) summarizes this policy.
-- [Final Specification Agreement (FSA)](../process/final/), an optional agreement that is sometimes used to solidify patent commitments around a Community Group Specification. The [FSA Deed](../process/fsa-deed/) summarizes this policy.
+- [Final Specification Agreement (FSA)](../process/final/), an optional agreement that can be used to solidify patent commitments around a Community Group Specification. The [FSA Deed](../process/fsa-deed/) summarizes this policy.
 
 ## Join a Community Group
 
 - Visit the [list of Community Groups](/groups/) and choose a group to join.
-- That group's home page has a "Join" button. If you are not logged in, you will be prompted to log into your W3C account. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
+- That group's home page has a "Join" button. If you are not already logged in to your W3C account, you will be prompted to do so. If you already have an account but we don’t know your affiliation (e.g., your employer) we will prompt you to update your account.
 
-### What is your affiliation?
+### How account affiliation affects your commitments on joining a group
 
 What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../process/cla/). Below we describe the join process for different affiliations.
 
