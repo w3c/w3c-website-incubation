@@ -10,18 +10,18 @@ W3C supports the community working together on web technology specifications thr
 
 <strong>Community Group specifications represent community-driven incubation. They are not W3C standards and are not endorsed by W3C.</strong>
 
-When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization.
+When Community Group specifications gain traction, they may advance to standardization, either at W3C or another organization. See the [detailed comparison of W3C's standardization and incubation programs](compare/index.md).
+
 
 ## Summary of Community Group Features
 
 * **Open to all**. Anyone may participate without fee. W3C Membership is not required. Communications are public. [Get involved in a Community Group](get-involved/).
 * **Quick to start**. No charter is required; just a short scope statement and a minimum number of supporters. [Propose a Community Group](good-practice/#propose-a-community-group).
-* **Self-organized**. Community Groups organize their own governance, atop a smll number of lightweight CG policies (e.g., for IPR) and shared W3C policies (e.g., Code of Conduct). [Run a Community Group](good-practice/#run-a-community-group).
+* **Self-organized**. Community Groups organize their own governance, atop a small number of lightweight CG policies (e.g., for IPR) and shared W3C policies (e.g., Code of Conduct). [Run a Community Group](good-practice/#run-a-community-group).
 * **Without time limit**. Communities may continue to work as long as they are functioning well; there is no chartered end date.
-* **IPR balanced**. Community Groups may develop Specifications but are not required to do so. For those that do, the Community Group IPR policies — intellectual property related to patents and copyrights — are designed to make it easy for IPR holders to join a group, to provide implementers with some IPR protection during development of a Specification, to create a snapshot Specification that benefits from Royalty-Free licensing commitments, and to license contributions under a permissive copyright. See the [summary of Community Group IPR policies](process/iprsummary/).
-* **Tuned for transition to standardization**. Community Group policies and culture are designed to facilitate transition to standardization when Community Group Specifications gain traction.
+* **IPR balanced**. Community Groups may develop Specifications but are not required to do so. For those that do, the [Community Group IPR policies](https://incubation.w3.org/about/process/iprsummary/) are lightweight. See the [summary of Community Group IPR policies](process/iprsummary/) and 
+* **Tuned for transition to standardization**. Community Group policies and culture are designed to facilitate transition to standardization when Community Group Specifications gain traction. See [Considerations when transferring a CG Specification for Standardization](https://github.com/w3c/cg-program/blob/main/transfer-considerations.md)
 
-See also the [comparison of standardization and incubation programs](compare/index.md).
 
 ## Incubation program management
 
