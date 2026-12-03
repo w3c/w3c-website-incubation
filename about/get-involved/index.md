@@ -33,10 +33,8 @@ Some of these activities (such as joining or proposing a group) require you to h
 - [Request a W3C account](https://www.w3.org/account/request/) (if you don’t already have one). A W3C account involves:
   - A username and password (see [how to log in](#logging-in)).
   - One or more email addresses (which are for communication, not logging in)
-  - An affiliation (e.g., your employer, university, or no affiliation if not employed).
+  - An affiliation (e.g., your employer, university, or no affiliation if not employed). You are required to accurately describe your affiliation. If you have questions about how to represent your affiliation, [contact the W3C staff](../index.md#contact).
   - Optionally [update your photo](https://www.w3.org/users/myprofile/).
-
-Your [user account](https://www.w3.org/users/myprofile/) includes the list of all W3C groups in which you are participating. 
 
 ### Logging in to w3.org
 <a id="logging-in"></a>
@@ -76,15 +74,15 @@ Joining a Community Group that publishes Specifications involves an Intellectual
 What you see after pushing the Join button depends on the affiliation you have declared in your user account. This is because joining a group involves agreeing to the [W3C Community Contributor License Agreement (CLA)](../process/cla/). Below we describe the join process for different affiliations.
 
 
-#### If you work for a W3C Member
+#### If your affiliation is with a W3C Member
 <a id="member-participation"></a>
 
-W3C Membership is not required to participate in a Community Group. If you do work for a [W3C Member](https://www.w3.org/membership/list/):
+W3C Membership is not required to participate in a Community Group. If you do work for a [W3C Member](https://www.w3.org/membership/list/) (as expressed via your account affiliation):
 
-- If you are a Member Advisory Committee Representative, you may join a [current group](/groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
-- If you are otherwise an employee of a W3C Member, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](/groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
+- If you are the Advisory Committee Representative for the that Member, you may join a [current group](/groups/) immediately on behalf of your organization. After joining, you may nominate others from your organization to participate in the group.
+- Otherwise, you may push a button that sends a request to your Advisory Committee Representative to join a [current group](/groups/) on behalf of your organization. You do not join the group directly yourself. You will be informed if your Advisory Committee Representative accepts (or declines) to join the group.
 
-#### If you work for a non-Member organization
+#### If your affiliation is with a non-Member organization
 
 While W3C has a preference for organizational, rather than individual patent and copyright commitments, people may request to participate without representing their organization’s legal interests. 
 
@@ -93,7 +91,7 @@ While W3C has a preference for organizational, rather than individual patent and
 
 If your organization wishes to become a Member, please see [information about W3C Membership](https://www.w3.org/membership/).
 
-#### No Affiliation
+#### If your account declares no affiliation
 
 - If you have no affiliation with any organization, you may join immediately as an individual.
 
@@ -102,8 +100,8 @@ If your organization wishes to become a Member, please see [information about W3
 
 Once you have joined a group:
 
-- You are listed as a group participant.
-- You are automatically subscribed to the group’s mailing list(s). The way our lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side. 
+- Your [user account](https://www.w3.org/users/myprofile/) and the list of participants for the group both list you as a participant.
+- You are automatically subscribed to the group’s mailing list(s). The way W3C's lists are currently configured for these groups, you cannot unsubscribe from the list. However, if you leave the group, you are automatically unsubscribed. To leave a group, visit the group’s home page; there is a “leave” button on the right side. 
 - You are subscribed to the group's calendar(s). Group meetings will show up in [your W3C calendar](https://www.w3.org/users/myprofile/calendar/).
 
 ## FAQ regarding participation
@@ -113,10 +111,10 @@ Once you have joined a group:
 If you are participating in a group and are affiliated with an organization that becomes a W3C Member:
 
 - W3C updates your account to record your affiliation with a W3C Member.
-- This automatically ends your participation in the Community Group. We do this because changes in employment change representation under the Contributor Agreement (CLA).
+- This automatically ends your participation in the Community Group. We do this because the organization you now represent may need to make an organizational licensing commitment under the Contributor Agreement (CLA).
 - Your (now Member) organization is encouraged to rejoin the group. For W3C Members, the Advisory Committee Representative is the only person authorized to join a Community Group. After joining, the Advisory Committee Representative nominates you as a participant.
 
-**Note:** Some of these actions happen automatically, others manually. W3C expects to streamline the process of organization transitions and their impact on participants.
+**Note:** Some of these actions happen automatically, others manually. 
 
 ### Can I participate pseudonymously?
 <a id="pseudonymous-participation"></a>
