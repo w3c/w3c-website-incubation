@@ -4,21 +4,21 @@ W3C Community Groups are designed to make it easy to discuss new ideas
 for web technology and to create Specifications for those
 technologies.
 
-Community Groups work in public, so you do not need to join the group
-if you only intend to follow the group’s work or engage in discussions
-without making material contributions. These activities do not require
-you to join a Community Group:
+## Deciding whether to join a group
 
-* Implementing a Community Group Specification (e.g., in a browser)
-* Adopting a Community Group Specification (e.g., in a web site)
-* Providing feedback to the group about a Specification
+You **do not** need to join a Community Group to:
 
-You will need to join a Community Group for these activities:
+* Follow the group's activities (because groups work in public)
+* Provide feedback to the group about a Specification
+* Implement a Community Group Specification (e.g., in a browser)
+* Adopt a Community Group Specification (e.g., in a web site)
 
-* Contributing to a Community Group Specification
-* Chairing a group to help participants achieve their goals
+You **do** need to join a Community Group to do the following:
 
-This document describes participation in a W3C Community Group:
+* Contribute to a Community Group Specification
+* Chair a group to help participants achieve their goals
+
+When you decide to join a group, you will need to:
 
 * [Get a W3C user agent](#get-a-w3c-user-account)
 * [Familiarize yourself with Community Group policies](#policies)
