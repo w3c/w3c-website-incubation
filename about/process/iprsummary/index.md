@@ -1,3 +1,7 @@
+---
+toc: true
+---
+
 # Patent and copyright summary
 
 This is a summary of the [W3C Community Contributor License Agreement (CLA)](../../process/cla/) and [W3C Community Final Specification Agreement](../../process/final/). The sole purpose of this document is to provide a helpful summary of the policies. It has no legal standing. For authoritative information, please refer to the policies themselves.
