@@ -1,11 +1,10 @@
+---
+toc: true
+---
+
 # Management of Community Group Specifications
 
-Many (but not all) Community Groups publish Specifications. This document provides information about specification:
-
-* [Contributions](#contributions)
-* [Publication](#publication)
-* [Guidance for editors](#guidance-for-editors) and [CG specification requirements](../reqs/)
-* [IPR topics](#ipr)
+Many (but not all) Community Groups publish Specifications. This page covers key topics related to contributions, publication, and intellectual property.
 
 ## Contributions
 
