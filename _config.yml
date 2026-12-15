@@ -17,4 +17,4 @@ optional_front_matter:
 readme_index:
   remove_originals: true
 toc:
-  max_level: 3 # edit the level depending on your needs
+  max_level: 2 # edit the level depending on your needs
