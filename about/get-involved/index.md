@@ -1,3 +1,7 @@
+---
+toc: true
+---
+
 # Get involved in Community Groups
 
 W3C Community Groups are designed to make it easy to discuss new ideas
