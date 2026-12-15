@@ -61,11 +61,11 @@ For more information about the W3C Patent Policy, see:
 - [W3C Patent Policy FAQ](https://www.w3.org/2003/12/22-pp-faq.html)
 - [Business Benefits of the W3C Patent Policy](https://www.w3.org/2004/03/pp-points-20040210.html)
 
-# Group governance
+## Group governance
 
 Community Groups have a lighter-weight process so that groups can iterate quickly over new ideas and “fork” if necessary (since it is easy to create a new CG). On the other hand, Working Groups offer more protections to participants and others in the ecosystem, which provides more incentives for participants to work together to reach consensus decisions, and provides confidence to regulators that all participants are afforded due process. For baseline protections in both types of groups, all participation is grounded in the [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) and [W3C Antitrust and Competition Policy](https://www.w3.org/policies/antitrust-2024/). 
 
-## Participation
+### Participation
 
 The criteria for participation vary by group type. 
 
@@ -75,7 +75,7 @@ The criteria for participation vary by group type.
 | **Individual participation** | By invitation, see the [W3C Invited Expert policy](https://www.w3.org/policies/process/#invited-expert-wg). | Anyone, without fee. Individuals join groups on their own behalf if the “affiliation” in their W3C account is “none.” |
 | **W3C Staff participation** | Staff Contacts fulfill [defined roles](https://www.w3.org/guide/teamcontact/role.html). | There are no formal Staff Contacts, but W3C staff may participate. |
 
-## Group creation and chairing
+### Group creation and chairing
 
 For a technology to become part of W3C’s roadmap for the web, W3C has a number of requirements for charter development, review and support by the Membership (in particular of the scope of work), and chair selection. For incubation, it is much easier to start a new group because the W3C community as a whole has not yet invested in the future of that group.
 
@@ -88,7 +88,7 @@ For a technology to become part of W3C’s roadmap for the web, W3C has a number
 
 **Note:** W3C publicly announces the creation of all groups (on the mailing list [public-new-work@w3.org](https://lists.w3.org/Archives/Public/public-new-work/)).
 
-## Group charters
+### Group charters
 
 A charter defines a group’s scope, deliverables, and some aspects of its operations. All proposed Working Group charters are reviewed by the Membership prior to group creation. Community Groups are not required to have charters but it is considered good practice. CG charters are not reviewed by the Membership, indeed frequently a CG charter is created by the participants after the launch of the group.
 
@@ -99,7 +99,7 @@ A charter defines a group’s scope, deliverables, and some aspects of its opera
 
 **Note**: Both Working Group and Community Group technical proceedings and deliverables are required to be publicly available.
 
-## Group decisions
+### Group decisions
 
 All Working Groups follow the same decision processes defined in the W3C Process Document, designed to provide fairness, due process, and assurances to participants and external stakeholders. Community Groups have more discretion to define their own decision processes. It is by design (to enable fast innovation) that Community Groups provide fewer protections than Working Groups.
 
