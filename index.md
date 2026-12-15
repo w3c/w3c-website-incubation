@@ -6,7 +6,7 @@ This site is in development and expected to be fully deployed by the end of Q1 2
 
 ## Feedback welcome on initial content
 
-There is a common set of navigation menus at the top of each page of the site. Som of the links in those menus refer to (static) pages for which draft content is already available. If you would like to suggest improvements to those pages, please do so via pull requests on the source files for those pages on GitHub:
+There is a common set of navigation menus at the top of each page of the site. Some of the links in those menus refer to (static) pages for which draft content is already available. If you would like to suggest improvements to those pages, please do so via pull requests on the source files for those pages on GitHub:
 
 * [About the incubation program](about/index.md)
    * [Comparison of incubation and standardization programs](https://github.com/w3c/w3c-website-incubation/tree/main/about/compare/index.md)
