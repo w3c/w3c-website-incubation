@@ -18,7 +18,7 @@ There is a common set of navigation menus at the top of each page of the site. S
 
 ## Many pages are not yet available
 
-Dynamic pages (e.g., lists of groups, specifications, etc.) are not yet available. You'll see an [error message](about/temp-404.md) when you land on one of those pages.
+Dynamic pages (e.g., lists of groups, specifications, etc.) are not yet available. You'll see an [error message](about/temp-404) when you land on one of those pages.
 
 
 ## Questions
