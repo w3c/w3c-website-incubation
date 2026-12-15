@@ -1,12 +1,10 @@
+---
+toc: true
+---
+
 # Group lifecycle good practices
 
 Although each group is different, there are generally accepted practices to help ensure the success of your group.
-
-* [Propose a group](#propose-a-community-group)
-* [Set up a group](#set-up-a-community-group) and its [tooling](../tool/)
-* [Run a group](#run-a-community-group)
-* [Transition to standardization](#transition-to-standardization)
-* [Archive a Community Group](#archive-a-community-group)
 
 ## Propose a Community Group
 
