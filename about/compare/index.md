@@ -1,3 +1,7 @@
+---
+toc: true
+---
+
 # Comparison of standardization and incubation programs
 
 The tables below compare:
@@ -36,7 +40,7 @@ For Community Groups, W3C does not make these commitments. In some cases, Commun
 
 **Notes**:
 
-* A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. See below for information on Recommendation Track deprecation labels.
+* A Candidate Recommendation Snapshot that has been revised but does not yet fulfill the requirements for that status is called a Candidate Recommendation Draft. 
 * W3C is an [ISO/JTC1 PAS Submitter](https://www.w3.org/2010/04/pasfaq.html) and only submits W3C Recommendations (not Community Group Specifications) to ISO.
 
 ## Intellectual property and specifications
@@ -105,11 +109,3 @@ All Working Groups follow the same decision processes defined in the W3C Process
 | **Formal objection handling** | [Defined in W3C Process](https://www.w3.org/policies/process/#addressing-fo); all Formal Objections must be given due consideration. | Determined by CG; not required. |
 | **Decision appeal path** | [Defined in W3C Process](https://www.w3.org/policies/process/#ACAppeal) | None (The W3C staff is working on a [revision to the CG Process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md) to include an appeal path for non-technical decisions.) |
 | **Requirement to address all feedback of non-participants** | Yes | No |
-
-## Recommendation Track deprecation labels
-
-When Recommendations no longer serve their intended purpose, W3C may un-Recommend them down in different ways:
-
-* A Superseded Recommendation has been replaced by a newer version that W3C prefers.  
-* An Obsolete Recommendation is one that lacks sufficient market relevance.  
-* When W3C no longer endorses a specification and believes there is no reasonable prospect of it being restored, it rescinds the specification. This can be a Rescinded Recommendation or a Rescinded Candidate Recommendation.
