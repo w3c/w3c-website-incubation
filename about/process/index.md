@@ -1,3 +1,7 @@
+---
+toc: true
+---
+
 # Community Group Process
 
 This document defines the <a id="cgroups">W3C Community Group Process</a>. 
