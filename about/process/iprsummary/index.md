@@ -61,6 +61,28 @@ The CLA and FSA were designed in several ways to make it easy for work to transi
 - **Commitment Extends to Standards Track.** To ensure licensing continuity as a work progresses from a Community Group to the W3C standards track, participant commitments carry over when a Specification is moved to the W3C Recommendation Track. However, licensors may **exclude** their patent claims from the Royalty-Free commitment as part of the usual W3C Patent Policy (and without having to join a Working Group to do so). This means that commitments continue through the standards process by default, but that license holders have the right to alter their commitments through a well-defined process.
 - **Shared Definition of Essential Claims.** The CLA, FSA, and the [W3C Patent Policy](/policies/patent-policy/) share the definition of Essential Claims, simplifying the relationship between the policies. One implication is that when a Specification moves to the Recommendation Track, licensing commitments do not grow beyond what they were for the original Community Group Specification.
 
+### IPR FAQ
+
+#### Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?
+
+No. However, you may, at your option, grant a non-assert in addition to the license provisions of the agreements (see “Optional, Additional Patent Grant.”). 
+
+#### Can I publish my contributions to a Community Group Specification under a different license?
+
+W3C does not restrict authors’ reuse of their contributions to Community Group Specifications.
+
+#### Can I publish code snippets that are part of a Specification under a different license?
+
+Yes, outside the Specification.
+
+#### Can I publish other people’s contributions to a Community Group Specification under a different license?
+
+Yes, under the copyright terms of the CLA. Note, however, that patent commitments extend only to implementations of the Community Group Specification or any W3C Recommendation including that work; please see the Community Group policies for more detail.
+
+#### Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?
+
+No.
+
 ## Additional Resources
 <a id="seealso"></a>
 

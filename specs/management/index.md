@@ -72,7 +72,7 @@ Please [contact W3C staff](../../about/index.md#contact) with questions.
 
 For background about IPR plicies related to specifications see:
 
-- [Community Group IPR policies](../../about/get-involved/index.md#intellectual-property-policies) for participants
+- [Patent and copyright summary](../../about/process/iprsummary/index.md)
 - [W3C IPR policy comparison](../../about/compare/index.md#intellectual-property-and-specifications) between Working Groups and Community Groups
 
 ### Final Specification Commitments
@@ -80,25 +80,3 @@ For background about IPR plicies related to specifications see:
 Publication of a snapshot Specification triggers a call for "Final Specification Commitments" under the [Final Specification Agreement (FSA)](../../about/process/final/). The announcement includes instructions for how participants can make a commitment. It is **optional** for participants to make a Final Specification Commitment. 
 
 Note that when participants choose not to make a Final Specification Commitment, this can raise questions about whether the Participant holds Essential Claims on text not covered by the CLA. To reduce community doubt, these Participants may choose (but are not required) to disclose relevant information about any Essential Claims.
-
-### IPR FAQ
-
-#### Can I grant claims under a non-assert instead of the license defined in the CLA and Final Specification Agreements?
-
-No. However, you may, at your option, grant a non-assert in addition to the license provisions of the agreements (see “Optional, Additional Patent Grant.”). 
-
-#### Can I publish my contributions to a Community Group Specification under a different license?
-
-W3C does not restrict authors’ reuse of their contributions to Community Group Specifications.
-
-#### Can I publish code snippets that are part of a Specification under a different license?
-
-Yes, outside the Specification.
-
-#### Can I publish other people’s contributions to a Community Group Specification under a different license?
-
-Yes, under the copyright terms of the CLA. Note, however, that patent commitments extend only to implementations of the Community Group Specification or any W3C Recommendation including that work; please see the Community Group policies for more detail.
-
-#### Can I make it a condition of joining a Community Group or publishing a Specification that people must agree to licensing terms beyond the CLA/FSA?
-
-No.
