@@ -1,3 +1,7 @@
+---
+toc: true
+---
+
 # Community Group tools and infrastructure
 
 W3C makes available a certain number of tools for Community Groups. Community Groups are not obligated to use these tools, for instance, if participants have infrastructure they prefer on another site. However, there are requirements of the process for these groups to archive exchanges.
