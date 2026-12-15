@@ -1,8 +1,10 @@
 # W3C Incubation Program - In development
 
-This is the **future** site of W3C's incubation program. Learn more [about the W3C Incubation Program](about/).
+This is the **future** site of W3C's incubation program. Learn more [about the W3C Incubation Program](about/). 
 
 This site is in development and expected to be fully deployed by the end of Q1 2027. 
+
+By mid-2027 we anticipate that Community Groups will be able to publish both living specifications and snapshots on this site using updated designs (see [demos](https://github.com/w3c/cg-spec-assets/tree/main/demo)).
 
 ## Feedback welcome on initial content
 
