@@ -102,7 +102,7 @@ Here is an example of an entry in `specs.json`:
 
 See [`metadata.md` documentation](https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md) for more information.
 
-## When migrating existing living specification
+## When migrating an existing living specification
 
 ### Change profile
 
@@ -269,7 +269,7 @@ document.documentElement.dataset.cgMetadata // "fresh"
 `static` means no script ran, `stale` that the fetch failed, and
 `unknown-type` that the `cg-spec-type` meta is missing.
 
-## Publishing a snapshot
+## When migrating a snapshot
 
 A snapshot is a separate build of the same source with the status set to
 `CG-SNAPSHOT`, not a replacement for the living document. Its header box
