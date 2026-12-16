@@ -14,8 +14,8 @@ community:
 
 Each tool offers two profiles for the 2026 Community Group specification designs.
 
-* `CG-LIVING` for [living specifications](../about/#living]. 
-* `CG-SNAPSHOT` for [snapshot specifications](../about/#snapshot]. 
+* `CG-LIVING` for [living specifications](../about/#living). 
+* `CG-SNAPSHOT` for [snapshot specifications](../about/#snapshot). 
 
 This document assumes familiarity with ReSpec and Bikeshed and is not a complete guide to using them. 
 
