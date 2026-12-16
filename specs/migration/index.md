@@ -2,7 +2,7 @@
 toc: true
 ---
 
-# How to use respec and bikeshed profiles for Community Group specifications
+# How to use ReSpec and Bikeshed for Community Group specifications
 
 To facilitate the creation of specifications and make it easier to
 satisfy [CG specification requirements](../reqs/), we strongly
@@ -37,7 +37,7 @@ Both profiles provide information at the top of the specification:
 In addition, the `CG-LIVING` profile adds dynamic information that is updated each time the specification is loaded:
 
 * A technology progress bar at the top of the specification.
-* Some usage guidance to the top of the specifiation and extended usage guidance at the bottom of the specification.
+* Some usage guidance to the top of the specification and extended usage guidance at the bottom of the specification.
 * Information about how to get involved in the group at the bottom of the specification.
 * There are links to the information added to the bottom of the specification from both the top metadata and the table of contents.
 
@@ -76,11 +76,11 @@ Each specification has a "shortname" that W3C uses to uniquely identify the spec
 
 For each specification, the metadata that powers the dynamic information in the specification is collected by the [Community Group specification metadata tool](https://github.com/w3c/cg-spec-metadata/) and stored in a file named `shortname.json` in [a GitHub directory for specifications](https://github.com/w3c/cg-spec-metadata/tree/main/specs).
 
-If a specification uses the profiles but there is no corresponding `shortname.json` file in the metadata repo, regions of the document that would ordinarily display dynamic information instead say "Not available" and the document advertises a statis that it cannot show.
+If a specification uses the profiles but there is no corresponding `shortname.json` file in the metadata repo, regions of the document that would ordinarily display dynamic information instead say "Not available" and the document advertises a status that it cannot show.
 
 #### How to create a metadata file for a specification
 
-For dynamic information to appear in your specification, the specifiation first needs to be added to [`specs.json`](https://github.com/w3c/cg-spec-metadata/blob/main/specs.json) in [`w3c/cg-spec-metadata`](https://github.com/w3c/cg-spec-metadata/). 
+For dynamic information to appear in your specification, the specification first needs to be added to [`specs.json`](https://github.com/w3c/cg-spec-metadata/blob/main/specs.json) in [`w3c/cg-spec-metadata`](https://github.com/w3c/cg-spec-metadata/). 
 
 For this, open a pull request on [`specs.json`](https://github.com/w3c/cg-spec-metadata/blob/main/specs.json) that adds an entry for your specification. Each entry includes:
 
@@ -361,5 +361,5 @@ is not registered in `cg-spec-metadata`, or does not match browser-specs. See
 [Registering for status metadata](#both-generators-register-for-status-metadata).
 
 **`data-cg-metadata="stale"`** — the endpoint was unreachable or returned a
-projection format the script does not recognise. The regions say so rather than
+projection format the script does not recognize. The regions say so rather than
 showing nothing.
