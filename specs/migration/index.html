@@ -52,7 +52,7 @@
         })();
     </script>
 
-    <title>Migrating a CG specification to living specification or snapshot</title>
+    <title>How to use respec and bikeshed profiles for Community Group specifications</title>
 
     
 
@@ -200,7 +200,7 @@
                     
                     
                     
-                    <li><a href="/specs/migration/"  aria-current="page">Migrating a CG specification to living specification or snapshot</a></li>
+                    <li><a href="/specs/migration/"  aria-current="page">How to use respec and bikeshed profiles for Community Group specifications</a></li>
                 
             </ol>
         </div>
@@ -210,46 +210,74 @@
    
    <main id="main">
        <div class="content">
-           <article><h1>Migrating a CG specification to living specification or snapshot</h1>
+           <article><h1>How to use respec and bikeshed profiles for Community Group specifications</h1>
                
-               <p>This guide covers moving an existing Community Group specification to
-<code class="language-plaintext highlighter-rouge">CG-LIVING</code>, the <a href="../about/#living-specifications-and-snapshots">living specification status</a>.</p>
-
-<p>Both generators are covered:</p>
+               <nav class="toc" aria-labelledby="toc-label">
+                   <h2 id="toc-label">Page contents</h2>
+                   <ul id="toc" class="section-nav">
+<li class="toc-entry toc-h2"><a href="#for-all-editors">For all editors</a></li>
+<li class="toc-entry toc-h2"><a href="#when-migrating-existing-living-specification">When migrating existing living specification</a></li>
+<li class="toc-entry toc-h2"><a href="#publishing-a-snapshot">Publishing a snapshot</a></li>
+<li class="toc-entry toc-h2"><a href="#references">References</a></li>
+<li class="toc-entry toc-h2"><a href="#troubleshooting">Troubleshooting</a></li>
+</ul>
+               </nav>
+               
+               <p>To facilitate the creation of specifications and make it easier to
+satisfy <a href="../reqs/">CG specification requirements</a>, we strongly
+recommend the use of authoring tools commonly used by the W3C
+community:</p>
 
 <ul>
-  <li><a href="#migrating-a-bikeshed-document">Migrating a Bikeshed document</a></li>
-  <li><a href="#migrating-a-respec-document">Migrating a ReSpec document</a></li>
+  <li><a href="https://respec.org/docs/">ReSpec</a></li>
+  <li><a href="https://speced.github.io/bikeshed/">Bikeshed</a></li>
 </ul>
 
-<p><code class="language-plaintext highlighter-rouge">CG-SNAPSHOT</code>, the archival sibling status, is covered in
-<a href="#publishing-a-snapshot">Publishing a snapshot</a>.</p>
+<p>Each tool offers two profiles for the 2026 Community Group specification designs.</p>
 
-<hr />
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">CG-LIVING</code> for [living specifications](../about/#living].</li>
+  <li><code class="language-plaintext highlighter-rouge">CG-SNAPSHOT</code> for [snapshot specifications](../about/#snapshot].</li>
+</ul>
 
-<h2 id="what-changes">What changes</h2>
+<p>This document assumes familiarity with ReSpec and Bikeshed and is not a complete guide to using them.</p>
 
-<p><code class="language-plaintext highlighter-rouge">CG-DRAFT</code> renders a W3C TR-style header and a Status of This Document section
-carrying the Community Group boilerplate. <code class="language-plaintext highlighter-rouge">CG-LIVING</code> replaces the identity,
-maturity, copyright and the editors move into a header box at the top of the
-document, the standardization status is drawn at page load from collected metadata
-rather than written into the source, and a “Get involved” and “Usage guidance” pair
-is appended at the foot.</p>
+<h2 id="for-all-editors">For all editors</h2>
 
-<p>Nothing in the body of the specification changes.</p>
+<h3 id="what-the-profiles-do">What the profiles do</h3>
 
-<hr />
+<p>The profiles primarily implement styles for Community Group specifications to communicate their status and to distinguish them from the deliverables of other types of W3C Groups.</p>
 
-<h2 id="both-generators-the-maturity-stage">Both generators: the maturity stage</h2>
+<p>Both profiles provide information at the top of the specification:</p>
 
-<p>Maturity is a separate axis from status: either redesign status can be at any
-of the three
-<a href="../about/#living-specifications-and-snapshots">maturity stages</a>.</p>
+<ul>
+  <li>Specification identity (title, URLs, etc.)</li>
+  <li>Group identity</li>
+  <li>Publication date</li>
+  <li>Activity signals</li>
+  <li>Copyright</li>
+  <li>Editors</li>
+</ul>
+
+<p>In addition, the <code class="language-plaintext highlighter-rouge">CG-LIVING</code> profile adds dynamic information that is updated each time the specification is loaded:</p>
+
+<ul>
+  <li>A technology progress bar at the top of the specification.</li>
+  <li>Some usage guidance to the top of the specifiation and extended usage guidance at the bottom of the specification.</li>
+  <li>Information about how to get involved in the group at the bottom of the specification.</li>
+  <li>There are links to the information added to the bottom of the specification from both the top metadata and the table of contents.</li>
+</ul>
+
+<p>The profiles do not otherwise modify the actual content of the specification.</p>
+
+<h3 id="activity-signals">Activity signals</h3>
+
+<p>The <code class="language-plaintext highlighter-rouge">CG-LIVING</code> profile supports three signals about the level of <a href="../about/#activity-signals">activity</a> around a specification. The selected activity signal has an impact on what information appears in the specification and how it is formatted.</p>
 
 <table>
   <thead>
     <tr>
-      <th>Stage</th>
+      <th>Activity signal</th>
       <th>Status blocks</th>
       <th>Foot section</th>
     </tr>
@@ -273,32 +301,49 @@ of the three
   </tbody>
 </table>
 
-<p>It defaults to <code class="language-plaintext highlighter-rouge">draft</code>, so a group actively working on the specification can
-leave it out.</p>
+<p>If the specification omits an explicit activity signal, the profile defaults to <code class="language-plaintext highlighter-rouge">draft</code>.</p>
 
 <p><code class="language-plaintext highlighter-rouge">transferred</code> additionally requires naming the destination organization.
 Bikeshed warns and renders “Another organization” without it; ReSpec raises an
 error and does the same.</p>
 
-<h2 id="both-generators-register-for-status-metadata">Both generators: register for status metadata</h2>
+<p>The activity signal can be be updated remotely in order to indicate clearly that a specification is no longer maintained.</p>
 
-<p>This is the step that is easy to miss, because the document builds perfectly
-without it.</p>
+<h3 id="dynamic-information">Dynamic information</h3>
 
-<p>The live regions — the progress bar, browser support, the whole usage-guidance
-section, the last-edited dates — are <strong>not</strong> generated by Bikeshed or ReSpec.
-Each leaves empty containers and
-<a href="https://github.com/w3c/cg-spec-assets/blob/main/js/cg-metadata.js"><code class="language-plaintext highlighter-rouge">cg-metadata.js</code></a>
-fills them at page load from <code class="language-plaintext highlighter-rouge">https://w3c.github.io/cg-spec-metadata/specs/&lt;shortname&gt;.json</code>,
-keyed on the <code class="language-plaintext highlighter-rouge">&lt;meta name="cg-spec-shortname"&gt;</code> both generators write.</p>
+<p>The profiles provide for the inclusion of dynamic information to help people understand the development, adoption, and interoperability of the technology, including:</p>
 
-<p>If the specification is absent from that endpoint, every region says so in
-place — “Not available” rather than empty — and the document advertises a
-status it cannot show.</p>
+<ul>
+  <li>In the <code class="language-plaintext highlighter-rouge">CG-LIVING</code> profile: a last edited date, a progress bar, browser support information, a usage guidance table (and last updated date)</li>
+  <li>In the <code class="language-plaintext highlighter-rouge">CG-SNAPSHOT</code> profile: the date that the corresponding living specification was last modified (so that people understand when there is a newer specification available).</li>
+</ul>
 
-<p>Open a pull request to add an entry to
-<a href="https://github.com/w3c/cg-spec-metadata/blob/main/specs.json"><code class="language-plaintext highlighter-rouge">specs.json</code></a> in
-<a href="https://github.com/w3c/cg-spec-assets/"><code class="language-plaintext highlighter-rouge">w3c/cg-spec-metadata</code></a>:</p>
+<p>This dynamic metadata is not generated by Bikeshed or ReSpec. The data is managed via a <a href="https://github.com/w3c/cg-spec-metadata/">Community Group specification metadata tool</a> and included on page load via script (<a href="https://github.com/w3c/cg-spec-assets/blob/main/js/cg-metadata.js"><code class="language-plaintext highlighter-rouge">cg-metadata.js</code></a>).</p>
+
+<h4 id="where-metadata-for-dynamic-information-is-stored">Where metadata for dynamic information is stored</h4>
+
+<p>Each specification has a “shortname” that W3C uses to uniquely identify the specification. In the Bikeshed and ReSpec profiles, the shortname appears in the generated HTML as <code class="language-plaintext highlighter-rouge">&lt;meta name="cg-spec-shortname"&gt;</code>.</p>
+
+<p>For each specification, the metadata that powers the dynamic information in the specification is collected by the <a href="https://github.com/w3c/cg-spec-metadata/">Community Group specification metadata tool</a> and stored in a file named <code class="language-plaintext highlighter-rouge">shortname.json</code> in <a href="https://github.com/w3c/cg-spec-metadata/tree/main/specs">a GitHub directory for specifications</a>.</p>
+
+<p>If a specification uses the profiles but there is no corresponding <code class="language-plaintext highlighter-rouge">shortname.json</code> file in the metadata repo, regions of the document that would ordinarily display dynamic information instead say “Not available” and the document advertises a statis that it cannot show.</p>
+
+<h4 id="how-to-create-a-metadata-file-for-a-specification">How to create a metadata file for a specification</h4>
+
+<p>For dynamic information to appear in your specification, the specifiation first needs to be added to <a href="https://github.com/w3c/cg-spec-metadata/blob/main/specs.json"><code class="language-plaintext highlighter-rouge">specs.json</code></a> in <a href="https://github.com/w3c/cg-spec-metadata/"><code class="language-plaintext highlighter-rouge">w3c/cg-spec-metadata</code></a>.</p>
+
+<p>For this, open a pull request on <a href="https://github.com/w3c/cg-spec-metadata/blob/main/specs.json"><code class="language-plaintext highlighter-rouge">specs.json</code></a> that adds an entry for your specification. Each entry includes:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">shortname</code>. The value of this parameter must match the shortname in your document <strong>and</strong> the shortname the specification has in
+<a href="https://github.com/w3c/browser-specs">browser-specs</a>; that is where the
+tools that collect metadata get the specification URL, the repository and the test paths. It is an error if <code class="language-plaintext highlighter-rouge">browser-specs</code> does not include a shortname.</li>
+  <li><code class="language-plaintext highlighter-rouge">webFeaturesId</code>. The value of this parameter is the identifier in
+<a href="https://github.com/web-platform-dx/web-features/tree/main/features">web-features</a>.</li>
+  <li><code class="language-plaintext highlighter-rouge">group</code>. This parameter is optional. It is only needed when the repository where your specification lives has no <code class="language-plaintext highlighter-rouge">w3c.json</code> file; that file identifies the group that publishes the specification.</li>
+</ul>
+
+<p>Here is an example of an entry in <code class="language-plaintext highlighter-rouge">specs.json</code>:</p>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
   </span><span class="nl">"shortname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file-system-access"</span><span class="p">,</span><span class="w">
@@ -306,32 +351,27 @@ status it cannot show.</p>
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
 
+<p>See <a href="https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md"><code class="language-plaintext highlighter-rouge">metadata.md</code> documentation</a> for more information.</p>
+
+<h2 id="when-migrating-existing-living-specification">When migrating existing living specification</h2>
+
+<h3 id="change-profile">Change profile</h3>
+
 <ul>
-  <li><code class="language-plaintext highlighter-rouge">shortname</code> must match the shortname in your document <strong>and</strong> the shortname
-the specification has in
-<a href="https://github.com/w3c/browser-specs">browser-specs</a>; that is where the
-collectors get the specification URL, the repository and the test paths. A
-shortname browser-specs does not know is an error.</li>
-  <li><code class="language-plaintext highlighter-rouge">webFeaturesId</code> is the identifier in
-<a href="https://github.com/web-platform-dx/web-features/tree/main/features">web-features</a>.</li>
-  <li><code class="language-plaintext highlighter-rouge">group</code> is only needed when the repository has no <code class="language-plaintext highlighter-rouge">w3c.json</code> to read it from.</li>
+  <li>Change <code class="language-plaintext highlighter-rouge">CG-DRAFT</code> to <code class="language-plaintext highlighter-rouge">CG-LIVING</code></li>
+  <li>Change <code class="language-plaintext highlighter-rouge">CG-FINAL</code> to <code class="language-plaintext highlighter-rouge">CG-SNAPSHOT</code></li>
 </ul>
 
-<p>Every field is documented in
-<a href="https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md"><code class="language-plaintext highlighter-rouge">metadata.md</code></a>.</p>
+<h3 id="migrating-a-bikeshed-living-specification">Migrating a Bikeshed living specification</h3>
 
-<hr />
-
-<h1 id="migrating-a-bikeshed-document">Migrating a Bikeshed document</h1>
-
-<h2 id="step-1--update-your-boilerplate">Step 1 — update your boilerplate</h2>
+<h4 id="step-1--update-your-boilerplate">Step 1 — update your boilerplate</h4>
 
 <p>Make sure you run Bikeshed 9+ and update the boilerplate:</p>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bikeshed update
 </code></pre></div></div>
 
-<h2 id="step-2--change-the-status-and-declare-the-maturity">Step 2 — change the status and declare the maturity</h2>
+<h4 id="step-2--change-the-status-and-declare-the-maturity">Step 2 — change the status and declare the maturity</h4>
 
 <div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gi">+Status: CG-LIVING
 +CG Maturity: draft
@@ -344,7 +384,7 @@ specification:</p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CG Transferred To: New organization
 </code></pre></div></div>
 
-<h2 id="step-3--review-what-the-sotd-no-longer-says">Step 3 — review what the SoTD no longer says</h2>
+<h4 id="step-3--review-what-the-sotd-no-longer-says">Step 3 — review what the SoTD no longer says</h4>
 
 <p>Under <code class="language-plaintext highlighter-rouge">CG-DRAFT</code> the SoTD boilerplate carried the Community Group paragraph.
 For WICG that is <code class="language-plaintext highlighter-rouge">org-w3c/wicg/status.include</code>:</p>
@@ -368,14 +408,13 @@ publishing group now appear in the copyright line of the header box, and “not
 the living-specification status block. So:</p>
 
 <ul>
-  <li>Delete any <code class="language-plaintext highlighter-rouge">Status Text:</code> that repeats the CG boilerplate — it would now be
-said twice.</li>
+  <li>Delete any <code class="language-plaintext highlighter-rouge">Status Text:</code> that repeats the CG boilerplate — it would otherwise appear twice.</li>
   <li>Keep <code class="language-plaintext highlighter-rouge">Status Text:</code> for anything genuinely specific to your document (an
 explanation of why work paused, a pointer to a successor). It is the only
 author-supplied content left in the SoTD.</li>
 </ul>
 
-<h2 id="step-4--check-your-groups-identity-boilerplate-exists">Step 4 — check your group’s identity boilerplate exists</h2>
+<h4 id="step-4--check-your-groups-identity-boilerplate-exists">Step 4 — check your group’s identity boilerplate exists</h4>
 
 <p>Bikeshed knows a group’s shortname but not its display name or its home page,
 so three blocks come from a per-group include at
@@ -418,7 +457,7 @@ open a pull request against <code class="language-plaintext highlighter-rouge">s
 and change the three blocks). The manifest is regenerated by a follow-up bot PR —
 <strong>make sure that one is merged too</strong>, or your files will never be downloaded.</p>
 
-<h2 id="step-5--build-and-check">Step 5 — build and check</h2>
+<h4 id="step-5--build-and-check">Step 5 — build and check</h4>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bikeshed spec index.bs
 </code></pre></div></div>
@@ -442,17 +481,15 @@ a “Usage guidance” section</li>
 <code class="language-plaintext highlighter-rouge">fresh</code>. <code class="language-plaintext highlighter-rouge">stale</code> means the fetch failed; <code class="language-plaintext highlighter-rouge">unknown-type</code> means the <code class="language-plaintext highlighter-rouge">cg-spec-type</code>
 meta is missing.</p>
 
-<hr />
+<h3 id="migrating-a-respec-living-specification">Migrating a ReSpec living specification</h3>
 
-<h1 id="migrating-a-respec-document">Migrating a ReSpec document</h1>
+<h4 id="step-1--use-respec-37100-or-later">Step 1 — use ReSpec 37.10.0 or later</h4>
 
-<h2 id="step-1--use-respec-37100-or-later">Step 1 — use ReSpec 37.10.0 or later</h2>
-
-<p>The redesign shipped in
+<p>The profiles shipped in
 <a href="https://github.com/speced/respec/releases/tag/v37.10.0">v37.10.0</a> on 15
 December 2026.</p>
 
-<h2 id="step-2--change-specstatus-and-declare-the-maturity">Step 2 — change <code class="language-plaintext highlighter-rouge">specStatus</code> and declare the maturity</h2>
+<h4 id="step-2--change-specstatus-and-declare-the-maturity">Step 2 — change <code class="language-plaintext highlighter-rouge">specStatus</code> and declare the maturity</h4>
 
 <div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gi">+  specStatus: "CG-LIVING",
 +  cgMaturity: "draft",
@@ -469,7 +506,7 @@ else is an error and falls back to <code class="language-plaintext highlighter-r
 <p>Both options are ignored for every other <code class="language-plaintext highlighter-rouge">specStatus</code>, so setting them early
 changes nothing.</p>
 
-<h2 id="step-3--make-sure-shortname-is-set">Step 3 — make sure <code class="language-plaintext highlighter-rouge">shortName</code> is set</h2>
+<h4 id="step-3--make-sure-shortname-is-set">Step 3 — make sure <code class="language-plaintext highlighter-rouge">shortName</code> is set</h4>
 
 <p><code class="language-plaintext highlighter-rouge">shortName</code> is <strong>required</strong> for the redesign statuses, where under <code class="language-plaintext highlighter-rouge">CG-DRAFT</code>
 it was optional. It is the key the
@@ -477,14 +514,14 @@ it was optional. It is the key the
 by, so without it <code class="language-plaintext highlighter-rouge">w3c/cg-identity</code> raises an error and writes no identity at
 all, rather than publishing one that cannot resolve.</p>
 
-<h2 id="step-4--name-exactly-one-group">Step 4 — name exactly one group</h2>
+<h4 id="step-4--name-exactly-one-group">Step 4 — name exactly one group</h4>
 
 <p><code class="language-plaintext highlighter-rouge">group</code> must be a Community Group, and for the redesign statuses it must be a
 single one. An array of two or more is an error; the first is used, and the
 join link, the “Incubation by” line and the copyright all follow that same
 first group, so the document stays self-consistent.</p>
 
-<h2 id="step-5--review-what-moves">Step 5 — review what moves</h2>
+<h4 id="step-5--review-what-moves">Step 5 — review what moves</h4>
 
 <ul>
   <li><strong>The SoTD</strong> keeps its heading and whatever you wrote in
@@ -494,7 +531,7 @@ first group, so the document stays self-consistent.</p>
 injected automatically. Do not add them yourself.</li>
 </ul>
 
-<h2 id="step-6--build-and-check">Step 6 — build and check</h2>
+<h4 id="step-6--build-and-check">Step 6 — build and check</h4>
 
 <p>Open the document and check the ReSpec menu reports no errors, then:</p>
 
@@ -505,8 +542,6 @@ injected automatically. Do not add them yourself.</li>
 
 <p><code class="language-plaintext highlighter-rouge">static</code> means no script ran, <code class="language-plaintext highlighter-rouge">stale</code> that the fetch failed, and
 <code class="language-plaintext highlighter-rouge">unknown-type</code> that the <code class="language-plaintext highlighter-rouge">cg-spec-type</code> meta is missing.</p>
-
-<hr />
 
 <h2 id="publishing-a-snapshot">Publishing a snapshot</h2>
 
@@ -533,9 +568,7 @@ it. In Bikeshed, one source and two invocations:</p>
 
 <p>In ReSpec, set <code class="language-plaintext highlighter-rouge">specStatus: "CG-SNAPSHOT"</code> and <code class="language-plaintext highlighter-rouge">publishDate</code>..</p>
 
-<hr />
-
-<h2 id="reference">Reference</h2>
+<h2 id="references">References</h2>
 
 <h3 id="where-each-setting-lives">Where each setting lives</h3>
 
@@ -591,8 +624,6 @@ it. In Bikeshed, one source and two invocations:</p>
 <p><code class="language-plaintext highlighter-rouge">last-edited</code>, <code class="language-plaintext highlighter-rouge">progress</code>, <code class="language-plaintext highlighter-rouge">browser-support</code>, <code class="language-plaintext highlighter-rouge">usage-guidance</code>, <code class="language-plaintext highlighter-rouge">living-spec</code> —
 each an empty element carrying <code class="language-plaintext highlighter-rouge">data-cg-region</code> and a <code class="language-plaintext highlighter-rouge">&lt;noscript&gt;</code> fallback.</p>
 
-<hr />
-
 <h2 id="troubleshooting">Troubleshooting</h2>
 
 <h3 id="bikeshed">Bikeshed</h3>
@@ -633,7 +664,7 @@ notice would otherwise read “Another organization”.</p>
 a ReSpec older than 37.10.0. See
 <a href="#step-1--use-respec-37100-or-later">Step 1</a>.</p>
 
-<h3 id="either">Either</h3>
+<h3 id="both-bikeshed-and-respec">Both Bikeshed and ReSpec</h3>
 
 <p><strong>Every status region says the information is not available</strong> — the shortname
 is not registered in <code class="language-plaintext highlighter-rouge">cg-spec-metadata</code>, or does not match browser-specs. See
