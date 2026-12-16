@@ -21,8 +21,8 @@ See also the [comparison of standardization and incubation programs](../../about
 
 A Community Group Specification is either:
 
-* A living specification, which changes in place at its address on the web, or
-* A snapshot, which does not change at that address after the publication date.
+* A <a id="living">living specification</a>, which changes in place at its address on the web, or
+* A <a id="snapshot">snapshot</a>, which does not change at that address after the publication date.
 
 Developers generally prefer living specifications so that implementers
 and adopters always find up-to-date information at the same link.
