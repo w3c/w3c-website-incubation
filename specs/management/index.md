@@ -47,13 +47,15 @@ The Contributor Agreement is intended to be lightweight to encourage organizatio
 
 Chairs publish Specifications on behalf of a Community Group. Publication is the process by which the group registers a specification with the W3C system so that it can be readily discovered, validated, and referenced.
 
-A specification must satisfy a small set of [requirements](../reqs/) before it can be published.
+## Guidance for Editors
+
+A specification must satisfy [requirements](../reqs/) before it can be published.
+
+Editors should refer to [how to use ReSpec and Bikeshed for Community Group specifications](../migration/).
 
  **Note:** As of the end of 2026, W3C's CG Specification publication tooling is evolving.
 
-## Guidance for Editors
-
-The [W3C Editors' home page](https://www.w3.org/guide/editor/) includes general guidance for editors and information about tools commonly used to edit specifications.
+The [W3C Editors' home page](https://www.w3.org/guide/editor/) also includes general guidance for editors and information about tools commonly used to edit specifications.
 
 ### Living specifications and snapshots
 
