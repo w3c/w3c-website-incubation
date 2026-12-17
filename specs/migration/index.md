@@ -89,6 +89,7 @@ For this, open a pull request on [`specs.json`](https://github.com/w3c/cg-spec-m
   tools that collect metadata get the specification URL, the repository and the test paths. It is an error if `browser-specs` does not include a shortname.
 - `webFeaturesId`. The value of this parameter is the identifier in
   [web-features](https://github.com/web-platform-dx/web-features/tree/main/features).
+  This assumes that the specification has an entry in `web-features`. If this is not the case, create one by following the [web-features contributing guidelines](https://github.com/web-platform-dx/web-features/blob/main/docs/CONTRIBUTING.md#create-a-new-feature-from-scratch).
 - `group`. This parameter is optional. It is only needed when the repository where your specification lives has no `w3c.json` file; that file identifies the group that publishes the specification.
 
 Here is an example of an entry in `specs.json`:
@@ -99,6 +100,8 @@ Here is an example of an entry in `specs.json`:
   "webFeaturesId": "file-system-access"
 }
 ```
+
+*Note*: The instructions above apply to browser specifications only. For non-browser specifications, we are still looking at other sources of data.
 
 See [`metadata.md` documentation](https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md) for more information.
 
