@@ -339,7 +339,8 @@ error and does the same.</p>
 <a href="https://github.com/w3c/browser-specs">browser-specs</a>; that is where the
 tools that collect metadata get the specification URL, the repository and the test paths. It is an error if <code class="language-plaintext highlighter-rouge">browser-specs</code> does not include a shortname.</li>
   <li><code class="language-plaintext highlighter-rouge">webFeaturesId</code>. The value of this parameter is the identifier in
-<a href="https://github.com/web-platform-dx/web-features/tree/main/features">web-features</a>.</li>
+<a href="https://github.com/web-platform-dx/web-features/tree/main/features">web-features</a>.
+This assumes that the specification has an entry in <code class="language-plaintext highlighter-rouge">web-features</code>. If this is not the case, create one by following the <a href="https://github.com/web-platform-dx/web-features/blob/main/docs/CONTRIBUTING.md#create-a-new-feature-from-scratch">web-features contributing guidelines</a>.</li>
   <li><code class="language-plaintext highlighter-rouge">group</code>. This parameter is optional. It is only needed when the repository where your specification lives has no <code class="language-plaintext highlighter-rouge">w3c.json</code> file; that file identifies the group that publishes the specification.</li>
 </ul>
 
@@ -350,6 +351,8 @@ tools that collect metadata get the specification URL, the repository and the te
   </span><span class="nl">"webFeaturesId"</span><span class="p">:</span><span class="w"> </span><span class="s2">"file-system-access"</span><span class="w">
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
+
+<p><em>Note</em>: The instructions above apply to browser specifications only. For non-browser specifications, we are still looking at other sources of data.</p>
 
 <p>See <a href="https://github.com/w3c/cg-spec-metadata/blob/main/metadata.md"><code class="language-plaintext highlighter-rouge">metadata.md</code> documentation</a> for more information.</p>
 
