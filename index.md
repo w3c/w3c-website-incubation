@@ -17,6 +17,10 @@ There is a common set of navigation menus at the top of each page of the site. S
    * [Community Group tools and infrastructure](https://github.com/w3c/w3c-website-incubation/tree/main/about/tool/index.md)
 * [About Community Group specifications](https://github.com/w3c/w3c-website-incubation/tree/main/specs/about/index.md)
    * [Management of Community Group Specifications](https://github.com/w3c/w3c-website-incubation/tree/main/specs/management/index.md)
+   
+### Please note partial introduction of new process
+
+W3C has not yet updated the [Community Group process](about/process/) to reflect a new specification lifecycle. As a result, this site refers to the current model on some pages (Reports can be draft or final) and the new model on other pages (where living specifications can be drafts, transferred, or unmaintained, and final reports are now called snapshots). We do have a [proposal for a new process](https://github.com/w3c/cg-program/blob/main/proposals/cg-process.md) for which we will seek review in 2027. We will continue to update and harmonize this site as we make progress on documentation and tooling support.
 
 ## Many pages are not yet available
 
